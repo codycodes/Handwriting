@@ -122,3 +122,9 @@ These are limits of web apps that the app can't change:
 `.github/workflows/pages.yml` deploys this repo to GitHub Pages on every push to `main`, or when you run it by hand from the Actions tab.
 
 One-time setup: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+## Linga Swipe (noun-gender game)
+
+`linga-swipe/` is a separate swipe game for learning noun gender in Hindi, Marathi and Spanish: https://codycodes.github.io/Handwriting/linga-swipe/
+
+Swipe left for masculine, right for feminine and up for neuter (Marathi only). Words that have a recording in `audio/` play the native speaker's recording; the rest use the device's voice. Progress is saved in the browser; use Progress → Full backup to keep a copy.

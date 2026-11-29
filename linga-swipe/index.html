@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#3B3FB6">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>Linga Swipe</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Mukta:wght@400;500;700&display=swap">
+<style>
+/* Layout: one-screen app. Sticky tab bar, a card stage in the middle, answer buttons under it.
+   Swipe left = masculine, right = feminine, up = neuter (Marathi only). */
+:root{
+  --bg:#F3F4F8; --surface:#FFFFFF; --sunk:#E7E9F1; --fg:#191B2A; --muted:#5D6280; --line:#D5D8E4;
+  --m:#1F5FB0; --m-soft:#DCE8F8; --f:#B3245A; --f-soft:#F8DDE7; --n:#8A6500; --n-soft:#F5EAC9;
+  --ok:#1E7F4F; --bad:#C0392B; --accent:#3B3FB6;
+  --display:"Baloo 2","Mukta",system-ui,sans-serif; --body:"Mukta",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --shadow:0 10px 30px rgba(25,27,60,.12);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12131C; --surface:#1C1E2B; --sunk:#262938; --fg:#ECEDF5; --muted:#A2A6C2; --line:#33374A;
+  --m:#6FA8F0; --m-soft:#1D2F4C; --f:#F27AA6; --f-soft:#46203A; --n:#E3BC4E; --n-soft:#3F3318;
+  --ok:#4CC98A; --bad:#F07467; --accent:#9A9DF5; --shadow:0 10px 30px rgba(0,0,0,.45); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12131C; --surface:#1C1E2B; --sunk:#262938; --fg:#ECEDF5; --muted:#A2A6C2; --line:#33374A;
+  --m:#6FA8F0; --m-soft:#1D2F4C; --f:#F27AA6; --f-soft:#46203A; --n:#E3BC4E; --n-soft:#3F3318;
+  --ok:#4CC98A; --bad:#F07467; --accent:#9A9DF5; --shadow:0 10px 30px rgba(0,0,0,.45); color-scheme:dark}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.45;overscroll-behavior:none}
+*{box-sizing:border-box}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 32px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:12px 8px;display:flex;flex-direction:column;gap:10px}
+.brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand h1{font-family:var(--display);font-weight:800;font-size:1.6rem;margin:0;letter-spacing:-.01em}
+.brand h1 span{color:var(--accent)}
+.brand small{color:var(--muted);font-size:.85rem}
+nav{display:flex;gap:4px;background:var(--sunk);padding:4px;border-radius:12px}
+nav button{flex:1;border:0;background:transparent;padding:8px 4px;border-radius:9px;font-weight:600;color:var(--muted)}
+nav button[aria-selected="true"]{background:var(--surface);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+section[role="tabpanel"]{display:flex;flex-direction:column;gap:14px;padding-top:6px}
+.label{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{border:1.5px solid var(--line);background:var(--surface);padding:6px 12px;border-radius:999px;font-weight:600;font-size:.92rem}
+.chip[aria-pressed="true"]{border-color:var(--accent);background:var(--accent);color:var(--surface)}
+.modes{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.mode{flex:0 0 150px;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:10px 12px;text-align:left;display:flex;flex-direction:column;gap:2px}
+.mode b{font-family:var(--display);font-size:1.05rem;line-height:1.1}
+.mode span{font-size:.8rem;color:var(--muted);line-height:1.25}
+.mode[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.hud{display:flex;justify-content:space-between;align-items:center;gap:8px;font-variant-numeric:tabular-nums;font-weight:700;min-height:28px}
+.hud .big{font-family:var(--display);font-size:1.3rem}
+.timer{height:6px;background:var(--sunk);border-radius:3px;overflow:hidden}
+.timer i{display:block;height:100%;background:var(--accent);width:100%;transition:width .2s linear}
+.stage{position:relative;height:min(46vh,400px);min-height:280px;touch-action:none;user-select:none;-webkit-user-select:none}
+.hint{position:absolute;top:50%;transform:translateY(-50%);font-family:var(--display);font-weight:800;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;opacity:.55;pointer-events:none;writing-mode:vertical-rl}
+.hint.l{left:-2px;color:var(--m);transform:translateY(-50%) rotate(180deg)} .hint.r{right:-2px;color:var(--f)}
+.hint.u{top:-4px;left:50%;transform:translateX(-50%);writing-mode:horizontal-tb;color:var(--n)}
+.card{position:absolute;inset:18px 26px;background:var(--surface);border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:20px;text-align:center;touch-action:none;will-change:transform;cursor:grab}
+.card.back{transform:scale(.94) translateY(14px);opacity:.6;box-shadow:none;cursor:default}
+.card .lang{position:absolute;top:14px;left:16px;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.card .spk{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:var(--sunk);display:grid;place-items:center}
+.card .spk svg{width:22px;height:22px;fill:var(--fg)}
+.card .word{font-family:var(--display);font-weight:700;font-size:clamp(2.4rem,11vw,3.6rem);line-height:1.15;overflow-wrap:anywhere}
+.card .tr{color:var(--muted);font-size:1.05rem;font-style:italic}
+.card .en{font-size:1rem;font-weight:500}
+.card .stamp{position:absolute;top:44%;font-family:var(--display);font-weight:800;font-size:1.6rem;padding:2px 14px;border:3px solid currentColor;border-radius:10px;opacity:0;transform:rotate(-10deg);pointer-events:none}
+.card .seen{position:absolute;bottom:12px;font-size:.78rem;color:var(--muted)}
+.fb{border-radius:14px;padding:12px 14px;background:var(--surface);border:1.5px solid var(--line);display:flex;flex-direction:column;gap:4px;min-height:64px}
+.fb.ok{border-color:var(--ok)} .fb.bad{border-color:var(--bad)}
+.fb .head{font-weight:700;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.fb .cmp{display:flex;gap:6px;flex-wrap:wrap;font-size:.92rem}
+.fb small{color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:1px 9px;font-weight:700;font-size:.82rem;white-space:nowrap}
+.pill.m{background:var(--m-soft);color:var(--m)} .pill.f{background:var(--f-soft);color:var(--f)} .pill.n{background:var(--n-soft);color:var(--n)}
+.answers{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.answers button{border:0;border-radius:14px;padding:12px 6px;font-family:var(--display);font-weight:700;font-size:1.05rem;display:flex;flex-direction:column;align-items:center;line-height:1.1}
+.answers button small{font-family:var(--body);font-weight:500;font-size:.75rem;opacity:.85}
+.answers .m{background:var(--m-soft);color:var(--m)} .answers .f{background:var(--f-soft);color:var(--f)} .answers .n{background:var(--n-soft);color:var(--n)}
+.answers button:disabled{opacity:.3;cursor:not-allowed}
+.btn{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;padding:8px 14px;font-weight:600}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.btn.danger{color:var(--bad)}
+.toggle{display:flex;align-items:center;gap:6px;font-size:.9rem;color:var(--muted)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.panel h2{font-family:var(--display);font-size:1.2rem;margin:0}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stat{display:flex;flex-direction:column;gap:2px}
+.stat b{font-family:var(--display);font-size:1.7rem;font-variant-numeric:tabular-nums;line-height:1}
+.bar{height:8px;border-radius:4px;background:var(--sunk);overflow:hidden}.bar i{display:block;height:100%;background:var(--ok)}
+.list{display:flex;flex-direction:column}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;padding:9px 0;border-top:1px solid var(--line);align-items:center}
+.item:first-child{border-top:0}
+.item .en{font-weight:700}
+.item .forms{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.95rem}
+.form-w{display:inline-flex;align-items:center;gap:5px;border:0;background:none;padding:0;text-align:left}
+.form-w .dv{font-weight:600}
+.diff{font-size:.72rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+input[type=text],input[type=search],select,textarea{border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 10px;width:100%;min-width:0}
+textarea{min-height:120px;font-family:ui-monospace,Menlo,monospace;font-size:.82rem}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.fields label{display:flex;flex-direction:column;gap:3px;font-size:.82rem;color:var(--muted);font-weight:600}
+.sortgrid{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:6px 0}
+.tile{border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:8px 12px;display:flex;flex-direction:column;align-items:center;min-width:92px}
+.tile .dv{font-family:var(--display);font-weight:700;font-size:1.35rem;line-height:1.1}
+.tile small{color:var(--muted);font-size:.75rem}
+.tile[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.tile.ok{border-color:var(--ok)} .tile.bad{border-color:var(--bad)}
+.buckets{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.bucket{border-radius:14px;padding:10px;min-height:120px;display:flex;flex-direction:column;gap:6px;border:2px dashed currentColor;background:transparent;text-align:left}
+.bucket.m{color:var(--m)} .bucket.f{color:var(--f)} .bucket.n{color:var(--n)}
+.bucket > b{font-family:var(--display)}
+.bucket .tile{color:var(--fg);min-width:0;width:100%}
+.overlay{position:fixed;inset:0;background:rgba(10,12,25,.55);display:grid;place-items:center;z-index:20;padding:max(16px,env(safe-area-inset-left,0px))}
+.dialog{background:var(--surface);border-radius:20px;padding:20px;max-width:440px;width:100%;max-height:85vh;overflow:auto;display:flex;flex-direction:column;gap:12px}
+.dialog h2{font-family:var(--display);margin:0;font-size:1.6rem}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:8px 16px;border-radius:10px;font-weight:600;z-index:30;max-width:calc(100% - 32px)}
+.kbd{font-size:.8rem;color:var(--muted)}
+details summary{cursor:pointer;font-weight:700}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="brand"><h1>Linga <span>Swipe</span></h1><small id="sync">Saved on this device</small></div>
+    <nav role="tablist">
+      <button role="tab" id="tab-play" aria-selected="true" data-tab="play">Play</button>
+      <button role="tab" id="tab-words" aria-selected="false" data-tab="words">Words</button>
+      <button role="tab" id="tab-stats" aria-selected="false" data-tab="stats">Progress</button>
+    </nav>
+  </header>
+
+  <section role="tabpanel" id="p-play">
+    <div>
+      <div class="label">Mode</div>
+      <div class="modes" id="modes"></div>
+    </div>
+    <div id="langPick">
+      <div class="label">Languages</div>
+      <div class="row" id="langs"></div>
+    </div>
+    <div class="row" id="opts"></div>
+    <div class="hud" id="hud"></div>
+    <div class="timer" id="timerBar" hidden><i id="timerFill"></i></div>
+    <div id="arena"></div>
+  </section>
+
+  <section role="tabpanel" id="p-words" hidden>
+    <div class="row">
+      <input type="search" id="q" placeholder="Search English, Hindi, Marathi, Spanish…" style="flex:2 1 200px">
+      <select id="filter" style="flex:1 1 160px">
+        <option value="all">All words</option>
+        <option value="diff">Hindi ≠ Marathi gender</option>
+        <option value="same">Same word, different gender</option>
+        <option value="neuter">Marathi neuter</option>
+        <option value="custom">My added words</option>
+        <option value="missed">Words I miss</option>
+      </select>
+    </div>
+    <div class="kbd" id="wordCount"></div>
+    <div class="panel"><div class="list" id="wordList"></div></div>
+    <div class="panel">
+      <h2>Add a word</h2>
+      <div class="fields">
+        <label>English meaning<input type="text" id="aEn" placeholder="e.g. kite"></label>
+      </div>
+      <div class="fields">
+        <label>Hindi<input type="text" id="aHi" placeholder="पतंग"></label>
+        <label>Hindi transliteration<input type="text" id="aHiT" placeholder="patang"></label>
+        <label>Hindi gender<select id="aHiG"><option value="">—</option><option value="m">Masculine</option><option value="f">Feminine</option></select></label>
+      </div>
+      <div class="fields">
+        <label>Marathi<input type="text" id="aMr" placeholder="पतंग"></label>
+        <label>Marathi transliteration<input type="text" id="aMrT" placeholder="patang"></label>
+        <label>Marathi gender<select id="aMrG"><option value="">—</option><option value="m">Masculine</option><option value="f">Feminine</option><option value="n">Neuter</option></select></label>
+      </div>
+      <div class="fields">
+        <label>Spanish<input type="text" id="aEs" placeholder="cometa"></label>
+        <label>Spanish gender<select id="aEsG"><option value="">—</option><option value="m">Masculine (el)</option><option value="f">Feminine (la)</option></select></label>
+      </div>
+      <div class="row"><button class="btn primary" id="addBtn">Add word</button><span class="kbd">Fill any languages you know; leave the rest blank.</span></div>
+      <details>
+        <summary>Add many at once (CSV)</summary>
+        <p class="kbd">One word per line: <code>english,hindi,hindi_translit,hindi_gender,marathi,marathi_translit,marathi_gender,spanish,spanish_gender</code>. Genders are m, f or n. A header line is skipped.</p>
+        <textarea id="bulk" placeholder="kite,पतंग,patang,f,पतंग,patang,m,cometa,f"></textarea>
+        <div class="row"><button class="btn primary" id="bulkBtn">Import words</button></div>
+      </details>
+    </div>
+  </section>
+
+  <section role="tabpanel" id="p-stats" hidden>
+    <div class="grid3" id="langStats"></div>
+    <div class="panel"><h2>Best scores</h2><div class="grid3" id="bests"></div></div>
+    <div class="panel"><h2>Words you miss most</h2><div class="list" id="missed"></div></div>
+    <div class="panel"><h2>Mastered <small class="kbd">(3+ right in a row)</small></h2><div class="list" id="mastered"></div></div>
+    <div class="panel">
+      <h2>Export &amp; backup</h2>
+      <div class="row">
+        <button class="btn" data-exp="backup">Full backup (JSON)</button>
+        <button class="btn" data-exp="results">Right/wrong (CSV)</button>
+        <button class="btn" data-exp="words">Word list (CSV)</button>
+      </div>
+      <textarea id="expOut" placeholder="Pick an export above. It is saved as a file where your viewer allows it, and always shown here to copy." readonly></textarea>
+      <div class="row"><button class="btn" id="copyBtn">Copy</button></div>
+      <details>
+        <summary>Restore a backup</summary>
+        <textarea id="restoreIn" placeholder="Paste a full-backup JSON here"></textarea>
+        <div class="row"><button class="btn primary" id="restoreBtn">Restore</button></div>
+      </details>
+      <details>
+        <summary>Reset progress</summary>
+        <p class="kbd">Clears right/wrong history and best scores. Your added words stay.</p>
+        <div class="row"><button class="btn danger" id="resetBtn">Reset progress</button><span id="resetConfirm" hidden><button class="btn danger" id="resetYes">Yes, clear it</button></span></div>
+      </details>
+    </div>
+  </section>
+</div>
+<div id="toastHost"></div>
+
+<script>
+// ---------- word data ----------
+// english | hindi | translit | g | marathi | translit | g | spanish | g
+const RAW = `water|पानी|pānī|m|पाणी|pāṇī|n|agua|f
+house|घर|ghar|m|घर|ghar|n|casa|f
+book|किताब|kitāb|f|पुस्तक|pustak|n|libro|m
+tree|पेड़|peṛ|m|झाड|jhāḍ|n|árbol|m
+sun|सूरज|sūraj|m|सूर्य|sūrya|m|sol|m
+moon|चाँद|cā̃d|m|चंद्र|candra|m|luna|f
+sky|आसमान|āsmān|m|आकाश|ākāś|n|cielo|m
+earth|धरती|dhartī|f|पृथ्वी|pṛthvī|f|tierra|f
+fire|आग|āg|f|आग|āg|f|fuego|m
+wind|हवा|havā|f|वारा|vārā|m|viento|m
+rain|बारिश|bāriś|f|पाऊस|pāūs|m|lluvia|f
+river|नदी|nadī|f|नदी|nadī|f|río|m
+mountain|पहाड़|pahāṛ|m|डोंगर|ḍoṅgar|m|montaña|f
+sea|समुद्र|samudra|m|समुद्र|samudra|m|mar|m
+flower|फूल|phūl|m|फूल|phūl|n|flor|f
+fruit|फल|phal|m|फळ|phaḷ|n|fruta|f
+leaf|पत्ता|pattā|m|पान|pān|n|hoja|f
+stone|पत्थर|patthar|m|दगड|dagaḍ|m|piedra|f
+village|गाँव|gā̃v|m|गाव|gāv|n|pueblo|m
+city|शहर|śahar|m|शहर|śahar|n|ciudad|f
+road|सड़क|saṛak|f|रस्ता|rastā|m|calle|f
+door|दरवाज़ा|darvāzā|m|दार|dār|n|puerta|f
+window|खिड़की|khiṛkī|f|खिडकी|khiḍkī|f|ventana|f
+room|कमरा|kamrā|m|खोली|kholī|f|habitación|f
+bed|बिस्तर|bistar|m|पलंग|palaṅg|m|cama|f
+chair|कुर्सी|kursī|f|खुर्ची|khurcī|f|silla|f
+table|मेज़|mez|f|टेबल|ṭebal|n|mesa|f
+food|खाना|khānā|m|जेवण|jevaṇ|n|comida|f
+rice|चावल|cāval|m|भात|bhāt|m|arroz|m
+flatbread (roti)|रोटी|roṭī|f|पोळी|poḷī|f|pan|m
+milk|दूध|dūdh|m|दूध|dūdh|n|leche|f
+tea|चाय|cāy|f|चहा|cahā|m|té|m
+sugar|चीनी|cīnī|f|साखर|sākhar|f|azúcar|m
+salt|नमक|namak|m|मीठ|mīṭh|n|sal|f
+egg|अंडा|aṇḍā|m|अंडं|aṇḍa|n|huevo|m
+meat|मांस|māṃs|m|मांस|māṃs|n|carne|f
+vegetable|सब्ज़ी|sabzī|f|भाजी|bhājī|f|verdura|f
+mango|आम|ām|m|आंबा|āmbā|m|mango|m
+banana|केला|kelā|m|केळं|keḷa|n|plátano|m
+hand|हाथ|hāth|m|हात|hāt|m|mano|f
+foot|पैर|pair|m|पाय|pāy|m|pie|m
+head|सिर|sir|m|डोकं|ḍoka|n|cabeza|f
+eye|आँख|ā̃kh|f|डोळा|ḍoḷā|m|ojo|m
+ear|कान|kān|m|कान|kān|m|oreja|f
+nose|नाक|nāk|f|नाक|nāk|n|nariz|f
+mouth|मुँह|mũh|m|तोंड|toṇḍ|n|boca|f
+tooth|दाँत|dā̃t|m|दात|dāt|m|diente|m
+hair|बाल|bāl|m|केस|kes|m|pelo|m
+face|चेहरा|cehrā|m|चेहरा|cehrā|m|cara|f
+heart|दिल|dil|m|हृदय|hṛday|n|corazón|m
+body|शरीर|śarīr|m|शरीर|śarīr|n|cuerpo|m
+blood|ख़ून|khūn|m|रक्त|rakta|n|sangre|f
+stomach|पेट|peṭ|m|पोट|poṭ|n|estómago|m
+back (body)|पीठ|pīṭh|f|पाठ|pāṭh|f|espalda|f
+finger|उँगली|ũglī|f|बोट|boṭ|n|dedo|m
+neck|गर्दन|gardan|f|मान|mān|f|cuello|m
+tongue|जीभ|jībh|f|जीभ|jībh|f|lengua|f
+mother|माँ|mā̃|f|आई|āī|f|madre|f
+father|पिता|pitā|m|वडील|vaḍīl|m|padre|m
+brother|भाई|bhāī|m|भाऊ|bhāū|m|hermano|m
+sister|बहन|bahan|f|बहीण|bahīṇ|f|hermana|f
+child|बच्चा|baccā|m|मूल|mūl|n|niño|m
+boy|लड़का|laṛkā|m|मुलगा|mulgā|m|chico|m
+girl|लड़की|laṛkī|f|मुलगी|mulgī|f|chica|f
+friend|दोस्त|dost|m|मित्र|mitra|m|amigo|m
+person|आदमी|ādmī|m|माणूस|māṇūs|m|persona|f
+woman|औरत|aurat|f|बाई|bāī|f|mujer|f
+husband|पति|pati|m|नवरा|navrā|m|esposo|m
+wife|पत्नी|patnī|f|बायको|bāyko|f|esposa|f
+family|परिवार|parivār|m|कुटुंब|kuṭumb|n|familia|f
+king|राजा|rājā|m|राजा|rājā|m|rey|m
+teacher|शिक्षक|śikṣak|m|शिक्षक|śikṣak|m|maestro|m
+name|नाम|nām|m|नाव|nāv|n|nombre|m
+word|शब्द|śabd|m|शब्द|śabda|m|palabra|f
+language|भाषा|bhāṣā|f|भाषा|bhāṣā|f|idioma|m
+letter (mail)|चिट्ठी|ciṭṭhī|f|पत्र|patra|n|carta|f
+work|काम|kām|m|काम|kām|n|trabajo|m
+money|पैसा|paisā|m|पैसा|paisā|m|dinero|m
+time|समय|samay|m|वेळ|veḷ|f|tiempo|m
+day|दिन|din|m|दिवस|divas|m|día|m
+night|रात|rāt|f|रात्र|rātra|f|noche|f
+morning|सुबह|subah|f|सकाळ|sakāḷ|f|mañana|f
+evening|शाम|śām|f|संध्याकाळ|sandhyākāḷ|f|tarde|f
+year|साल|sāl|m|वर्ष|varṣa|n|año|m
+month|महीना|mahīnā|m|महिना|mahinā|m|mes|m
+week|हफ़्ता|haftā|m|आठवडा|āṭhavḍā|m|semana|f
+life|ज़िंदगी|zindagī|f|आयुष्य|āyuṣya|n|vida|f
+death|मौत|maut|f|मृत्यू|mṛtyū|m|muerte|f
+love|प्यार|pyār|m|प्रेम|prem|n|amor|m
+happiness|ख़ुशी|khuśī|f|आनंद|ānand|m|felicidad|f
+fear|डर|ḍar|m|भीती|bhītī|f|miedo|m
+anger|ग़ुस्सा|ghussā|m|राग|rāg|m|enojo|m
+thing|चीज़|cīz|f|वस्तू|vastū|f|cosa|f
+question|सवाल|savāl|m|प्रश्न|praśna|m|pregunta|f
+answer|जवाब|javāb|m|उत्तर|uttar|n|respuesta|f
+thought|विचार|vicār|m|विचार|vicār|m|idea|f
+story|कहानी|kahānī|f|गोष्ट|goṣṭa|f|historia|f
+song|गाना|gānā|m|गाणं|gāṇa|n|canción|f
+music|संगीत|saṅgīt|m|संगीत|saṅgīt|n|música|f
+game|खेल|khel|m|खेळ|kheḷ|m|juego|m
+school|स्कूल|skūl|m|शाळा|śāḷā|f|escuela|f
+hospital|अस्पताल|aspatāl|m|रुग्णालय|rugṇālay|n|hospital|m
+shop|दुकान|dukān|f|दुकान|dukān|n|tienda|f
+market|बाज़ार|bāzār|m|बाजार|bājār|m|mercado|m
+car|गाड़ी|gāṛī|f|गाडी|gāḍī|f|coche|m
+bus|बस|bas|f|बस|bas|f|autobús|m
+airplane|हवाई जहाज़|havāī jahāz|m|विमान|vimān|n|avión|m
+dog|कुत्ता|kuttā|m|कुत्रा|kutrā|m|perro|m
+cat|बिल्ली|billī|f|मांजर|mā̃jar|n|gato|m
+cow|गाय|gāy|f|गाय|gāy|f|vaca|f
+horse|घोड़ा|ghoṛā|m|घोडा|ghoḍā|m|caballo|m
+bird|चिड़िया|ciṛiyā|f|पक्षी|pakṣī|m|pájaro|m
+fish|मछली|machlī|f|मासा|māsā|m|pez|m
+elephant|हाथी|hāthī|m|हत्ती|hattī|m|elefante|m
+snake|साँप|sā̃p|m|साप|sāp|m|serpiente|f
+clothing|कपड़ा|kapṛā|m|कपडा|kapḍā|m|ropa|f
+shirt|कमीज़|kamīz|f|सदरा|sadrā|m|camisa|f
+shoe|जूता|jūtā|m|बूट|būṭ|m|zapato|m
+key|चाबी|cābī|f|किल्ली|killī|f|llave|f
+pen|क़लम|qalam|f|पेन|pen|n|bolígrafo|m
+paper|काग़ज़|kāgaz|m|कागद|kāgad|m|papel|m
+picture|तस्वीर|tasvīr|f|चित्र|citra|n|imagen|f
+newspaper|अख़बार|akhbār|m|वर्तमानपत्र|vartamānpatra|n|periódico|m
+color|रंग|raṅg|m|रंग|raṅg|m|color|m
+light|रोशनी|rośnī|f|प्रकाश|prakāś|m|luz|f
+voice|आवाज़|āvāz|f|आवाज|āvāj|m|voz|f
+truth|सच|sac|m|सत्य|satya|n|verdad|f
+lie|झूठ|jhūṭh|m|खोटं|khoṭa|n|mentira|f
+country|देश|deś|m|देश|deś|m|país|m
+world|दुनिया|duniyā|f|जग|jag|n|mundo|m
+war|युद्ध|yuddh|m|युद्ध|yuddha|n|guerra|f
+help|मदद|madad|f|मदत|madat|f|ayuda|f
+problem|समस्या|samasyā|f|समस्या|samasyā|f|problema|m
+reason|कारण|kāraṇ|m|कारण|kāraṇ|n|razón|f
+path|रास्ता|rāstā|m|मार्ग|mārg|m|camino|m
+place|जगह|jagah|f|जागा|jāgā|f|lugar|m
+temple|मंदिर|mandir|m|मंदिर|mandir|n|templo|m
+god|भगवान|bhagvān|m|देव|dev|m|dios|m
+festival|त्योहार|tyohār|m|सण|saṇ|m|fiesta|f
+gold|सोना|sonā|m|सोनं|sona|n|oro|m
+silver|चाँदी|cā̃dī|f|चांदी|cāndī|f|plata|f
+iron|लोहा|lohā|m|लोखंड|lokhaṇḍ|n|hierro|m
+medicine|दवा|davā|f|औषध|auṣadh|n|medicina|f
+illness|बीमारी|bīmārī|f|आजार|ājār|m|enfermedad|f
+sleep|नींद|nī̃d|f|झोप|jhop|f|sueño|m
+dream|सपना|sapnā|m|स्वप्न|svapna|n|sueño|m
+hunger|भूख|bhūkh|f|भूक|bhūk|f|hambre|f
+thirst|प्यास|pyās|f|तहान|tahān|f|sed|f
+cold (weather)|ठंड|ṭhaṇḍ|f|थंडी|thaṇḍī|f|frío|m
+heat|गर्मी|garmī|f|उष्णता|uṣṇatā|f|calor|m
+ice|बर्फ़|barf|f|बर्फ|barpha|m|hielo|m
+smoke|धुआँ|dhuā̃|m|धूर|dhūr|m|humo|m
+drinking glass|गिलास|gilās|m|पेला|pelā|m|vaso|m
+plate|थाली|thālī|f|ताट|tāṭ|n|plato|m
+spoon|चम्मच|cammac|m|चमचा|camcā|m|cuchara|f
+knife|चाकू|cākū|m|सुरी|surī|f|cuchillo|m
+wall|दीवार|dīvār|f|भिंत|bhinta|f|pared|f
+roof|छत|chat|f|छप्पर|chappar|n|techo|m
+garden|बग़ीचा|bagīcā|m|बाग|bāg|f|jardín|m
+field (farm)|खेत|khet|m|शेत|śet|n|campo|m
+forest|जंगल|jaṅgal|m|जंगल|jaṅgal|n|bosque|m
+lake|झील|jhīl|f|तलाव|talāv|m|lago|m
+sand|रेत|ret|f|वाळू|vāḷū|f|arena|f
+star|तारा|tārā|m|तारा|tārā|m|estrella|f
+cloud|बादल|bādal|m|ढग|ḍhag|m|nube|f
+office|दफ़्तर|daftar|m|कार्यालय|kāryālay|n|oficina|f
+knowledge|ज्ञान|jñān|m|ज्ञान|jñān|n|conocimiento|m
+education|शिक्षा|śikṣā|f|शिक्षण|śikṣaṇ|n|educación|f
+wedding|शादी|śādī|f|लग्न|lagna|n|boda|f
+mind|मन|man|m|मन|man|n|mente|f
+soul|आत्मा|ātmā|f|आत्मा|ātmā|m|alma|f
+habit|आदत|ādat|f|सवय|savay|f|costumbre|f
+strength|शक्ति|śakti|f|शक्ती|śaktī|f|fuerza|f
+peace|शांति|śānti|f|शांतता|śāntatā|f|paz|f
+freedom|आज़ादी|āzādī|f|स्वातंत्र्य|svātantrya|n|libertad|f
+government|सरकार|sarkār|f|सरकार|sarkār|n|gobierno|m
+law|क़ानून|qānūn|m|कायदा|kāydā|m|ley|f
+news|ख़बर|khabar|f|बातमी|bātmī|f|noticia|f
+journey|यात्रा|yātrā|f|प्रवास|pravās|m|viaje|m
+holiday|छुट्टी|chuṭṭī|f|सुट्टी|suṭṭī|f|vacaciones|f
+gift|तोहफ़ा|tohfā|m|भेट|bheṭ|f|regalo|m
+price|दाम|dām|m|किंमत|kimmat|f|precio|m
+number|संख्या|saṅkhyā|f|संख्या|saṅkhyā|f|número|m
+clock|घड़ी|ghaṛī|f|घड्याळ|ghaḍyāḷ|n|reloj|m
+box|डिब्बा|ḍibbā|m|डबा|ḍabā|m|caja|f
+bag|थैला|thailā|m|पिशवी|piśvī|f|bolsa|f
+umbrella|छाता|chātā|m|छत्री|chatrī|f|paraguas|m
+bridge|पुल|pul|m|पूल|pūl|m|puente|m
+oil|तेल|tel|m|तेल|tel|n|aceite|m
+flour|आटा|āṭā|m|पीठ|pīṭh|n|harina|f
+lentils|दाल|dāl|f|डाळ|ḍāḷ|f|lenteja|f
+onion|प्याज़|pyāz|m|कांदा|kāndā|m|cebolla|f
+potato|आलू|ālū|m|बटाटा|baṭāṭā|m|papa|f
+coffee|कॉफ़ी|kôfī|f|कॉफी|kôphī|f|café|m
+sweets|मिठाई|miṭhāī|f|मिठाई|miṭhāī|f|dulce|m
+computer|कंप्यूटर|kampyūṭar|m|संगणक|saṅgaṇak|m|computadora|f`;
+
+const LANG = {
+  hi:{name:'Hindi', tts:'hi', genders:['m','f'], cue:{m:'बड़ा …',f:'बड़ी …'}, native:{m:'पुल्लिंग',f:'स्त्रीलिंग'}},
+  mr:{name:'Marathi', tts:'mr', genders:['m','f','n'], cue:{m:'तो …',f:'ती …',n:'ते …'}, native:{m:'पुल्लिंगी',f:'स्त्रीलिंगी',n:'नपुंसकलिंगी'}},
+  es:{name:'Spanish', tts:'es', genders:['m','f'], cue:{m:'el …',f:'la …'}, native:{m:'masculino',f:'femenino'}}
+};
+const GN = {m:'Masculine', f:'Feminine', n:'Neuter'};
+const EL_FEM = new Set(['agua','hambre','alma','arma','águila','área','hacha','aula']);
+const esArticle = (w,g) => g==='m' ? 'el' : (EL_FEM.has(w.toLowerCase()) ? 'el' : 'la');
+
+const parseLine = (p, id) => ({ id, en:p[0].trim(),
+  hi: p[1]&&p[1].trim()&&p[3] ? {w:p[1].trim(), t:(p[2]||'').trim(), g:p[3].trim()} : null,
+  mr: p[4]&&p[4].trim()&&p[6] ? {w:p[4].trim(), t:(p[5]||'').trim(), g:p[6].trim()} : null,
+  es: p[7]&&p[7].trim()&&p[8] ? {w:p[7].trim(), g:p[8].trim()} : null });
+const BASE = RAW.trim().split('\n').map((l,i)=>parseLine(l.split('|'),'b'+i));
+
+// ---------- state & storage ----------
+const ls = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+let progress = ls.get('ls.progress') || {stats:{}, best:{}, updatedAt:0};
+let wordsDoc = ls.get('ls.words') || {custom:[], updatedAt:0};
+let prefs = ls.get('ls.prefs') || {mode:'learn', langs:['hi','mr'], autoSpeak:true, diffOnly:false, showMeaning:true};
+progress.stats ||= {}; progress.best ||= {};
+const savePrefs = () => ls.set('ls.prefs', prefs);
+let all = [];
+function rebuild(){ all = BASE.concat((wordsDoc.custom||[]).map(c=>({...c, custom:true}))); byId = Object.fromEntries(all.map(c=>[c.id,c])); }
+let byId = {}; rebuild();
+const key = (c,lang) => lang+':'+c[lang].w;
+
+// cloud sync (private per-person docs)
+let col = null; const pending = {}; const chains = {};
+function queueSave(which){
+  const doc = which==='progress'?progress:wordsDoc; doc.updatedAt = Date.now();
+  ls.set('ls.'+which, doc);
+  if(!col) return;
+  clearTimeout(pending[which]);
+  pending[which] = setTimeout(()=>{
+    const data = JSON.parse(JSON.stringify(which==='progress'?progress:wordsDoc));
+    chains[which] = (chains[which]||Promise.resolve()).then(()=>col.doc(which).set(data)).then(()=>setSync('Synced to your account')).catch(()=>setSync('Saved on this device (sync failed)'));
+  }, 1500);
+}
+const setSync = t => { document.getElementById('sync').textContent = t; };
+async function initCloud(){
+  try{
+    if(!window.claude?.use) return;
+    const [db,user] = await Promise.all([claude.use('db'), claude.use('user')]);
+    if(!db||!user) return;
+    const id = await user.id(); if(!id) return;
+    col = db.collection('data/users/'+id);
+    const timeout = new Promise((_,rej)=>setTimeout(()=>rej('timeout'),10000));
+    const [p,w] = await Promise.race([Promise.all([col.doc('progress').get(), col.doc('words').get()]), timeout]);
+    let changed = false;
+    if(p.exists && (p.data().updatedAt||0) > (progress.updatedAt||0)){ progress = {stats:{},best:{},...p.data()}; ls.set('ls.progress',progress); changed=true; }
+    else if(progress.updatedAt) queueSave('progress');
+    if(w.exists && (w.data().updatedAt||0) > (wordsDoc.updatedAt||0)){ wordsDoc = {custom:[],...w.data()}; ls.set('ls.words',wordsDoc); rebuild(); changed=true; }
+    else if(wordsDoc.updatedAt) queueSave('words');
+    setSync('Synced to your account');
+    if(changed){ renderWords(); renderStats(); }
+  }catch(e){ col = null; setSync('Saved on this device'); }
+}
+
+// ---------- helpers ----------
+const $ = s => document.querySelector(s);
+const esc = s => String(s??'').replace(/[&<>"']/g, ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const shuffle = a => { for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]} return a; };
+const pill = (g, text) => `<span class="pill ${g}">${esc(text ?? GN[g])}</span>`;
+function toast(msg){ const t=document.createElement('div'); t.className='toast'; t.textContent=msg; $('#toastHost').append(t); setTimeout(()=>t.remove(),2200); }
+const SPK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
+
+// ---------- pronunciation ----------
+let voices = [];
+function loadVoices(){ try{ voices = speechSynthesis.getVoices(); }catch(e){} }
+try{ loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }catch(e){}
+const pickVoice = lang => {
+  const want = {hi:['hi'], mr:['mr','hi'], es:['es']}[lang];
+  for(const w of want){ const v = voices.find(v=>v.lang.toLowerCase().startsWith(w)); if(v) return v; }
+  return null;
+};
+const warned={}; let claudeTts; const ttsReady = (window.claude?.use ? claude.use('tts') : Promise.resolve(null)).then(t=>claudeTts=t).catch(()=>null);
+// Native-speaker recordings (Lingua Libre, CC BY-SA 4.0) when hosted beside the Penmanship Pad audio folder
+let rec = null;
+fetch('../audio/index.json').then(r=>r.ok?r.json():null).then(j=>{ if(j&&typeof j==='object') rec=j; }).catch(()=>{});
+let player = null;
+function speak(text, lang){
+  const hit = rec && lang!=='es' && (rec[text]||[]).find(x=>x.lang===lang);
+  if(hit){ try{ window.speechSynthesis?.cancel(); player?.pause(); player = new Audio('../audio/'+hit.f); player.play().catch(()=>{}); return; }catch(e){} }
+  const v = pickVoice(lang);
+  if(v && window.speechSynthesis){
+    try{ speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.voice=v; u.lang=v.lang; u.rate=.85; speechSynthesis.speak(u); return; }catch(e){}
+  }
+  if(claudeTts){ claudeTts.speak(text,{language:LANG[lang].tts, rate:.85}).catch(()=>{}); return; }
+  if(!warned[lang]){ warned[lang]=1; toast(`No ${LANG[lang].name} voice on this device. Add one in your system's speech settings.`); }
+}
+const spokenForm = (c,lang,revealed) => lang==='es' && revealed ? esArticle(c.es.w,c.es.g)+' '+c.es.w : c[lang].w;
+
+// ---------- stats ----------
+function record(c, lang, ok){
+  const k = key(c,lang); const s = progress.stats[k] ||= {r:0,w:0,streak:0};
+  if(ok){ s.r++; s.streak++; } else { s.w++; s.streak=0; }
+  s.last = Date.now(); queueSave('progress');
+}
+function weight(c, lang){
+  const s = progress.stats[key(c,lang)];
+  if(!s) return 2.5;
+  let w = 1 + s.w*2.5/(1+s.r*.4);
+  if(s.streak>=3) w *= .25;
+  return Math.max(.12, w);
+}
+
+// ---------- game ----------
+const MODES = {
+  learn:{name:'Learn', desc:'Endless. Missed words come back more often.'},
+  clock:{name:'Beat the Clock', desc:'60 seconds. A miss costs 3 seconds.'},
+  sudden:{name:'Sudden Death', desc:'How long a streak can you keep?'},
+  compare:{name:'Hindi vs Marathi', desc:'Same meaning, back to back. Spot the switch.'},
+  sort:{name:'Sort It', desc:'Mix and match 8 words into gender buckets.'}
+};
+let G = null; // running game
+function poolItems(){
+  const langs = prefs.mode==='compare' ? ['hi','mr'] : prefs.langs;
+  const out=[];
+  for(const c of all) for(const l of langs) if(c[l]) out.push({c,lang:l});
+  return out;
+}
+function comparePool(){
+  return all.filter(c=>c.hi&&c.mr && (!prefs.diffOnly || c.hi.g!==c.mr.g));
+}
+function pickWeighted(items){
+  const recent = new Set(G.recent);
+  let cand = items.filter(it=>!recent.has(key(it.c,it.lang)));
+  if(!cand.length) cand = items;
+  const ws = cand.map(it=>weight(it.c,it.lang)); const tot = ws.reduce((a,b)=>a+b,0);
+  let r = Math.random()*tot; for(let i=0;i<cand.length;i++){ r-=ws[i]; if(r<=0) return cand[i]; } return cand[cand.length-1];
+}
+function nextItem(){
+  if(prefs.mode==='compare'){
+    if(!G.queue.length){
+      const pool = comparePool(); if(!pool.length) return null;
+      const recent = new Set(G.recentC); let cand = pool.filter(c=>!recent.has(c.id)); if(!cand.length) cand=pool;
+      const ws = cand.map(c=>weight(c,'hi')+weight(c,'mr')+(c.hi.g!==c.mr.g?1.5:0)); const tot=ws.reduce((a,b)=>a+b,0);
+      let r=Math.random()*tot, pick=cand[cand.length-1]; for(let i=0;i<cand.length;i++){ r-=ws[i]; if(r<=0){pick=cand[i];break;} }
+      G.recentC.push(pick.id); if(G.recentC.length>8) G.recentC.shift();
+      G.queue.push({c:pick,lang:'hi'},{c:pick,lang:'mr'});
+    }
+    return G.queue.shift();
+  }
+  const items = poolItems(); if(!items.length) return null;
+  const it = pickWeighted(items);
+  G.recent.push(key(it.c,it.lang)); if(G.recent.length>Math.min(10, Math.floor(items.length/2))) G.recent.shift();
+  return it;
+}
+
+function startGame(){
+  clearInterval(G?.tick);
+  G = {mode:prefs.mode, score:0, total:0, right:0, streak:0, missed:[], recent:[], recentC:[], queue:[], cur:null, next:null, locked:false, time:60, over:false, compareAns:{}};
+  $('#timerBar').hidden = G.mode!=='clock';
+  if(G.mode==='sort') return startSort();
+  G.cur = nextItem(); G.next = nextItem();
+  if(!G.cur){ $('#arena').innerHTML = `<div class="panel">No words match. Pick at least one language${prefs.mode==='compare'?' or turn off "differences only"':''}.</div>`; $('#hud').innerHTML=''; return; }
+  if(G.mode==='clock'){
+    G.end = Date.now()+60000;
+    G.tick = setInterval(()=>{ const left=Math.max(0,G.end-Date.now()); $('#timerFill').style.width=(left/600)+'%'; updateHud(); if(left<=0) endGame(); },200);
+  }
+  renderArena(); updateHud();
+}
+function updateHud(){
+  if(!G) return;
+  const m=G.mode; let left='', right='';
+  if(m==='clock'){ left=`<span class="big">${G.score}</span> correct`; right=`${Math.ceil(Math.max(0,G.end-Date.now())/1000)}s`; }
+  else if(m==='sudden'){ left=`Streak <span class="big">${G.streak}</span>`; right=`Best ${progress.best.sudden||0}`; }
+  else { const pct = G.total?Math.round(G.right/G.total*100):0; left=`<span class="big">${G.right}/${G.total}</span> ${G.total?pct+'%':''}`; right=`Streak ${G.streak}`; }
+  $('#hud').innerHTML = `<span>${left}</span><span>${right}</span>`;
+}
+function cardHTML(it, back){
+  const {c,lang}=it; const e=c[lang]; const s=progress.stats[key(c,lang)];
+  const seen = s ? `${s.r} right · ${s.w} wrong` : 'New word';
+  const tr = e.t ? `<div class="tr">${esc(e.t)}</div>` : '';
+  const en = prefs.showMeaning ? `<div class="en">“${esc(c.en)}”</div>` : '';
+  return `<div class="card${back?' back':''}" ${back?'aria-hidden="true"':'id="card" tabindex="0" aria-label="'+esc(LANG[lang].name+' word '+e.w)+'"'}>
+    <div class="lang">${LANG[lang].name}</div>
+    ${back?'':`<button class="spk" id="spk" aria-label="Pronounce">${SPK}</button>`}
+    <div class="word" lang="${lang}">${esc(e.w)}</div>${tr}${en}
+    <div class="stamp" id="stamp"></div>
+    <div class="seen">${seen}</div></div>`;
+}
+function renderArena(){
+  const lang = G.cur.lang; const gs = LANG[lang].genders;
+  $('#arena').innerHTML = `
+   <div class="stage" id="stage">
+     <div class="hint l">← Masculine</div><div class="hint r">Feminine →</div>
+     ${gs.includes('n')?'<div class="hint u">↑ Neuter</div>':''}
+     ${G.next?cardHTML(G.next,true):''}${cardHTML(G.cur,false)}
+   </div>
+   <div class="answers" style="margin-top:10px">
+     <button class="m" data-g="m">← Masc.<small>${esc(LANG[lang].native.m)}</small></button>
+     <button class="n" data-g="n" ${gs.includes('n')?'':'disabled title="No neuter in '+LANG[lang].name+'"'}>↑ Neuter<small>${gs.includes('n')?esc(LANG[lang].native.n):'not in '+LANG[lang].name}</small></button>
+     <button class="f" data-g="f">Fem. →<small>${esc(LANG[lang].native.f)}</small></button>
+   </div>
+   <div class="fb" id="fb" style="margin-top:10px"><small>Swipe the card or use ← ↑ → keys. Tap the speaker to hear it.</small></div>`;
+  $('#arena').querySelectorAll('.answers button').forEach(b=>b.onclick=()=>answer(b.dataset.g));
+  $('#spk').onclick = ev => { ev.stopPropagation(); speak(spokenForm(G.cur.c,G.cur.lang,false), G.cur.lang); };
+  $('#spk').onpointerdown = ev => ev.stopPropagation();
+  bindSwipe($('#card'));
+  if(prefs.autoSpeak && G.total>0) speak(spokenForm(G.cur.c,G.cur.lang,false), G.cur.lang);
+}
+function bindSwipe(card){
+  let sx=0, sy=0, dx=0, dy=0, drag=false;
+  const allowN = LANG[G.cur.lang].genders.includes('n');
+  card.onpointerdown = e => { if(G.locked) return; drag=true; sx=e.clientX; sy=e.clientY; dx=dy=0; card.setPointerCapture(e.pointerId); card.style.transition='none'; card.style.cursor='grabbing'; };
+  card.onpointermove = e => {
+    if(!drag) return; dx=e.clientX-sx; dy=e.clientY-sy;
+    card.style.transform = `translate(${dx}px,${dy}px) rotate(${dx/18}deg)`;
+    const st = $('#stamp'); const dir = dirOf(dx,dy,allowN,50);
+    if(dir){ st.textContent=GN[dir]; st.style.color=`var(--${dir})`; st.style.opacity=Math.min(1,(Math.max(Math.abs(dx),-dy)-30)/70); } else st.style.opacity=0;
+  };
+  const up = () => {
+    if(!drag) return; drag=false; card.style.cursor='';
+    const dir = dirOf(dx,dy,allowN,90);
+    if(dir) answer(dir); else { card.style.transition='transform .25s'; card.style.transform=''; $('#stamp').style.opacity=0; }
+  };
+  card.onpointerup = up; card.onpointercancel = up;
+}
+function dirOf(dx,dy,allowN,th){
+  if(allowN && -dy>th && -dy>Math.abs(dx)) return 'n';
+  if(dx<-th) return 'm'; if(dx>th) return 'f'; return null;
+}
+function answer(g){
+  if(!G || G.locked || G.over || !G.cur) return;
+  const {c,lang}=G.cur; const e=c[lang];
+  if(g==='n' && !LANG[lang].genders.includes('n')){ toast(`${LANG[lang].name} has no neuter gender.`); return; }
+  G.locked=true;
+  const ok = g===e.g; record(c,lang,ok);
+  G.total++; if(ok){G.right++;G.streak++;G.score++;} else {G.streak=0; G.missed.push({c,lang,guess:g}); if(G.mode==='clock') G.end-=3000;}
+  // fly out
+  const card=$('#card'); const off={m:'translate(-140%,0) rotate(-20deg)',f:'translate(140%,0) rotate(20deg)',n:'translate(0,-140%)'}[g];
+  card.style.transition='transform .28s ease-in, opacity .28s'; card.style.transform=off; card.style.opacity='0';
+  // feedback
+  const fb=$('#fb'); fb.className='fb '+(ok?'ok':'bad');
+  const cue = lang==='es' ? `${esArticle(e.w,e.g)} ${e.w}` : LANG[lang].cue[e.g].replace('…',e.w);
+  let cmp = ['hi','mr','es'].filter(l=>c[l]).map(l=>`<span>${LANG[l].name}: <b lang="${l}">${esc(c[l].w)}</b> ${pill(c[l].g)}</span>`).join('');
+  let extra='';
+  if(c.hi&&c.mr&&(lang==='hi'||lang==='mr')){
+    if(c.hi.g!==c.mr.g) extra = c.hi.w===c.mr.w ? `<small><b>Same word, different gender</b> in Hindi and Marathi.</small>` : `<small>Hindi and Marathi disagree on this one.</small>`;
+  }
+  if(lang==='es' && e.g==='f' && esArticle(e.w,e.g)==='el') extra += `<small>Feminine, but takes “el” because it starts with a stressed a-sound.</small>`;
+  fb.innerHTML = `<div class="head">${ok?'✓ Right':'✗ It’s'} ${pill(e.g)} <span lang="${lang}">${esc(cue)}</span></div><div class="cmp">${cmp}</div>${extra}`;
+  updateHud();
+  if(prefs.autoSpeak) speak(spokenForm(c,lang,true), lang);
+  if(G.mode==='sudden' && !ok){ setTimeout(endGame, 1400); return; }
+  const delay = G.mode==='clock' ? (ok?350:900) : (ok?900:1900);
+  G.advance = setTimeout(advance, delay);
+  fb.onclick = () => { clearTimeout(G.advance); advance(); };
+}
+function advance(){
+  if(!G || G.over) return;
+  G.cur = G.next || nextItem(); G.next = nextItem(); G.locked=false;
+  renderArena(); updateHud();
+}
+function endGame(){
+  if(!G || G.over) return; G.over=true; clearInterval(G.tick); clearTimeout(G.advance);
+  const m=G.mode; const score = m==='learn'||m==='compare' ? G.right : G.score;
+  const prev = progress.best[m]||0; const isBest = (m==='clock'||m==='sudden'||m==='sort') && score>prev;
+  if(isBest){ progress.best[m]=score; queueSave('progress'); }
+  const missed = G.missed.slice(-12).map(x=>`<div class="item"><div><span class="en">${esc(x.c.en)}</span> · <span lang="${x.lang}">${esc(x.c[x.lang].w)}</span> <small class="kbd">${LANG[x.lang].name}</small></div><div>${pill(x.c[x.lang].g)}</div></div>`).join('');
+  const ov=document.createElement('div'); ov.className='overlay';
+  ov.innerHTML = `<div class="dialog" role="dialog" aria-modal="true">
+    <h2>${isBest?'New best!':(m==='sudden'?'Streak over':'Round over')}</h2>
+    <div class="grid3"><div class="stat"><span class="label">Score</span><b>${score}</b></div><div class="stat"><span class="label">Best</span><b>${progress.best[m]||score}</b></div><div class="stat"><span class="label">Accuracy</span><b>${G.total?Math.round(G.right/G.total*100):0}%</b></div></div>
+    ${missed?`<div><div class="label">Missed this round</div><div class="list">${missed}</div></div>`:'<p>No misses. Clean run.</p>'}
+    <div class="row"><button class="btn primary" id="again">Play again</button><button class="btn" id="close">Close</button></div></div>`;
+  document.body.append(ov);
+  ov.querySelector('#again').onclick=()=>{ov.remove();startGame();};
+  ov.querySelector('#close').onclick=()=>{ov.remove(); $('#arena').innerHTML=`<div class="row"><button class="btn primary" id="startBtn">Start ${esc(MODES[prefs.mode].name)}</button></div>`; $('#startBtn').onclick=startGame; $('#timerBar').hidden=true;};
+  ov.querySelector('#again').focus();
+  renderStats();
+}
+
+// ---------- Sort It ----------
+function startSort(){
+  const items = shuffle(poolItems()).sort((a,b)=>weight(b.c,b.lang)*Math.random()-weight(a.c,a.lang)*Math.random()).slice(0,8);
+  if(!items.length){ $('#arena').innerHTML='<div class="panel">Pick at least one language.</div>'; return; }
+  G.sort = {items, place:{}, sel:null, checked:false}; G.round=(G.round||0);
+  renderSort(); updateSortHud();
+}
+function updateSortHud(){ $('#hud').innerHTML = `<span><span class="big">${G.right}/${G.total}</span> sorted right</span><span>Best round ${progress.best.sort||0}/8</span>`; }
+function renderSort(){
+  const S=G.sort; const gs = new Set(S.items.flatMap(it=>LANG[it.lang].genders));
+  const tile = (it,i) => { const e=it.c[it.lang]; const st = S.checked ? (S.place[i]===e.g?' ok':' bad') : '';
+    return `<button class="tile${st}" data-i="${i}" aria-pressed="${S.sel===i}"><span class="dv" lang="${it.lang}">${esc(e.w)}</span><small>${LANG[it.lang].name} · ${esc(it.c.en)}</small>${S.checked&&S.place[i]!==e.g?pill(e.g):''}</button>`; };
+  const loose = S.items.map((it,i)=>S.place[i]?'':tile(it,i)).join('');
+  const bucket = g => `<div class="bucket ${g}" data-b="${g}" role="button" tabindex="0"><b>${GN[g]}</b>${S.items.map((it,i)=>S.place[i]===g?tile(it,i):'').join('')}</div>`;
+  $('#arena').innerHTML = `<div class="kbd">Tap a word, then tap its bucket. Tap a placed word to move it. Neuter only fits Marathi.</div>
+    <div class="sortgrid">${loose||'<span class="kbd">All placed.</span>'}</div>
+    <div class="buckets">${['m','f','n'].filter(g=>gs.has(g)).map(bucket).join('')}</div>
+    <div class="row" style="margin-top:10px">${S.checked?'<button class="btn primary" id="sortNext">Next round</button><button class="btn" id="sortEnd">Finish</button>':`<button class="btn primary" id="sortCheck" ${Object.keys(S.place).length<S.items.length?'disabled':''}>Check</button>`}</div>`;
+  $('#arena').querySelectorAll('.tile').forEach(t=>t.onclick=ev=>{ ev.stopPropagation(); if(S.checked){ const it=S.items[+t.dataset.i]; speak(spokenForm(it.c,it.lang,true),it.lang); return; } S.sel = S.sel===+t.dataset.i?null:+t.dataset.i; speak(spokenForm(S.items[+t.dataset.i].c,S.items[+t.dataset.i].lang,false),S.items[+t.dataset.i].lang); renderSort(); });
+  $('#arena').querySelectorAll('.bucket').forEach(b=>{ const act=()=>{ if(S.checked||S.sel==null) return; const it=S.items[S.sel]; if(b.dataset.b==='n'&&!LANG[it.lang].genders.includes('n')){toast(`${LANG[it.lang].name} has no neuter.`);return;} S.place[S.sel]=b.dataset.b; S.sel=null; renderSort(); }; b.onclick=act; b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();act();}}; });
+  const chk=$('#sortCheck'); if(chk) chk.onclick=()=>{ S.checked=true; let n=0; S.items.forEach((it,i)=>{const ok=S.place[i]===it.c[it.lang].g; record(it.c,it.lang,ok); G.total++; if(ok){G.right++;n++;} else G.missed.push({c:it.c,lang:it.lang});}); G.score=Math.max(G.score,n); if(n>(progress.best.sort||0)){progress.best.sort=n; queueSave('progress'); toast('New best round!');} renderSort(); updateSortHud(); };
+  const nx=$('#sortNext'); if(nx) nx.onclick=startSortRound;
+  const en=$('#sortEnd'); if(en) en.onclick=endGame;
+}
+function startSortRound(){ const keep={right:G.right,total:G.total,missed:G.missed,score:G.score}; startSort(); Object.assign(G,keep); updateSortHud(); }
+
+// ---------- play setup UI ----------
+function renderSetup(){
+  $('#modes').innerHTML = Object.entries(MODES).map(([k,m])=>`<button class="mode" data-mode="${k}" aria-pressed="${prefs.mode===k}"><b>${m.name}</b><span>${m.desc}</span></button>`).join('');
+  $('#modes').querySelectorAll('.mode').forEach(b=>b.onclick=()=>{ prefs.mode=b.dataset.mode; savePrefs(); renderSetup(); startGame(); });
+  $('#langPick').hidden = prefs.mode==='compare';
+  $('#langs').innerHTML = Object.entries(LANG).map(([k,l])=>`<button class="chip" data-lang="${k}" aria-pressed="${prefs.langs.includes(k)}">${l.name}${k==='mr'?' · 3 genders':''}</button>`).join('');
+  $('#langs').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{ const l=b.dataset.lang; prefs.langs = prefs.langs.includes(l)?prefs.langs.filter(x=>x!==l):[...prefs.langs,l]; savePrefs(); renderSetup(); startGame(); });
+  $('#opts').innerHTML = `<label class="toggle"><input type="checkbox" id="oSpeak" ${prefs.autoSpeak?'checked':''}> Speak words aloud</label>
+    <label class="toggle"><input type="checkbox" id="oMean" ${prefs.showMeaning?'checked':''}> Show English meaning</label>
+    ${prefs.mode==='compare'?`<label class="toggle"><input type="checkbox" id="oDiff" ${prefs.diffOnly?'checked':''}> Only words where they differ</label>`:''}
+    <button class="btn" id="restart" style="margin-left:auto">Restart</button>`;
+  $('#oSpeak').onchange=e=>{prefs.autoSpeak=e.target.checked;savePrefs();};
+  $('#oMean').onchange=e=>{prefs.showMeaning=e.target.checked;savePrefs(); if(G&&G.cur&&!G.locked&&G.mode!=='sort') renderArena();};
+  const od=$('#oDiff'); if(od) od.onchange=e=>{prefs.diffOnly=e.target.checked;savePrefs();startGame();};
+  $('#restart').onclick=startGame;
+}
+document.addEventListener('keydown', e=>{
+  if($('#p-play').hidden || e.target.matches('input,textarea,select') || document.querySelector('.overlay')) return;
+  const map={ArrowLeft:'m',ArrowRight:'f',ArrowUp:'n'};
+  if(map[e.key] && G && G.mode!=='sort'){ e.preventDefault(); answer(map[e.key]); }
+  if(e.key===' ' && G?.cur && G.mode!=='sort'){ e.preventDefault(); speak(spokenForm(G.cur.c,G.cur.lang,G.locked),G.cur.lang); }
+});
+
+// ---------- Words tab ----------
+function renderWords(){
+  const q = $('#q').value.trim().toLowerCase(); const f = $('#filter').value;
+  const rows = all.filter(c=>{
+    if(f==='diff' && !(c.hi&&c.mr&&c.hi.g!==c.mr.g)) return false;
+    if(f==='same' && !(c.hi&&c.mr&&c.hi.g!==c.mr.g&&c.hi.w===c.mr.w)) return false;
+    if(f==='neuter' && !(c.mr&&c.mr.g==='n')) return false;
+    if(f==='custom' && !c.custom) return false;
+    if(f==='missed' && !['hi','mr','es'].some(l=>c[l]&&progress.stats[key(c,l)]?.w)) return false;
+    if(!q) return true;
+    return [c.en,c.hi?.w,c.hi?.t,c.mr?.w,c.mr?.t,c.es?.w].some(x=>x&&x.toLowerCase().includes(q));
+  });
+  $('#wordCount').textContent = `${rows.length} of ${all.length} words · tap a word to hear it`;
+  $('#wordList').innerHTML = rows.map(c=>{
+    const forms = ['hi','mr','es'].filter(l=>c[l]).map(l=>{ const e=c[l]; const s=progress.stats[key(c,l)];
+      return `<button class="form-w" data-id="${esc(c.id)}" data-l="${l}"><span class="kbd">${LANG[l].name.slice(0,2)}</span> <span class="dv" lang="${l}">${l==='es'?esc(esArticle(e.w,e.g)+' '+e.w):esc(e.w)}</span>${e.t?` <span class="kbd">${esc(e.t)}</span>`:''} ${pill(e.g, e.g.toUpperCase())}${s?` <span class="kbd">${s.r}✓ ${s.w}✗</span>`:''}</button>`; }).join('');
+    const diff = c.hi&&c.mr&&c.hi.g!==c.mr.g ? `<span class="diff">${c.hi.w===c.mr.w?'same word · gender flips':'hi ≠ mr'}</span>` : '';
+    return `<div class="item"><div class="en">${esc(c.en)} ${diff}</div><div>${c.custom?`<button class="btn danger" data-del="${esc(c.id)}" style="padding:2px 10px">Remove</button>`:''}</div><div class="forms">${forms}</div></div>`;
+  }).join('') || '<p class="kbd">No words match.</p>';
+  $('#wordList').querySelectorAll('.form-w').forEach(b=>b.onclick=()=>{ const c=byId[b.dataset.id]; speak(spokenForm(c,b.dataset.l,true), b.dataset.l); });
+  $('#wordList').querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{ wordsDoc.custom = wordsDoc.custom.filter(x=>x.id!==b.dataset.del); rebuild(); queueSave('words'); renderWords(); toast('Removed'); });
+}
+$('#q').oninput = renderWords; $('#filter').onchange = renderWords;
+function addCustom(list){
+  let n=0;
+  for(const p of list){ const c=parseLine(p,'c'+Date.now().toString(36)+Math.random().toString(36).slice(2,6));
+    const valid = (l,gs)=>!c[l] || gs.includes(c[l].g);
+    if(!c.en || !(c.hi||c.mr||c.es) || !valid('hi',['m','f']) || !valid('mr',['m','f','n']) || !valid('es',['m','f'])) continue;
+    wordsDoc.custom.push(c); n++; }
+  if(n){ rebuild(); queueSave('words'); renderWords(); }
+  return n;
+}
+$('#addBtn').onclick = () => {
+  const v = id => $(id).value.trim();
+  const n = addCustom([[v('#aEn'),v('#aHi'),v('#aHiT'),v('#aHiG'),v('#aMr'),v('#aMrT'),v('#aMrG'),v('#aEs'),v('#aEsG')]]);
+  if(n){ ['#aEn','#aHi','#aHiT','#aMr','#aMrT','#aEs'].forEach(id=>$(id).value=''); ['#aHiG','#aMrG','#aEsG'].forEach(id=>$(id).value=''); toast('Word added'); }
+  else toast('Add an English meaning plus at least one word with its gender.');
+};
+function parseCSV(text){
+  return text.split(/\r?\n/).filter(l=>l.trim()).map(line=>{ const out=[]; let cur='',q=false;
+    for(let i=0;i<line.length;i++){ const ch=line[i]; if(q){ if(ch==='"'&&line[i+1]==='"'){cur+='"';i++;} else if(ch==='"') q=false; else cur+=ch; } else if(ch==='"') q=true; else if(ch===','){out.push(cur);cur='';} else cur+=ch; }
+    out.push(cur); return out.map(s=>s.trim()); }).filter(r=>r[0].toLowerCase()!=='english');
+}
+$('#bulkBtn').onclick = () => { const rows=parseCSV($('#bulk').value); const n=addCustom(rows); toast(n?`Imported ${n} of ${rows.length} words`:'Nothing imported. Check the column order and genders (m/f/n).'); if(n) $('#bulk').value=''; };
+
+// ---------- Progress tab ----------
+function renderStats(){
+  $('#langStats').innerHTML = Object.entries(LANG).map(([l,L])=>{
+    const words = all.filter(c=>c[l]); let r=0,w=0,seen=0,mast=0;
+    for(const c of words){ const s=progress.stats[key(c,l)]; if(s){seen++; r+=s.r; w+=s.w; if(s.streak>=3) mast++;} }
+    const acc = r+w ? Math.round(r/(r+w)*100) : 0;
+    return `<div class="panel stat"><span class="label">${L.name}</span><b>${acc}%</b><span class="kbd">${r} right · ${w} wrong</span><div class="bar"><i style="width:${words.length?mast/words.length*100:0}%"></i></div><span class="kbd">${mast} mastered · ${seen}/${words.length} seen</span></div>`;
+  }).join('');
+  $('#bests').innerHTML = [['clock','Beat the Clock','correct in 60s'],['sudden','Sudden Death','streak'],['sort','Sort It','of 8 in a round']].map(([k,n,u])=>`<div class="stat"><span class="label">${n}</span><b>${progress.best[k]||0}</b><span class="kbd">${u}</span></div>`).join('');
+  const rows = []; for(const c of all) for(const l of ['hi','mr','es']) if(c[l]){ const s=progress.stats[key(c,l)]; if(s) rows.push({c,l,s}); }
+  const line = ({c,l,s}) => `<div class="item"><div><span class="en">${esc(c.en)}</span> · <span lang="${l}">${esc(c[l].w)}</span> <small class="kbd">${LANG[l].name} · ${s.r}✓ ${s.w}✗</small></div><div>${pill(c[l].g)}</div></div>`;
+  const missed = rows.filter(x=>x.s.w>0).sort((a,b)=>(b.s.w-b.s.r*.5)-(a.s.w-a.s.r*.5)).slice(0,15);
+  $('#missed').innerHTML = missed.map(line).join('') || '<p class="kbd">No misses yet. Play a round and they show up here.</p>';
+  const mastered = rows.filter(x=>x.s.streak>=3).sort((a,b)=>b.s.streak-a.s.streak).slice(0,15);
+  $('#mastered').innerHTML = mastered.map(line).join('') || '<p class="kbd">Get a word right 3 times in a row to master it.</p>';
+}
+const csvCell = v => /[",\n]/.test(String(v??'')) ? '"'+String(v).replace(/"/g,'""')+'"' : String(v??'');
+function buildExport(kind){
+  const d = new Date().toISOString().slice(0,10);
+  if(kind==='backup') return {name:`linga-swipe-backup-${d}.json`, text: JSON.stringify({app:'linga-swipe', version:1, exportedAt:new Date().toISOString(), progress, custom:wordsDoc.custom}, null, 1)};
+  if(kind==='results'){
+    const lines=['language,word,transliteration,english,gender,right,wrong,current_streak,last_seen'];
+    for(const c of all) for(const l of ['hi','mr','es']) if(c[l]){ const s=progress.stats[key(c,l)]; if(!s) continue;
+      lines.push([LANG[l].name,c[l].w,c[l].t||'',c.en,GN[c[l].g],s.r,s.w,s.streak,s.last?new Date(s.last).toISOString():''].map(csvCell).join(',')); }
+    return {name:`linga-swipe-results-${d}.csv`, text: lines.join('\n')};
+  }
+  const lines=['english,hindi,hindi_translit,hindi_gender,marathi,marathi_translit,marathi_gender,spanish,spanish_gender'];
+  for(const c of all) lines.push([c.en,c.hi?.w,c.hi?.t,c.hi?.g,c.mr?.w,c.mr?.t,c.mr?.g,c.es?.w,c.es?.g].map(csvCell).join(','));
+  return {name:`linga-swipe-words-${d}.csv`, text: lines.join('\n')};
+}
+let downloads=null; const dlReady = (window.claude?.use ? claude.use('downloads') : Promise.resolve(null)).then(x=>downloads=x).catch(()=>null);
+document.querySelectorAll('[data-exp]').forEach(b=>b.onclick=()=>{
+  const {name,text} = buildExport(b.dataset.exp); $('#expOut').value = text;
+  if(downloads) downloads.save({filename:name, data:text}).then(()=>toast('Saved '+name)).catch(()=>toast('Not saved as a file. Copy it from the box below.'));
+  else if(!window.claude){ try{ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([text],{type:name.endsWith('.json')?'application/json':'text/csv'})); a.download=name; document.body.append(a); a.click(); a.remove(); toast('Saved '+name); }catch(e){ toast('Shown below. Use Copy.'); } }
+  else toast('Shown below. Use Copy.');
+});
+$('#copyBtn').onclick = () => { const t=$('#expOut'); navigator.clipboard?.writeText(t.value).then(()=>toast('Copied')).catch(()=>{t.select();toast('Selected. Press Ctrl/⌘+C.');}) ?? (t.select(), toast('Selected. Press Ctrl/⌘+C.')); };
+$('#restoreBtn').onclick = () => {
+  try{ const d=JSON.parse($('#restoreIn').value); if(d.app!=='linga-swipe') throw 0;
+    progress = {stats:{},best:{},...d.progress}; wordsDoc = {custom:d.custom||[]}; rebuild(); queueSave('progress'); queueSave('words'); renderStats(); renderWords(); toast('Backup restored'); $('#restoreIn').value=''; }
+  catch(e){ toast('That isn’t a Linga Swipe backup. Paste the full JSON export.'); }
+};
+$('#resetBtn').onclick = () => { $('#resetConfirm').hidden=false; };
+$('#resetYes').onclick = () => { progress={stats:{},best:{}}; queueSave('progress'); renderStats(); $('#resetConfirm').hidden=true; toast('Progress cleared'); };
+
+// ---------- tabs ----------
+document.querySelectorAll('nav [role=tab]').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('nav [role=tab]').forEach(x=>x.setAttribute('aria-selected', x===t));
+  ['play','words','stats'].forEach(p=>$('#p-'+p).hidden = p!==t.dataset.tab);
+  if(t.dataset.tab==='words') renderWords(); if(t.dataset.tab==='stats') renderStats();
+});
+
+renderSetup(); startGame(); renderWords(); renderStats(); initCloud();
+</script>
+
+</body>
+</html>
