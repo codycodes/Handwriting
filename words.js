@@ -407,11 +407,15 @@
   const saveCache = () => { try { localStorage.setItem(CACHE_KEY, JSON.stringify(cache)); } catch (_) {} };
   const stripHtml = (h) => { const d = document.createElement('div'); d.innerHTML = h; return (d.textContent || '').replace(/\s+/g, ' ').trim(); };
   const custom = () => { try { return JSON.parse(localStorage.getItem('penmanship-pad:lists') || '[]') || []; } catch (_) { return []; } };
+  const fragments = () => { try { return JSON.parse(localStorage.getItem('penmanship-pad:fragments') || '[]') || []; } catch (_) { return []; } };
 
   function local(word) {
     const e = DICT.get(word);
     if (e) return { w: word, langs: e.langs, m: e.m, src: 'built-in' };
     for (const l of custom()) { const x = l.words.find((y) => y.w === word); if (x && x.m) return { w: word, langs: x.langs || [], m: x.m, src: l.name }; }
+    // Sentences you saved (Saved fragments), with the translation you pasted under them.
+    const bare = (t) => t.replace(/[^\p{L}\p{M}\p{N}]+/gu, '');
+    for (const f of fragments()) if (f.m && bare(f.t) === bare(word)) return { w: word, langs: f.langs || [], m: f.m, src: 'Saved' };
     const c = cache['def:' + word];
     if (c) return c.none ? null : c;
     return undefined; // not looked up yet
