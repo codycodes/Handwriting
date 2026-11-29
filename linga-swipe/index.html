@@ -17,19 +17,19 @@
 :root{
   --bg:#F3F4F8; --surface:#FFFFFF; --sunk:#E7E9F1; --fg:#191B2A; --muted:#5D6280; --line:#D5D8E4;
   --m:#1F5FB0; --m-soft:#DCE8F8; --f:#B3245A; --f-soft:#F8DDE7; --n:#8A6500; --n-soft:#F5EAC9;
-  --ok:#1E7F4F; --bad:#C0392B; --accent:#3B3FB6;
+  --ok:#1E7F4F; --bad:#C0392B; --accent:#3B3FB6; --ok-soft:#DDF3E7; --bad-soft:#FBE1DE; --on-sem:#FFFFFF;
   --display:"Baloo 2","Mukta",system-ui,sans-serif; --body:"Mukta",system-ui,-apple-system,"Segoe UI",sans-serif;
   --shadow:0 10px 30px rgba(25,27,60,.12);
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#12131C; --surface:#1C1E2B; --sunk:#262938; --fg:#ECEDF5; --muted:#A2A6C2; --line:#33374A;
   --m:#6FA8F0; --m-soft:#1D2F4C; --f:#F27AA6; --f-soft:#46203A; --n:#E3BC4E; --n-soft:#3F3318;
-  --ok:#4CC98A; --bad:#F07467; --accent:#9A9DF5; --shadow:0 10px 30px rgba(0,0,0,.45); color-scheme:dark}}
+  --ok:#4CC98A; --bad:#F07467; --accent:#9A9DF5; --ok-soft:#173A29; --bad-soft:#47201C; --on-sem:#12131C; --shadow:0 10px 30px rgba(0,0,0,.45); color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#12131C; --surface:#1C1E2B; --sunk:#262938; --fg:#ECEDF5; --muted:#A2A6C2; --line:#33374A;
   --m:#6FA8F0; --m-soft:#1D2F4C; --f:#F27AA6; --f-soft:#46203A; --n:#E3BC4E; --n-soft:#3F3318;
-  --ok:#4CC98A; --bad:#F07467; --accent:#9A9DF5; --shadow:0 10px 30px rgba(0,0,0,.45); color-scheme:dark}
-html,body{height:100%}
+  --ok:#4CC98A; --bad:#F07467; --accent:#9A9DF5; --ok-soft:#173A29; --bad-soft:#47201C; --on-sem:#12131C; --shadow:0 10px 30px rgba(0,0,0,.45); color-scheme:dark}
+html,body{height:100%;overflow-x:clip}
 body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.45;overscroll-behavior:none}
 *{box-sizing:border-box}
 button,input,select,textarea{font:inherit;color:inherit}
@@ -74,7 +74,16 @@ section[role="tabpanel"]{display:flex;flex-direction:column;gap:14px;padding-top
 .card .stamp{position:absolute;top:44%;font-family:var(--display);font-weight:800;font-size:1.6rem;padding:2px 14px;border:3px solid currentColor;border-radius:10px;opacity:0;transform:rotate(-10deg);pointer-events:none}
 .card .seen{position:absolute;bottom:12px;font-size:.78rem;color:var(--muted)}
 .fb{border-radius:14px;padding:12px 14px;background:var(--surface);border:1.5px solid var(--line);display:flex;flex-direction:column;gap:4px;min-height:64px}
-.fb.ok{border-color:var(--ok)} .fb.bad{border-color:var(--bad)}
+.fb.ok{border-color:var(--ok);background:var(--ok-soft)} .fb.bad{border-color:var(--bad);background:var(--bad-soft)}
+.fb.ok .head{color:var(--ok)} .fb.bad .head{color:var(--bad)} .fb.ok .head,.fb.bad .head{font-size:1.1rem}
+.verdict{position:absolute;left:50%;top:45%;z-index:4;pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 26px;border-radius:20px;font-family:var(--display);font-weight:800;color:var(--on-sem);box-shadow:var(--shadow);transform:translate(-50%,-50%);text-align:center;white-space:nowrap}
+.verdict .v-big{font-size:2.2rem;line-height:1.05}
+.verdict .v-sub{font-size:1.1rem;font-weight:700}
+.verdict .v-small{font-size:.85rem;font-weight:600;opacity:.85}
+.verdict.ok{background:var(--ok)} .verdict.bad{background:var(--bad)}
+.flash{position:fixed;inset:0;pointer-events:none;z-index:15;border:12px solid var(--bad);opacity:0}
+.fxlayer{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:25}
+.confetti{position:absolute;left:0;top:0;pointer-events:none;z-index:25;font-size:26px;line-height:1;will-change:transform}
 .fb .head{font-weight:700;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .fb .cmp{display:flex;gap:6px;flex-wrap:wrap;font-size:.92rem}
 .fb small{color:var(--muted)}
@@ -517,6 +526,47 @@ function speak(text, lang){
 }
 const spokenForm = (c,lang,revealed) => lang==='es' && revealed ? esArticle(c.es.w,c.es.g)+' '+c.es.w : c[lang].w;
 
+// ---------- celebration & miss feedback ----------
+const reduceMotion = (()=>{ try{ return matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){ return false; } })();
+const CONFETTI = ['🎉','✨','⭐','🎊','💫','🌟','🥳'];
+const STREAK_SET = ['🔥','🎉','🏆','✨','🌟','💥'];
+const ARROW = {m:'←', f:'→', n:'↑'};
+function confetti(x, y, n=26, set=CONFETTI){
+  if(reduceMotion || !Element.prototype.animate) return;
+  for(let i=0;i<n;i++){
+    const s=document.createElement('span'); s.className='confetti'; s.setAttribute('aria-hidden','true');
+    s.textContent = set[Math.random()*set.length|0]; fxLayer().append(s);
+    const ang = -Math.PI/2 + (Math.random()-.5)*Math.PI*1.3, v = 160+Math.random()*230;
+    const dx = Math.cos(ang)*v, dy = Math.sin(ang)*v, rot = (Math.random()-.5)*720, sc = .7+Math.random()*.8;
+    s.animate([
+      {transform:`translate(${x}px,${y}px) translate(-50%,-50%) scale(${sc*.4})`, opacity:1},
+      {transform:`translate(${x+dx}px,${y+dy}px) translate(-50%,-50%) rotate(${rot/2}deg) scale(${sc})`, opacity:1, offset:.45},
+      {transform:`translate(${x+dx*1.3}px,${y+dy+380}px) translate(-50%,-50%) rotate(${rot}deg) scale(${sc})`, opacity:0}
+    ], {duration:1100+Math.random()*700, easing:'cubic-bezier(.2,.7,.4,1)'}).onfinish = () => s.remove();
+  }
+}
+function fxLayer(){ let l=document.querySelector('.fxlayer'); if(!l){ l=document.createElement('div'); l.className='fxlayer'; l.setAttribute('aria-hidden','true'); document.body.append(l); } return l; }
+function burstAt(el, n, set){ if(!el) return; const r=el.getBoundingClientRect(); confetti(r.left+r.width/2, r.top+r.height*.45, n, set); }
+function missFx(el){
+  try{ navigator.vibrate?.(120); }catch(e){}
+  if(reduceMotion || !Element.prototype.animate) return;
+  el?.animate([{transform:'translateX(0)'},{transform:'translateX(-12px)'},{transform:'translateX(10px)'},{transform:'translateX(-7px)'},{transform:'translateX(4px)'},{transform:'translateX(0)'}], {duration:420});
+  const f=document.createElement('div'); f.className='flash'; f.setAttribute('aria-hidden','true'); document.body.append(f);
+  f.animate([{opacity:0},{opacity:.9,offset:.25},{opacity:0}], {duration:650}).onfinish = () => f.remove();
+}
+function showVerdict(ok, g, picked){
+  const stage=$('#stage'); if(!stage) return;
+  stage.querySelector('.verdict')?.remove();
+  const v=document.createElement('div'); v.className='verdict '+(ok?'ok':'bad'); v.setAttribute('role','status');
+  v.innerHTML = ok
+    ? `<span class="v-big">✓ Correct!</span><span class="v-sub">${ARROW[g]} ${GN[g]}</span>${G.streak>=3?`<span class="v-small">🔥 ${G.streak} in a row</span>`:''}`
+    : `<span class="v-big">✗ Not quite</span><span class="v-sub">It’s ${GN[g]} ${ARROW[g]}</span><span class="v-small">You picked ${GN[picked]}</span>`;
+  stage.append(v);
+  if(!reduceMotion && v.animate) v.animate([{transform:'translate(-50%,-50%) scale(.4)',opacity:0},{transform:'translate(-50%,-50%) scale(1.12)',opacity:1,offset:.6},{transform:'translate(-50%,-50%) scale(1)',opacity:1}], {duration:320, easing:'ease-out'});
+  if(ok){ const big = G.streak>0 && G.streak%5===0; burstAt(stage, big?60:26, big?STREAK_SET:CONFETTI); }
+  else missFx(stage);
+}
+
 // ---------- stats ----------
 function record(c, lang, ok){
   const k = key(c,lang); const s = progress.stats[k] ||= {r:0,w:0,streak:0};
@@ -667,11 +717,12 @@ function answer(g){
     if(c.hi.g!==c.mr.g) extra = c.hi.w===c.mr.w ? `<small><b>Same word, different gender</b> in Hindi and Marathi.</small>` : `<small>Hindi and Marathi disagree on this one.</small>`;
   }
   if(lang==='es' && e.g==='f' && esArticle(e.w,e.g)==='el') extra += `<small>Feminine, but takes “el” because it starts with a stressed a-sound.</small>`;
-  fb.innerHTML = `<div class="head">${ok?'✓ Right':'✗ It’s'} ${pill(e.g)} <span lang="${lang}">${esc(cue)}</span></div><div class="cmp">${cmp}</div>${extra}`;
+  fb.innerHTML = `<div class="head">${ok?'✓ Correct:':'✗ Not quite. It’s'} ${pill(e.g)} <span lang="${lang}">${esc(cue)}</span></div><div class="cmp">${cmp}</div>${extra}`;
   updateHud();
+  showVerdict(ok, e.g, g);
   if(prefs.autoSpeak) speak(spokenForm(c,lang,true), lang);
   if(G.mode==='sudden' && !ok){ setTimeout(endGame, 1400); return; }
-  const delay = G.mode==='clock' ? (ok?350:900) : (ok?900:1900);
+  const delay = G.mode==='clock' ? (ok?500:1100) : (ok?1100:2200);
   G.advance = setTimeout(advance, delay);
   fb.onclick = () => { clearTimeout(G.advance); advance(); };
 }
@@ -719,7 +770,7 @@ function renderSort(){
     <div class="row" style="margin-top:10px">${S.checked?'<button class="btn primary" id="sortNext">Next round</button><button class="btn" id="sortEnd">Finish</button>':`<button class="btn primary" id="sortCheck" ${Object.keys(S.place).length<S.items.length?'disabled':''}>Check</button>`}</div>`;
   $('#arena').querySelectorAll('.tile').forEach(t=>t.onclick=ev=>{ ev.stopPropagation(); if(S.checked){ const it=S.items[+t.dataset.i]; speak(spokenForm(it.c,it.lang,true),it.lang); return; } S.sel = S.sel===+t.dataset.i?null:+t.dataset.i; speak(spokenForm(S.items[+t.dataset.i].c,S.items[+t.dataset.i].lang,false),S.items[+t.dataset.i].lang); renderSort(); });
   $('#arena').querySelectorAll('.bucket').forEach(b=>{ const act=()=>{ if(S.checked||S.sel==null) return; const it=S.items[S.sel]; if(b.dataset.b==='n'&&!LANG[it.lang].genders.includes('n')){toast(`${LANG[it.lang].name} has no neuter.`);return;} S.place[S.sel]=b.dataset.b; S.sel=null; renderSort(); }; b.onclick=act; b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();act();}}; });
-  const chk=$('#sortCheck'); if(chk) chk.onclick=()=>{ S.checked=true; let n=0; S.items.forEach((it,i)=>{const ok=S.place[i]===it.c[it.lang].g; record(it.c,it.lang,ok); G.total++; if(ok){G.right++;n++;} else G.missed.push({c:it.c,lang:it.lang});}); G.score=Math.max(G.score,n); if(n>(progress.best.sort||0)){progress.best.sort=n; queueSave('progress'); toast('New best round!');} renderSort(); updateSortHud(); };
+  const chk=$('#sortCheck'); if(chk) chk.onclick=()=>{ S.checked=true; let n=0; S.items.forEach((it,i)=>{const ok=S.place[i]===it.c[it.lang].g; record(it.c,it.lang,ok); G.total++; if(ok){G.right++;n++;} else G.missed.push({c:it.c,lang:it.lang});}); G.score=Math.max(G.score,n); if(n>(progress.best.sort||0)){progress.best.sort=n; queueSave('progress'); toast('New best round!');} renderSort(); updateSortHud(); if(n>=5) burstAt($('.buckets'), n===8?60:30, n===8?STREAK_SET:CONFETTI); else missFx($('.buckets')); toast(n===8?'Perfect round! 8/8':`${n}/8 right. Red tiles show the right gender.`); };
   const nx=$('#sortNext'); if(nx) nx.onclick=startSortRound;
   const en=$('#sortEnd'); if(en) en.onclick=endGame;
 }
