@@ -36,7 +36,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
-.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 32px}
+.wrap{min-height:100%;display:flex;flex-direction:column;max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 12px}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:12px 8px;display:flex;flex-direction:column;gap:10px}
 .brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .brand h1{font-family:var(--display);font-weight:800;font-size:1.6rem;margin:0;letter-spacing:-.01em}
@@ -59,13 +59,15 @@ section[role="tabpanel"]{display:flex;flex-direction:column;gap:14px;padding-top
 .hud .big{font-family:var(--display);font-size:1.3rem}
 .timer{height:6px;background:var(--sunk);border-radius:3px;overflow:hidden}
 .timer i{display:block;height:100%;background:var(--accent);width:100%;transition:width .2s linear}
-.stage{position:relative;height:min(52vh,440px);min-height:340px;touch-action:none;user-select:none;-webkit-user-select:none}
+#p-play{flex:1;min-height:0}
+#arena{flex:1;display:flex;flex-direction:column;min-height:0}
+.stage{position:relative;flex:1;min-height:255px;max-height:520px;touch-action:none;user-select:none;-webkit-user-select:none}
 .card{position:absolute;inset:8px 2px;background:var(--surface);border-radius:22px;box-shadow:var(--shadow);border:2px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:56px 16px 76px;text-align:center;touch-action:none;will-change:transform;cursor:grab;overflow:hidden}
 .card.back{transform:scale(.95) translateY(12px);opacity:.55;box-shadow:none;cursor:default}
 .card .lang{position:absolute;top:14px;left:16px;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .card .spk{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:var(--sunk);display:grid;place-items:center}
 .card .spk svg{width:22px;height:22px;fill:var(--fg)}
-.card .word{font-family:var(--display);font-weight:700;font-size:clamp(2.4rem,11vw,3.6rem);line-height:1.15;overflow-wrap:anywhere}
+.card .word{font-family:var(--display);font-weight:700;font-size:clamp(2.2rem,10vw,3.4rem);line-height:1.15;overflow-wrap:anywhere}
 .card .tr{color:var(--muted);font-size:1.05rem;font-style:italic}
 .card .en{font-size:1rem;font-weight:500}
 .card .stamp{position:absolute;top:44%;font-family:var(--display);font-weight:800;font-size:1.6rem;padding:2px 14px;border:3px solid currentColor;border-radius:10px;opacity:0;transform:rotate(-10deg);pointer-events:none}
@@ -79,7 +81,11 @@ section[role="tabpanel"]{display:flex;flex-direction:column;gap:14px;padding-top
 .gchip.f{right:10px;bottom:10px;background:var(--f-soft);color:var(--f)}
 .gchip.n{top:10px;left:50%;transform:translateX(-50%);background:var(--n-soft);color:var(--n)}
 .card .cont{position:absolute;bottom:16px;left:0;right:0;font-size:.85rem;font-weight:600;color:var(--muted);display:none}
-.card.answered{cursor:pointer}
+.card.answered{cursor:pointer;padding:64px 14px 44px}
+.card.answered .seen{display:none}
+.card .cmp{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 12px;font-size:.92rem;margin-top:6px}
+.card .note{font-size:.8rem;color:var(--muted);max-width:32ch}
+.card .cmp:empty,.card .note:empty{display:none}
 .card.answered.ok{border-color:var(--ok)} .card.answered.bad{border-color:var(--bad)}
 .card.answered .gchip,.card.answered .seen,.card.answered .lang{visibility:hidden}
 .card.answered .cont{display:block}
@@ -726,13 +732,13 @@ function cardHTML(it){
     <button class="spk" id="spk" aria-label="Pronounce">${SPK}</button>
     <div class="word" lang="${lang}">${esc(e.w)}</div>${tr}
     <div class="cue" id="cue" lang="${lang}"></div>${en}
+    <div class="cmp" id="cmp"></div><div class="note" id="note"></div>
     <div class="seen">${seen}</div>
     <div class="stamp" id="stamp"></div>${chips}
     <div class="cont">Tap the card to continue</div></div>`;
 }
 function renderArena(){
-  $('#arena').innerHTML = `<div class="stage" id="stage">${G.next?'<div class="card back" aria-hidden="true"></div>':''}${cardHTML(G.cur)}</div>
-   <div class="fb" id="fb" style="margin-top:10px" hidden></div>`;
+  $('#arena').innerHTML = `<div class="stage" id="stage">${G.next?'<div class="card back" aria-hidden="true"></div>':''}${cardHTML(G.cur)}</div>`;
   const card=$('#card');
   card.querySelectorAll('.gchip').forEach(b=>{ b.onpointerdown=ev=>ev.stopPropagation(); b.onclick=ev=>{ ev.stopPropagation(); answer(b.dataset.g); }; });
   $('#spk').onclick = ev => { ev.stopPropagation(); speak(spokenForm(G.cur.c,G.cur.lang,G.locked), G.cur.lang); };
@@ -774,19 +780,21 @@ function answer(g){
   card.classList.add('answered', ok?'ok':'bad', 'g-'+e.g);
   const cue = lang==='es' ? `${esArticle(e.w,e.g)} ${e.w}` : LANG[lang].cue[e.g].replace('…',e.w);
   $('#cue').textContent = cue;
-  const fb=$('#fb'); fb.hidden=false; fb.className='fb '+(ok?'ok':'bad');
-  const cmp = ['hi','mr','es'].filter(l=>c[l]).map(l=>`<span>${LANG[l].name}: <b lang="${l}">${esc(c[l].w)}</b> ${pill(c[l].g)}</span>`).join('');
-  let extra='';
-  if(c.hi&&c.mr&&(lang==='hi'||lang==='mr')&&c.hi.g!==c.mr.g) extra = c.hi.w===c.mr.w ? `<small><b>Same word, different gender</b> in Hindi and Marathi.</small>` : `<small>Hindi and Marathi disagree on this one.</small>`;
-  if(lang==='es' && e.g==='f' && esArticle(e.w,e.g)==='el') extra += `<small>Feminine, but takes “el” because it starts with a stressed a-sound.</small>`;
-  fb.innerHTML = `<div class="head">${ok?'✓ Correct:':'✗ Not quite. It’s'} ${pill(e.g)} <span>“${esc(c.en)}”</span></div><div class="cmp">${cmp}</div>${extra}`;
+  // other languages for this word: only the ones turned on (and in Hindi vs Marathi, don't reveal Marathi before its card)
+  const shown = G.mode==='compare' ? ['hi','mr'] : prefs.langs;
+  const spoil = G.mode==='compare' && lang==='hi';
+  const others = spoil ? [] : ['hi','mr','es'].filter(l=>l!==lang && shown.includes(l) && c[l]);
+  $('#cmp').innerHTML = others.map(l=>`<span>${LANG[l].name}: <b lang="${l}">${esc(l==='es'?esArticle(c[l].w,c[l].g)+' '+c[l].w:c[l].w)}</b> ${pill(c[l].g)}</span>`).join('');
+  let note='';
+  if(!spoil && c.hi&&c.mr && shown.includes('hi')&&shown.includes('mr') && (lang==='hi'||lang==='mr') && c.hi.g!==c.mr.g) note = c.hi.w===c.mr.w ? 'Same word, different gender in Hindi and Marathi.' : 'Hindi and Marathi disagree on this one.';
+  if(lang==='es' && e.g==='f' && esArticle(e.w,e.g)==='el') note += (note?' ':'')+'Feminine, but takes “el” because it starts with a stressed a-sound.';
+  $('#note').textContent = note;
   updateHud();
   showVerdict(ok, e.g, g);
   if(prefs.autoSpeak) speak(spokenForm(c,lang,true), lang);
   if(G.mode==='sudden' && !ok){ setTimeout(endGame, 2000); return; }
   const delay = G.mode==='clock' ? (ok?700:1500) : (ok?1700:3200);
   G.advance = setTimeout(advance, delay);
-  fb.onclick = skip;
 }
 function skip(){ if(!G || !G.locked || G.over) return; clearTimeout(G.advance); advance(); }
 function advance(){
