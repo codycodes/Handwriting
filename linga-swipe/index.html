@@ -92,7 +92,34 @@ section[role="tabpanel"]{display:flex;flex-direction:column;gap:14px;padding-top
 .verdict .v-sub{font-size:.95rem;font-weight:700}
 .verdict.ok{background:var(--ok)} .verdict.bad{background:var(--bad)}
 .beta{font-family:var(--body);font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;vertical-align:middle;margin-left:8px;padding:2px 8px;border-radius:999px;border:1.5px solid var(--accent);color:var(--accent);position:relative;top:-3px}
-.brand-r{display:flex;align-items:center;gap:10px}
+.ctrl{display:flex;flex-direction:column;gap:8px;position:relative}
+.ctrl-top{display:flex;gap:8px;align-items:stretch}
+.modebtn{flex:1;min-width:0;display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:6px 12px;text-align:left}
+.modebtn .mtext{display:flex;flex-direction:column;min-width:0;flex:1}
+.modebtn .mtext small{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.modebtn b{font-family:var(--display);font-size:1.1rem;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.modebtn .caret{color:var(--muted);font-size:.9rem}
+.iconbtn{width:48px;flex:0 0 48px;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;display:grid;place-items:center;padding:0}
+.iconbtn svg{width:22px;height:22px;fill:var(--fg)}
+.modebtn[aria-expanded="true"],.iconbtn[aria-expanded="true"]{border-color:var(--accent)}
+.seg{display:flex;background:var(--sunk);border-radius:12px;padding:3px;gap:3px;align-items:center}
+.segbtn{flex:1;border:0;background:transparent;border-radius:9px;padding:7px 4px;font-weight:600;color:var(--muted);font-size:.92rem;display:flex;align-items:center;justify-content:center;gap:5px}
+.segbtn::before{content:"";width:14px;height:14px;border-radius:4px;border:1.5px solid currentColor;flex:0 0 auto}
+.segbtn[aria-pressed="true"]{background:var(--surface);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.segbtn[aria-pressed="true"]::before{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--surface)}
+.segnote{padding:7px 10px;font-weight:700;font-size:.92rem;white-space:nowrap}
+.menu{position:absolute;top:calc(100% + 6px);left:0;right:0;z-index:8;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:6px;display:flex;flex-direction:column;gap:2px;max-height:70vh;overflow:auto}
+.mitem{display:flex;align-items:center;gap:10px;border:0;background:transparent;border-radius:10px;padding:9px 10px;text-align:left}
+.mitem:hover,.mitem:focus-visible{background:var(--sunk)}
+.mitem > span:first-child{display:flex;flex-direction:column;flex:1;min-width:0}
+.mitem b{font-family:var(--display);font-size:1.05rem;line-height:1.2}
+.mitem small{color:var(--muted);font-size:.82rem}
+.mitem .tick{color:var(--accent);font-weight:800;width:18px}
+.mitem[aria-checked="true"] b{color:var(--accent)}
+.setrow{display:flex;align-items:center;gap:10px;padding:9px 10px;font-weight:600}
+.setrow input{width:18px;height:18px;accent-color:var(--accent)}
+.menu hr{border:0;border-top:1px solid var(--line);margin:4px 6px}
+.syncnote{padding:6px 10px 8px;font-size:.82rem;color:var(--muted);display:flex;gap:8px}
 .help{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);background:var(--surface);font-weight:800;font-family:var(--display);font-size:1.05rem;padding:0}
 .demo{height:130px;display:grid;place-items:center;background:var(--sunk);border-radius:14px;overflow:hidden;position:relative}
 .demo-card{width:110px;height:76px;border-radius:12px;background:var(--surface);box-shadow:var(--shadow);display:grid;place-items:center;font-family:var(--display);font-size:1.7rem;font-weight:700;animation:demo 5s ease-in-out infinite}
@@ -154,7 +181,7 @@ details summary{cursor:pointer;font-weight:700}
 
 <div class="wrap">
   <header>
-    <div class="brand"><h1>Linga <span>Swipe</span><span class="beta">Beta</span></h1><div class="brand-r"><small id="sync">Saved on this device</small><button class="help" id="helpBtn" aria-label="How to play">?</button></div></div>
+    <div class="brand"><h1>Linga <span>Swipe</span><span class="beta">Beta</span></h1><button class="help" id="helpBtn" aria-label="How to play">?</button></div>
     <nav role="tablist">
       <button role="tab" id="tab-play" aria-selected="true" data-tab="play">Play</button>
       <button role="tab" id="tab-words" aria-selected="false" data-tab="words">Words</button>
@@ -163,15 +190,23 @@ details summary{cursor:pointer;font-weight:700}
   </header>
 
   <section role="tabpanel" id="p-play">
-    <div>
-      <div class="label">Mode</div>
-      <div class="modes" id="modes"></div>
+    <div class="ctrl" id="ctrl">
+      <div class="ctrl-top">
+        <button class="modebtn" id="modeBtn" aria-haspopup="true" aria-expanded="false"><span class="mtext"><small>Game</small><b id="modeName">Learn</b></span><span class="caret">▾</span></button>
+        <button class="iconbtn" id="setBtn" aria-haspopup="true" aria-expanded="false" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/></svg></button>
+      </div>
+      <div id="langRow"></div>
+      <div class="menu" id="modeMenu" role="menu" hidden></div>
+      <div class="menu" id="setMenu" hidden>
+        <label class="setrow"><input type="checkbox" id="oSpeak"> Speak words aloud</label>
+        <label class="setrow"><input type="checkbox" id="oMean"> Show English meaning</label>
+        <hr>
+        <button class="mitem" id="restartBtn"><span><b>Restart round</b></span></button>
+        <button class="mitem" id="tutBtn"><span><b>How to play</b></span></button>
+        <hr>
+        <div class="syncnote"><span aria-hidden="true">☁</span><span class="syncText">Saved in this browser only.</span></div>
+      </div>
     </div>
-    <div id="langPick">
-      <div class="label">Languages</div>
-      <div class="row" id="langs"></div>
-    </div>
-    <div class="row" id="opts"></div>
     <div class="hud" id="hud"></div>
     <div class="timer" id="timerBar" hidden><i id="timerFill"></i></div>
     <div id="arena"></div>
@@ -221,6 +256,7 @@ details summary{cursor:pointer;font-weight:700}
   </section>
 
   <section role="tabpanel" id="p-stats" hidden>
+    <div class="panel"><div class="label">Where your progress is saved</div><div class="syncText">Saved in this browser only.</div></div>
     <div class="grid3" id="langStats"></div>
     <div class="panel"><h2>Best scores</h2><div class="grid3" id="bests"></div></div>
     <div class="panel"><h2>Words you miss most</h2><div class="list" id="missed"></div></div>
@@ -502,7 +538,12 @@ function queueSave(which){
     chains[which] = (chains[which]||Promise.resolve()).then(()=>col.doc(which).set(data)).then(()=>setSync('Synced to your account')).catch(()=>setSync('Saved on this device (sync failed)'));
   }, 1500);
 }
-const setSync = t => { document.getElementById('sync').textContent = t; };
+const SYNC_MSG = {
+  cloud:'Synced to your Claude account. Your progress, best scores and added words follow you to any device where you open this page signed in. Only you can see them.',
+  local:'Saved in this browser only. To move your progress to another device, use Progress → Full backup, then Restore it there.',
+  fail:'Couldn’t reach your Claude account just now, so recent answers are saved in this browser. It will try again on your next answer.'
+};
+const setSync = t => { const k = /fail/.test(t) ? 'fail' : /^Synced/.test(t) ? 'cloud' : 'local'; document.querySelectorAll('.syncText').forEach(el=>el.textContent=SYNC_MSG[k]); };
 async function initCloud(){
   try{
     if(!window.claude?.use) return;
@@ -690,10 +731,8 @@ function cardHTML(it){
     <div class="cont">Tap the card to continue</div></div>`;
 }
 function renderArena(){
-  const lang = G.cur.lang;
-  const tip = G.total ? 'Swipe the card, or tap a label on it.' : `Swipe left for masculine, right for feminine${LANG[lang].genders.includes('n')?', up for neuter':''}. Tap 🔊 to hear it.`;
   $('#arena').innerHTML = `<div class="stage" id="stage">${G.next?'<div class="card back" aria-hidden="true"></div>':''}${cardHTML(G.cur)}</div>
-   <div class="fb" id="fb" style="margin-top:10px"><small>${tip}</small></div>`;
+   <div class="fb" id="fb" style="margin-top:10px" hidden></div>`;
   const card=$('#card');
   card.querySelectorAll('.gchip').forEach(b=>{ b.onpointerdown=ev=>ev.stopPropagation(); b.onclick=ev=>{ ev.stopPropagation(); answer(b.dataset.g); }; });
   $('#spk').onclick = ev => { ev.stopPropagation(); speak(spokenForm(G.cur.c,G.cur.lang,G.locked), G.cur.lang); };
@@ -735,7 +774,7 @@ function answer(g){
   card.classList.add('answered', ok?'ok':'bad', 'g-'+e.g);
   const cue = lang==='es' ? `${esArticle(e.w,e.g)} ${e.w}` : LANG[lang].cue[e.g].replace('…',e.w);
   $('#cue').textContent = cue;
-  const fb=$('#fb'); fb.className='fb '+(ok?'ok':'bad');
+  const fb=$('#fb'); fb.hidden=false; fb.className='fb '+(ok?'ok':'bad');
   const cmp = ['hi','mr','es'].filter(l=>c[l]).map(l=>`<span>${LANG[l].name}: <b lang="${l}">${esc(c[l].w)}</b> ${pill(c[l].g)}</span>`).join('');
   let extra='';
   if(c.hi&&c.mr&&(lang==='hi'||lang==='mr')&&c.hi.g!==c.mr.g) extra = c.hi.w===c.mr.w ? `<small><b>Same word, different gender</b> in Hindi and Marathi.</small>` : `<small>Hindi and Marathi disagree on this one.</small>`;
@@ -804,22 +843,30 @@ function startSortRound(){ const keep={right:G.right,total:G.total,missed:G.miss
 
 // ---------- play setup UI ----------
 function renderSetup(){
-  $('#modes').innerHTML = Object.entries(MODES).map(([k,m])=>`<button class="mode" data-mode="${k}" aria-pressed="${prefs.mode===k}"><b>${m.name}</b><span>${m.desc}</span></button>`).join('');
-  $('#modes').querySelectorAll('.mode').forEach(b=>b.onclick=()=>{ prefs.mode=b.dataset.mode; savePrefs(); renderSetup(); startGame(); });
-  $('#langPick').hidden = prefs.mode==='compare';
-  $('#langs').innerHTML = Object.entries(LANG).map(([k,l])=>`<button class="chip" data-lang="${k}" aria-pressed="${prefs.langs.includes(k)}">${l.name}${k==='mr'?' · 3 genders':''}</button>`).join('');
-  $('#langs').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{ const l=b.dataset.lang; prefs.langs = prefs.langs.includes(l)?prefs.langs.filter(x=>x!==l):[...prefs.langs,l]; savePrefs(); renderSetup(); startGame(); });
-  $('#opts').innerHTML = `<label class="toggle"><input type="checkbox" id="oSpeak" ${prefs.autoSpeak?'checked':''}> Speak words aloud</label>
-    <label class="toggle"><input type="checkbox" id="oMean" ${prefs.showMeaning?'checked':''}> Show English meaning</label>
-    ${prefs.mode==='compare'?`<label class="toggle"><input type="checkbox" id="oDiff" ${prefs.diffOnly?'checked':''}> Only words where they differ</label>`:''}
-    <button class="btn" id="restart" style="margin-left:auto">Restart</button>`;
-  $('#oSpeak').onchange=e=>{prefs.autoSpeak=e.target.checked;savePrefs();};
-  $('#oMean').onchange=e=>{prefs.showMeaning=e.target.checked;savePrefs(); if(G&&G.cur&&!G.locked&&G.mode!=='sort') renderArena();};
-  const od=$('#oDiff'); if(od) od.onchange=e=>{prefs.diffOnly=e.target.checked;savePrefs();startGame();};
-  $('#restart').onclick=startGame;
+  $('#modeName').textContent = MODES[prefs.mode].name;
+  $('#modeMenu').innerHTML = Object.entries(MODES).map(([k,m])=>`<button class="mitem" role="menuitemradio" aria-checked="${prefs.mode===k}" data-mode="${k}"><span><b>${m.name}</b><small>${m.desc}</small></span><span class="tick">${prefs.mode===k?'✓':''}</span></button>`).join('');
+  $('#modeMenu').querySelectorAll('.mitem').forEach(b=>b.onclick=()=>{ prefs.mode=b.dataset.mode; savePrefs(); closeMenus(); renderSetup(); startGame(); });
+  const lr=$('#langRow');
+  if(prefs.mode==='compare'){
+    lr.innerHTML = `<div class="seg"><span class="segnote">Hindi ↔ Marathi</span><button class="segbtn" id="diffBtn" aria-pressed="${prefs.diffOnly}">Only where they differ</button></div>`;
+    $('#diffBtn').onclick=()=>{ prefs.diffOnly=!prefs.diffOnly; savePrefs(); renderSetup(); startGame(); };
+  } else {
+    lr.innerHTML = `<div class="seg" role="group" aria-label="Languages">${Object.entries(LANG).map(([k,l])=>`<button class="segbtn" data-lang="${k}" aria-pressed="${prefs.langs.includes(k)}">${l.name}</button>`).join('')}</div>`;
+    lr.querySelectorAll('.segbtn').forEach(b=>b.onclick=()=>{ const l=b.dataset.lang; const next = prefs.langs.includes(l)?prefs.langs.filter(x=>x!==l):[...prefs.langs,l]; if(!next.length){ toast('Keep at least one language on.'); return; } prefs.langs=next; savePrefs(); renderSetup(); startGame(); });
+  }
+  $('#oSpeak').checked = prefs.autoSpeak; $('#oMean').checked = prefs.showMeaning;
 }
+function closeMenus(){ ['modeMenu','setMenu'].forEach(id=>$('#'+id).hidden=true); ['modeBtn','setBtn'].forEach(id=>$('#'+id).setAttribute('aria-expanded','false')); }
+function toggleMenu(btn, menu){ const open = menu.hidden; closeMenus(); if(open){ menu.hidden=false; btn.setAttribute('aria-expanded','true'); menu.querySelector('button,input')?.focus(); } }
+$('#modeBtn').onclick = () => toggleMenu($('#modeBtn'), $('#modeMenu'));
+$('#setBtn').onclick = () => toggleMenu($('#setBtn'), $('#setMenu'));
+document.addEventListener('click', e => { if(!e.target.closest('.menu,#modeBtn,#setBtn')) closeMenus(); });
+$('#oSpeak').onchange = e => { prefs.autoSpeak=e.target.checked; savePrefs(); };
+$('#oMean').onchange = e => { prefs.showMeaning=e.target.checked; savePrefs(); if(G&&G.cur&&!G.locked&&G.mode!=='sort') renderArena(); };
+$('#restartBtn').onclick = () => { closeMenus(); startGame(); };
 document.addEventListener('keydown', e=>{
-  if($('#p-play').hidden || e.target.matches('input,textarea,select') || document.querySelector('.overlay:not([hidden])')) return;
+  if(e.key==='Escape') closeMenus();
+  if($('#p-play').hidden || e.target.matches('input,textarea,select') || document.querySelector('.overlay:not([hidden]),.menu:not([hidden])')) return;
   if(e.key==='Enter' && G?.locked){ e.preventDefault(); skip(); return; }
   const map={ArrowLeft:'m',ArrowRight:'f',ArrowUp:'n'};
   if(map[e.key] && G && G.mode!=='sort'){ e.preventDefault(); answer(map[e.key]); }
@@ -926,6 +973,8 @@ document.querySelectorAll('nav [role=tab]').forEach(t=>t.onclick=()=>{
 
 function showTut(){ $('#tut').hidden=false; $('#tutGo').focus(); }
 $('#helpBtn').onclick = showTut;
+$('#tutBtn').onclick = () => { closeMenus(); showTut(); };
+setSync('local');
 $('#tutGo').onclick = () => { $('#tut').hidden=true; prefs.tutorialDone=true; savePrefs(); $('#card')?.focus(); };
 renderSetup(); startGame(); renderWords(); renderStats(); initCloud();
 if(!prefs.tutorialDone) showTut();
