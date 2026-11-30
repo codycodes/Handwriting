@@ -59,12 +59,9 @@ section[role="tabpanel"]{display:flex;flex-direction:column;gap:14px;padding-top
 .hud .big{font-family:var(--display);font-size:1.3rem}
 .timer{height:6px;background:var(--sunk);border-radius:3px;overflow:hidden}
 .timer i{display:block;height:100%;background:var(--accent);width:100%;transition:width .2s linear}
-.stage{position:relative;height:min(46vh,400px);min-height:280px;touch-action:none;user-select:none;-webkit-user-select:none}
-.hint{position:absolute;top:50%;transform:translateY(-50%);font-family:var(--display);font-weight:800;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;opacity:.55;pointer-events:none;writing-mode:vertical-rl}
-.hint.l{left:-2px;color:var(--m);transform:translateY(-50%) rotate(180deg)} .hint.r{right:-2px;color:var(--f)}
-.hint.u{top:-4px;left:50%;transform:translateX(-50%);writing-mode:horizontal-tb;color:var(--n)}
-.card{position:absolute;inset:18px 26px;background:var(--surface);border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:20px;text-align:center;touch-action:none;will-change:transform;cursor:grab}
-.card.back{transform:scale(.94) translateY(14px);opacity:.6;box-shadow:none;cursor:default}
+.stage{position:relative;height:min(52vh,440px);min-height:340px;touch-action:none;user-select:none;-webkit-user-select:none}
+.card{position:absolute;inset:8px 2px;background:var(--surface);border-radius:22px;box-shadow:var(--shadow);border:2px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:56px 16px 76px;text-align:center;touch-action:none;will-change:transform;cursor:grab;overflow:hidden}
+.card.back{transform:scale(.95) translateY(12px);opacity:.55;box-shadow:none;cursor:default}
 .card .lang{position:absolute;top:14px;left:16px;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .card .spk{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:var(--sunk);display:grid;place-items:center}
 .card .spk svg{width:22px;height:22px;fill:var(--fg)}
@@ -72,15 +69,39 @@ section[role="tabpanel"]{display:flex;flex-direction:column;gap:14px;padding-top
 .card .tr{color:var(--muted);font-size:1.05rem;font-style:italic}
 .card .en{font-size:1rem;font-weight:500}
 .card .stamp{position:absolute;top:44%;font-family:var(--display);font-weight:800;font-size:1.6rem;padding:2px 14px;border:3px solid currentColor;border-radius:10px;opacity:0;transform:rotate(-10deg);pointer-events:none}
-.card .seen{position:absolute;bottom:12px;font-size:.78rem;color:var(--muted)}
+.card .seen{font-size:.78rem;color:var(--muted)}
+.card .cue{font-family:var(--display);font-weight:700;font-size:1.35rem;line-height:1.2}
+.card .cue:empty{display:none}
+.card.g-m .cue{color:var(--m)} .card.g-f .cue{color:var(--f)} .card.g-n .cue{color:var(--n)}
+.gchip{position:absolute;z-index:2;border:0;border-radius:14px;padding:7px 14px;font-family:var(--display);font-weight:700;font-size:1rem;display:flex;flex-direction:column;align-items:center;line-height:1.1}
+.gchip small{font-family:var(--body);font-weight:500;font-size:.72rem;opacity:.85}
+.gchip.m{left:10px;bottom:10px;background:var(--m-soft);color:var(--m)}
+.gchip.f{right:10px;bottom:10px;background:var(--f-soft);color:var(--f)}
+.gchip.n{top:10px;left:50%;transform:translateX(-50%);background:var(--n-soft);color:var(--n)}
+.card .cont{position:absolute;bottom:16px;left:0;right:0;font-size:.85rem;font-weight:600;color:var(--muted);display:none}
+.card.answered{cursor:pointer}
+.card.answered.ok{border-color:var(--ok)} .card.answered.bad{border-color:var(--bad)}
+.card.answered .gchip,.card.answered .seen,.card.answered .lang{visibility:hidden}
+.card.answered .cont{display:block}
+.card.answered .spk{top:auto;bottom:6px;z-index:3}
 .fb{border-radius:14px;padding:12px 14px;background:var(--surface);border:1.5px solid var(--line);display:flex;flex-direction:column;gap:4px;min-height:64px}
 .fb.ok{border-color:var(--ok);background:var(--ok-soft)} .fb.bad{border-color:var(--bad);background:var(--bad-soft)}
 .fb.ok .head{color:var(--ok)} .fb.bad .head{color:var(--bad)} .fb.ok .head,.fb.bad .head{font-size:1.1rem}
-.verdict{position:absolute;left:50%;top:45%;z-index:4;pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 26px;border-radius:20px;font-family:var(--display);font-weight:800;color:var(--on-sem);box-shadow:var(--shadow);transform:translate(-50%,-50%);text-align:center;white-space:nowrap}
-.verdict .v-big{font-size:2.2rem;line-height:1.05}
-.verdict .v-sub{font-size:1.1rem;font-weight:700}
-.verdict .v-small{font-size:.85rem;font-weight:600;opacity:.85}
+.card .verdict{position:absolute;top:0;left:0;right:0;z-index:3;pointer-events:none;display:flex;flex-direction:column;align-items:center;padding:8px 12px 7px;font-family:var(--display);font-weight:800;color:var(--on-sem);text-align:center}
+.verdict .v-big{font-size:1.6rem;line-height:1.05}
+.verdict .v-sub{font-size:.95rem;font-weight:700}
 .verdict.ok{background:var(--ok)} .verdict.bad{background:var(--bad)}
+.beta{font-family:var(--body);font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;vertical-align:middle;margin-left:8px;padding:2px 8px;border-radius:999px;border:1.5px solid var(--accent);color:var(--accent);position:relative;top:-3px}
+.brand-r{display:flex;align-items:center;gap:10px}
+.help{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);background:var(--surface);font-weight:800;font-family:var(--display);font-size:1.05rem;padding:0}
+.demo{height:130px;display:grid;place-items:center;background:var(--sunk);border-radius:14px;overflow:hidden;position:relative}
+.demo-card{width:110px;height:76px;border-radius:12px;background:var(--surface);box-shadow:var(--shadow);display:grid;place-items:center;font-family:var(--display);font-size:1.7rem;font-weight:700;animation:demo 5s ease-in-out infinite}
+.demo .dl{position:absolute;font-family:var(--display);font-weight:700;font-size:.85rem}
+.demo .dl.m{left:10px;top:50%;transform:translateY(-50%);color:var(--m)} .demo .dl.f{right:10px;top:50%;transform:translateY(-50%);color:var(--f)} .demo .dl.n{top:6px;left:50%;transform:translateX(-50%);color:var(--n)}
+@keyframes demo{0%,8%{transform:none}18%{transform:translateX(-62px) rotate(-12deg)}28%,36%{transform:none}46%{transform:translateX(62px) rotate(12deg)}56%,64%{transform:none}74%{transform:translateY(-34px)}84%,100%{transform:none}}
+.tut-rows{display:flex;flex-direction:column;gap:8px}
+.tut-rows div{display:flex;align-items:center;gap:10px;font-weight:600}
+.tut-rows .pill{min-width:118px;justify-content:center;font-size:.9rem;padding:4px 10px}
 .flash{position:fixed;inset:0;pointer-events:none;z-index:15;border:12px solid var(--bad);opacity:0}
 .fxlayer{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:25}
 .confetti{position:absolute;left:0;top:0;pointer-events:none;z-index:25;font-size:26px;line-height:1;will-change:transform}
@@ -89,11 +110,6 @@ section[role="tabpanel"]{display:flex;flex-direction:column;gap:14px;padding-top
 .fb small{color:var(--muted)}
 .pill{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:1px 9px;font-weight:700;font-size:.82rem;white-space:nowrap}
 .pill.m{background:var(--m-soft);color:var(--m)} .pill.f{background:var(--f-soft);color:var(--f)} .pill.n{background:var(--n-soft);color:var(--n)}
-.answers{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
-.answers button{border:0;border-radius:14px;padding:12px 6px;font-family:var(--display);font-weight:700;font-size:1.05rem;display:flex;flex-direction:column;align-items:center;line-height:1.1}
-.answers button small{font-family:var(--body);font-weight:500;font-size:.75rem;opacity:.85}
-.answers .m{background:var(--m-soft);color:var(--m)} .answers .f{background:var(--f-soft);color:var(--f)} .answers .n{background:var(--n-soft);color:var(--n)}
-.answers button:disabled{opacity:.3;cursor:not-allowed}
 .btn{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;padding:8px 14px;font-weight:600}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
 .btn.danger{color:var(--bad)}
@@ -138,7 +154,7 @@ details summary{cursor:pointer;font-weight:700}
 
 <div class="wrap">
   <header>
-    <div class="brand"><h1>Linga <span>Swipe</span></h1><small id="sync">Saved on this device</small></div>
+    <div class="brand"><h1>Linga <span>Swipe</span><span class="beta">Beta</span></h1><div class="brand-r"><small id="sync">Saved on this device</small><button class="help" id="helpBtn" aria-label="How to play">?</button></div></div>
     <nav role="tablist">
       <button role="tab" id="tab-play" aria-selected="true" data-tab="play">Play</button>
       <button role="tab" id="tab-words" aria-selected="false" data-tab="words">Words</button>
@@ -232,6 +248,20 @@ details summary{cursor:pointer;font-weight:700}
   </section>
 </div>
 <div id="toastHost"></div>
+<div class="overlay" id="tut" hidden>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="tutT">
+    <h2 id="tutT">How to play</h2>
+    <p style="margin:0">Each card shows a noun. Swipe it toward its gender.</p>
+    <div class="demo" aria-hidden="true"><span class="dl m">← Masc.</span><span class="dl f">Fem. →</span><span class="dl n">↑ Neuter</span><div class="demo-card" lang="mr">घर</div></div>
+    <div class="tut-rows">
+      <div><span class="pill m">← Swipe left</span> Masculine</div>
+      <div><span class="pill f">Swipe right →</span> Feminine</div>
+      <div><span class="pill n">↑ Swipe up</span> Neuter (Marathi only)</div>
+    </div>
+    <p class="kbd" style="margin:0">You can also tap the labels on the card or use the arrow keys. Tap 🔊 to hear the word. After you answer, the card stays so you can read it; tap it to go on.</p>
+    <button class="btn primary" id="tutGo">Start playing</button>
+  </div>
+</div>
 
 <script>
 // ---------- word data ----------
@@ -555,16 +585,15 @@ function missFx(el){
   f.animate([{opacity:0},{opacity:.9,offset:.25},{opacity:0}], {duration:650}).onfinish = () => f.remove();
 }
 function showVerdict(ok, g, picked){
-  const stage=$('#stage'); if(!stage) return;
-  stage.querySelector('.verdict')?.remove();
+  const card=$('#card'); if(!card) return;
   const v=document.createElement('div'); v.className='verdict '+(ok?'ok':'bad'); v.setAttribute('role','status');
   v.innerHTML = ok
-    ? `<span class="v-big">✓ Correct!</span><span class="v-sub">${ARROW[g]} ${GN[g]}</span>${G.streak>=3?`<span class="v-small">🔥 ${G.streak} in a row</span>`:''}`
-    : `<span class="v-big">✗ Not quite</span><span class="v-sub">It’s ${GN[g]} ${ARROW[g]}</span><span class="v-small">You picked ${GN[picked]}</span>`;
-  stage.append(v);
-  if(!reduceMotion && v.animate) v.animate([{transform:'translate(-50%,-50%) scale(.4)',opacity:0},{transform:'translate(-50%,-50%) scale(1.12)',opacity:1,offset:.6},{transform:'translate(-50%,-50%) scale(1)',opacity:1}], {duration:320, easing:'ease-out'});
-  if(ok){ const big = G.streak>0 && G.streak%5===0; burstAt(stage, big?60:26, big?STREAK_SET:CONFETTI); }
-  else missFx(stage);
+    ? `<span class="v-big">✓ Correct!</span><span class="v-sub">${ARROW[g]} ${GN[g]}${G.streak>=3?` · 🔥 ${G.streak} in a row`:''}</span>`
+    : `<span class="v-big">✗ Not quite</span><span class="v-sub">It’s ${GN[g]} ${ARROW[g]} · you picked ${GN[picked]}</span>`;
+  card.append(v);
+  if(!reduceMotion && v.animate) v.animate([{transform:'translateY(-100%)'},{transform:'translateY(0)'}], {duration:220, easing:'ease-out'});
+  if(ok){ const big = G.streak>0 && G.streak%5===0; burstAt(card, big?60:26, big?STREAK_SET:CONFETTI); }
+  else missFx($('#stage'));
 }
 
 // ---------- stats ----------
@@ -645,36 +674,32 @@ function updateHud(){
   else { const pct = G.total?Math.round(G.right/G.total*100):0; left=`<span class="big">${G.right}/${G.total}</span> ${G.total?pct+'%':''}`; right=`Streak ${G.streak}`; }
   $('#hud').innerHTML = `<span>${left}</span><span>${right}</span>`;
 }
-function cardHTML(it, back){
-  const {c,lang}=it; const e=c[lang]; const s=progress.stats[key(c,lang)];
+function cardHTML(it){
+  const {c,lang}=it; const e=c[lang]; const s=progress.stats[key(c,lang)]; const L=LANG[lang];
   const seen = s ? `${s.r} right · ${s.w} wrong` : 'New word';
   const tr = e.t ? `<div class="tr">${esc(e.t)}</div>` : '';
   const en = prefs.showMeaning ? `<div class="en">“${esc(c.en)}”</div>` : '';
-  return `<div class="card${back?' back':''}" ${back?'aria-hidden="true"':'id="card" tabindex="0" aria-label="'+esc(LANG[lang].name+' word '+e.w)+'"'}>
-    <div class="lang">${LANG[lang].name}</div>
-    ${back?'':`<button class="spk" id="spk" aria-label="Pronounce">${SPK}</button>`}
-    <div class="word" lang="${lang}">${esc(e.w)}</div>${tr}${en}
-    <div class="stamp" id="stamp"></div>
-    <div class="seen">${seen}</div></div>`;
+  const chips = L.genders.map(g=>`<button class="gchip ${g}" data-g="${g}" aria-label="${GN[g]}">${g==='m'?'← Masc.':g==='f'?'Fem. →':'↑ Neuter'}<small>${esc(L.native[g])}</small></button>`).join('');
+  return `<div class="card" id="card" tabindex="0" aria-label="${esc(L.name+' word '+e.w)}">
+    <div class="lang">${L.name}</div>
+    <button class="spk" id="spk" aria-label="Pronounce">${SPK}</button>
+    <div class="word" lang="${lang}">${esc(e.w)}</div>${tr}
+    <div class="cue" id="cue" lang="${lang}"></div>${en}
+    <div class="seen">${seen}</div>
+    <div class="stamp" id="stamp"></div>${chips}
+    <div class="cont">Tap the card to continue</div></div>`;
 }
 function renderArena(){
-  const lang = G.cur.lang; const gs = LANG[lang].genders;
-  $('#arena').innerHTML = `
-   <div class="stage" id="stage">
-     <div class="hint l">← Masculine</div><div class="hint r">Feminine →</div>
-     ${gs.includes('n')?'<div class="hint u">↑ Neuter</div>':''}
-     ${G.next?cardHTML(G.next,true):''}${cardHTML(G.cur,false)}
-   </div>
-   <div class="answers" style="margin-top:10px">
-     <button class="m" data-g="m">← Masc.<small>${esc(LANG[lang].native.m)}</small></button>
-     <button class="n" data-g="n" ${gs.includes('n')?'':'disabled title="No neuter in '+LANG[lang].name+'"'}>↑ Neuter<small>${gs.includes('n')?esc(LANG[lang].native.n):'not in '+LANG[lang].name}</small></button>
-     <button class="f" data-g="f">Fem. →<small>${esc(LANG[lang].native.f)}</small></button>
-   </div>
-   <div class="fb" id="fb" style="margin-top:10px"><small>Swipe the card or use ← ↑ → keys. Tap the speaker to hear it.</small></div>`;
-  $('#arena').querySelectorAll('.answers button').forEach(b=>b.onclick=()=>answer(b.dataset.g));
-  $('#spk').onclick = ev => { ev.stopPropagation(); speak(spokenForm(G.cur.c,G.cur.lang,false), G.cur.lang); };
+  const lang = G.cur.lang;
+  const tip = G.total ? 'Swipe the card, or tap a label on it.' : `Swipe left for masculine, right for feminine${LANG[lang].genders.includes('n')?', up for neuter':''}. Tap 🔊 to hear it.`;
+  $('#arena').innerHTML = `<div class="stage" id="stage">${G.next?'<div class="card back" aria-hidden="true"></div>':''}${cardHTML(G.cur)}</div>
+   <div class="fb" id="fb" style="margin-top:10px"><small>${tip}</small></div>`;
+  const card=$('#card');
+  card.querySelectorAll('.gchip').forEach(b=>{ b.onpointerdown=ev=>ev.stopPropagation(); b.onclick=ev=>{ ev.stopPropagation(); answer(b.dataset.g); }; });
+  $('#spk').onclick = ev => { ev.stopPropagation(); speak(spokenForm(G.cur.c,G.cur.lang,G.locked), G.cur.lang); };
   $('#spk').onpointerdown = ev => ev.stopPropagation();
-  bindSwipe($('#card'));
+  card.addEventListener('click', ()=>{ if(G.locked && Date.now()-G.answeredAt>350) skip(); });
+  bindSwipe(card);
   if(prefs.autoSpeak && G.total>0) speak(spokenForm(G.cur.c,G.cur.lang,false), G.cur.lang);
 }
 function bindSwipe(card){
@@ -702,34 +727,35 @@ function answer(g){
   if(!G || G.locked || G.over || !G.cur) return;
   const {c,lang}=G.cur; const e=c[lang];
   if(g==='n' && !LANG[lang].genders.includes('n')){ toast(`${LANG[lang].name} has no neuter gender.`); return; }
-  G.locked=true;
+  G.locked=true; G.answeredAt=Date.now(); G.lastDir=e.g;
   const ok = g===e.g; record(c,lang,ok);
   G.total++; if(ok){G.right++;G.streak++;G.score++;} else {G.streak=0; G.missed.push({c,lang,guess:g}); if(G.mode==='clock') G.end-=3000;}
-  // fly out
-  const card=$('#card'); const off={m:'translate(-140%,0) rotate(-20deg)',f:'translate(140%,0) rotate(20deg)',n:'translate(0,-140%)'}[g];
-  card.style.transition='transform .28s ease-in, opacity .28s'; card.style.transform=off; card.style.opacity='0';
-  // feedback
-  const fb=$('#fb'); fb.className='fb '+(ok?'ok':'bad');
+  // the card snaps back and stays, so the word and meaning remain readable
+  const card=$('#card'); card.style.transition='transform .25s'; card.style.transform=''; $('#stamp').style.opacity=0;
+  card.classList.add('answered', ok?'ok':'bad', 'g-'+e.g);
   const cue = lang==='es' ? `${esArticle(e.w,e.g)} ${e.w}` : LANG[lang].cue[e.g].replace('…',e.w);
-  let cmp = ['hi','mr','es'].filter(l=>c[l]).map(l=>`<span>${LANG[l].name}: <b lang="${l}">${esc(c[l].w)}</b> ${pill(c[l].g)}</span>`).join('');
+  $('#cue').textContent = cue;
+  const fb=$('#fb'); fb.className='fb '+(ok?'ok':'bad');
+  const cmp = ['hi','mr','es'].filter(l=>c[l]).map(l=>`<span>${LANG[l].name}: <b lang="${l}">${esc(c[l].w)}</b> ${pill(c[l].g)}</span>`).join('');
   let extra='';
-  if(c.hi&&c.mr&&(lang==='hi'||lang==='mr')){
-    if(c.hi.g!==c.mr.g) extra = c.hi.w===c.mr.w ? `<small><b>Same word, different gender</b> in Hindi and Marathi.</small>` : `<small>Hindi and Marathi disagree on this one.</small>`;
-  }
+  if(c.hi&&c.mr&&(lang==='hi'||lang==='mr')&&c.hi.g!==c.mr.g) extra = c.hi.w===c.mr.w ? `<small><b>Same word, different gender</b> in Hindi and Marathi.</small>` : `<small>Hindi and Marathi disagree on this one.</small>`;
   if(lang==='es' && e.g==='f' && esArticle(e.w,e.g)==='el') extra += `<small>Feminine, but takes “el” because it starts with a stressed a-sound.</small>`;
-  fb.innerHTML = `<div class="head">${ok?'✓ Correct:':'✗ Not quite. It’s'} ${pill(e.g)} <span lang="${lang}">${esc(cue)}</span></div><div class="cmp">${cmp}</div>${extra}`;
+  fb.innerHTML = `<div class="head">${ok?'✓ Correct:':'✗ Not quite. It’s'} ${pill(e.g)} <span>“${esc(c.en)}”</span></div><div class="cmp">${cmp}</div>${extra}`;
   updateHud();
   showVerdict(ok, e.g, g);
   if(prefs.autoSpeak) speak(spokenForm(c,lang,true), lang);
-  if(G.mode==='sudden' && !ok){ setTimeout(endGame, 1400); return; }
-  const delay = G.mode==='clock' ? (ok?500:1100) : (ok?1100:2200);
+  if(G.mode==='sudden' && !ok){ setTimeout(endGame, 2000); return; }
+  const delay = G.mode==='clock' ? (ok?700:1500) : (ok?1700:3200);
   G.advance = setTimeout(advance, delay);
-  fb.onclick = () => { clearTimeout(G.advance); advance(); };
+  fb.onclick = skip;
 }
+function skip(){ if(!G || !G.locked || G.over) return; clearTimeout(G.advance); advance(); }
 function advance(){
-  if(!G || G.over) return;
-  G.cur = G.next || nextItem(); G.next = nextItem(); G.locked=false;
-  renderArena(); updateHud();
+  if(!G || G.over || G.advancing) return; G.advancing=true; clearTimeout(G.advance);
+  const go = () => { G.advancing=false; if(G.over) return; G.cur = G.next || nextItem(); G.next = nextItem(); G.locked=false; renderArena(); updateHud(); };
+  const card=$('#card');
+  if(card && !reduceMotion){ card.style.transition='transform .22s ease-in, opacity .22s'; card.style.transform={m:'translate(-140%,0) rotate(-20deg)',f:'translate(140%,0) rotate(20deg)',n:'translate(0,-140%)'}[G.lastDir||'m']; card.style.opacity='0'; setTimeout(go,200); }
+  else go();
 }
 function endGame(){
   if(!G || G.over) return; G.over=true; clearInterval(G.tick); clearTimeout(G.advance);
@@ -793,7 +819,8 @@ function renderSetup(){
   $('#restart').onclick=startGame;
 }
 document.addEventListener('keydown', e=>{
-  if($('#p-play').hidden || e.target.matches('input,textarea,select') || document.querySelector('.overlay')) return;
+  if($('#p-play').hidden || e.target.matches('input,textarea,select') || document.querySelector('.overlay:not([hidden])')) return;
+  if(e.key==='Enter' && G?.locked){ e.preventDefault(); skip(); return; }
   const map={ArrowLeft:'m',ArrowRight:'f',ArrowUp:'n'};
   if(map[e.key] && G && G.mode!=='sort'){ e.preventDefault(); answer(map[e.key]); }
   if(e.key===' ' && G?.cur && G.mode!=='sort'){ e.preventDefault(); speak(spokenForm(G.cur.c,G.cur.lang,G.locked),G.cur.lang); }
@@ -897,7 +924,11 @@ document.querySelectorAll('nav [role=tab]').forEach(t=>t.onclick=()=>{
   if(t.dataset.tab==='words') renderWords(); if(t.dataset.tab==='stats') renderStats();
 });
 
+function showTut(){ $('#tut').hidden=false; $('#tutGo').focus(); }
+$('#helpBtn').onclick = showTut;
+$('#tutGo').onclick = () => { $('#tut').hidden=true; prefs.tutorialDone=true; savePrefs(); $('#card')?.focus(); };
 renderSetup(); startGame(); renderWords(); renderStats(); initCloud();
+if(!prefs.tutorialDone) showTut();
 </script>
 
 </body>
