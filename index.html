@@ -145,6 +145,13 @@ button svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke
 #navCtl button { min-height: 44px; min-width: 44px; justify-content: center; }
 #navCtl #pageLabel { min-width: 56px; text-align: center; color: var(--muted); font-variant-numeric: tabular-nums; }
 #score { max-width: min(620px, 62%); line-height: 1.45; }
+#pasteBar { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 40; display: flex; gap: 8px; align-items: center; max-width: calc(100vw - 32px);
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 8px 8px 8px 14px; box-shadow: 0 6px 24px rgba(20, 30, 50, .18); }
+#pasteBar[hidden] { display: none; }
+#fragTable td.dw { font-size: 20px; min-width: 10em; }
+#fragTable td.mn { min-width: 10em; }
+#fragTable td.x button { padding: 0 8px; }
+#wordChips .chip.frag .dw { white-space: nowrap; }
 .outline-btn[aria-pressed="true"] .slash { display: none; }
 .outline-btn[aria-pressed="false"] { color: var(--muted); }
 #strokeTip { position: absolute; z-index: 3; pointer-events: none; padding: 3px 9px; border-radius: 10px; font: 700 13px var(--font-ui);
@@ -155,7 +162,8 @@ button svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke
 #score .trend { font-size: 12.5px; }
 #score svg { vertical-align: middle; }
 body.tutor.tutor-text #text { display: block; }
-body.tutor #text, body.tutor #preset { display: none; }
+body.tutor #preset { display: none; }
+body.tutor:not(.tutor-text) #text { flex: 1 1 150px; }
 body:not(.tutor) .tutor-only { display: none !important; }
 #tutorSet { flex: 1 1 220px; }
 /* Controls that sit on the sheet itself */
@@ -452,6 +460,7 @@ body.fs #fsbar { display: flex; }
     </select>
     <div class="pager">
       <button id="backBtn" hidden title="Back to what you were writing"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>Back</span></button>
+      <button id="fragSaveBtn" title="Save this text (each line on its own) to Saved, to practise again later"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>Save</span></button>
       <button id="outlineBtn" class="toggle outline-btn" aria-pressed="true" title="Show or hide the letter outlines. Hidden, you write from memory and are graded on the letters' shape wherever you write them."><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path class="slash" d="M4 4l16 16"/></svg><span>Outlines</span></button>
       <button id="qUndo" class="compact-only" aria-label="Undo" title="Undo"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 010 10h-3"/></svg></button>
       <button id="qTool" class="compact-only" aria-label="Pen or eraser" title="Pen or eraser"></button>
@@ -514,6 +523,7 @@ body.fs #fsbar { display: flex; }
       </div></div>
     <div class="group"><span class="label">Learn</span>
       <div class="row" style="gap:6px;flex-wrap:nowrap">
+        <button id="fragBtn" title="Sentences and texts you saved: practise one, or all of them, each on its own row">Saved</button>
         <button id="wordsBtn" title="Your path through Hindi and Marathi: letters, then words, then Bollywood and culture. Meanings, sounds and Anki lists.">Learn</button>
         <button id="progressBtn" title="Your accuracy for each letter and word over time">Progress</button>
         <button id="videoBtn" title="Write along with a YouTube video, line by line, with its transcript">Video</button>
@@ -579,6 +589,25 @@ body.fs #fsbar { display: flex; }
 </div>
 
 <div id="letterCard" role="dialog" aria-label="How to say this letter" hidden></div>
+<div id="pasteBar" class="ui" hidden role="status"><span id="pasteMsg"></span><button id="pasteSave" class="primary">Save to Saved</button><button id="pasteX" aria-label="Dismiss"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<dialog id="fragDlg" class="dlg" aria-labelledby="fragTitle">
+  <div class="dlg-head">
+    <h2 id="fragTitle">Saved</h2>
+    <span class="spacer"></span>
+    <button id="fragAll" class="primary">Practice all</button>
+    <button id="fragAddCur" title="Save the text you're practising now">Save current text</button>
+    <button class="dlg-close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="dlg-body">
+    <div class="card">
+      <p><b>Paste sentences to save.</b> One per line. A line in English right after a Devanagari one is kept as its translation.</p>
+      <textarea id="fragText" rows="4" placeholder="यह चाबी है।&#10;This is a key."></textarea>
+      <div class="row"><button id="fragAdd" class="primary">Save these</button><span id="fragMsg" class="muted"></span></div>
+    </div>
+    <table class="tbl" id="fragTable"><thead><tr><th></th><th>Text</th><th>Translation</th><th class="num">Best</th><th></th><th></th></tr></thead><tbody></tbody></table>
+    <p class="muted small" id="fragEmpty">Nothing saved yet. Use <b>Save</b> next to the text box, <b>Save</b> on a word or phrase card, or paste above.</p>
+  </div>
+</dialog>
 <dialog id="wordsDlg" class="dlg" aria-labelledby="wordsTitle">
   <div class="dlg-head">
     <h2 id="wordsTitle">Learn</h2>
@@ -802,12 +831,23 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
     const fontSize = unit / fm.x;
     const ascPx = fm.asc * fontSize, descPx = fm.desc * fontSize, xPx = unit;
     const gapTop = unit * 0.45, gapBot = unit * 0.45;
-    const pitch = gapTop + ascPx + descPx + gapBot;
+    // Each line of the text (" / " in the text box) starts a new row, and so does each Devanagari
+    // sentence (after ।). A translation you pasted or saved shows in small type under its sentence.
+    // A line in English right after a Devanagari one is that sentence's translation, not a row.
+    const paras = [], caps = [];
+    for (const p of S.text.split(/\n+/).flatMap((t) => t.split(/(?<=[।॥])\s+/)).map((t) => t.trim()).filter(Boolean)) {
+      const k = paras.length - 1;
+      if (!tutor && k >= 0 && !caps[k] && DEVANAGARI.test(paras[k]) && !DEVANAGARI.test(p)) caps[k] = p;
+      else { paras.push(p); caps.push(''); }
+    }
+    if (!tutor) paras.forEach((p, k) => { if (!caps[k]) caps[k] = captionFor(p); });
+    const capPx = caps.some(Boolean) ? Math.round(Math.max(13, unit * 0.36)) : 0;
+    const pitch = gapTop + ascPx + descPx + gapBot + capPx;
     const marginX = Math.round(Math.min(72, Math.max(36, W * 0.07)));
     const textX = marginX + unit * 0.7;
     const top = unit * 0.5;
     const perPage = Math.max(1, Math.floor((H - top * 2) / pitch));
-    L = { family, fontSize, ascPx, descPx, xPx, gapTop, pitch, marginX, textX, top, perPage, tutorX: textX, panel: null };
+    L = { family, fontSize, ascPx, descPx, xPx, gapTop, pitch, marginX, textX, top, perPage, tutorX: textX, panel: null, capPx };
     if (tutor && S.panel !== false) {
       // Tutor: a big model letter in a panel on the left, practice rows beside it.
       const pw = Math.round(Math.min(340, Math.max(150, W * 0.27)));
@@ -818,7 +858,9 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
     mctx.font = `${fontSize}px ${family}`;
     // Scroll mode keeps the whole text on one line; your finger scrolls to see the rest.
     const scrolling = S.fingers === 'scroll' && !tutor;
-    const lines = scrolling ? (S.text.trim() ? [S.text.trim().replace(/\s+/g, ' ')] : []) : wrap(S.text, W - textX - unit * 0.8);
+    // A sentence's translation goes under the last row it wraps onto.
+    const lines = [], capOf = [];
+    paras.forEach((p, k) => { const ls = scrolling ? [p.replace(/\s+/g, ' ')] : wrap(p, W - textX - unit * 0.8); ls.forEach((t, j) => { lines.push(t); capOf.push(j === ls.length - 1 ? caps[k] || '' : ''); }); });
     L.CW = W;
     if (scrolling) for (const t of lines) L.CW = Math.max(L.CW, Math.ceil(textX + mctx.measureText(t).width + unit * 1.5));
     SX = Math.min(SX, L.CW - W);
@@ -836,15 +878,15 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
       if (!pg.length) pg = [[]];
     }
     else if (!lines.length) pg = [[]];
-    else if (S.mode === 'trace') pg = chunk(lines.map((t) => ({ t, a: 1 })), perPage);
+    else if (S.mode === 'trace') pg = chunk(lines.map((t, i) => ({ t, a: 1, en: capOf[i] })), perPage);
     else if (S.mode === 'copy') {
       if (perPage < 2) pg = chunk(lines.map((t) => ({ t, a: 1 })), 1);
-      else pg = chunk(lines, Math.floor(perPage / 2)).map((ls) => ls.flatMap((t) => [{ t, a: 1 }, { t: null, a: 0, copy: t }]));
+      else pg = chunk(lines.map((t, i) => [t, i]), Math.floor(perPage / 2)).map((ls) => ls.flatMap(([t, i]) => [{ t, a: 1, en: capOf[i] }, { t: null, a: 0, copy: t }]));
     } else {
       // Repeat & fade: one page per line, the guide fades row by row to a blank final row.
-      pg = lines.map((t) => Array.from({ length: perPage }, (_, i) => {
+      pg = lines.map((t, li) => Array.from({ length: perPage }, (_, i) => {
         const a = perPage > 1 ? 1 - i / (perPage - 1) : 1;
-        return a < 0.05 ? { t: null, a: 0, copy: t } : { t, a };
+        return a < 0.05 ? { t: null, a: 0, copy: t } : { t, a, en: i === 0 ? capOf[li] : '' };
       }));
     }
     pages = pg.map((rows) => { const r = rows.slice(); while (r.length < perPage) r.push(blank()); return r; });
@@ -1231,6 +1273,10 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
       hline(c, base, rule, 1.8);
       hline(c, base + L.descPx, soft, 1, [2, 5]);
       if (S.boxes) drawLetterBoxes(c, i, base);
+      if (r.en && L.capPx) {
+        c.save(); c.font = `${Math.round(L.capPx * 0.85)}px ${css('--font-ui')}`; c.fillStyle = css('--muted'); c.textBaseline = 'alphabetic';
+        c.fillText(r.en, L.textX, base + L.descPx + L.capPx * 0.75); c.restore();
+      }
       if (S.outlines === false) { /* outlines hidden: write from memory */ }
       else if (r.t) drawGuideText(c, r.t, L.textX, base, r.a);
       else if (r.tutor && !r.free) drawTutorGuide(c, r.tutor, tutorXs(r.tutor, L.textX, null, L.tutorX), base, r.a);
@@ -2034,6 +2080,7 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
     document.querySelector('#navCtl .navpages').hidden = pages.length < 2;
     $('scrollBtn').setAttribute('aria-pressed', String(S.fingers === 'scroll'));
     document.body.classList.toggle('tutor-text', S.mode === 'tutor' && S.tutorSet === 'text');
+    if (!S.videoOn) textEl.placeholder = S.mode === 'tutor' && S.tutorSet !== 'text' ? 'Type or paste your own text' : '';
     document.querySelectorAll('.seg').forEach((seg) => {
       if (!seg.dataset.key) return;   // the dialogs' own buttons keep their state
       seg.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(S[seg.dataset.key] === b.dataset.v)));
@@ -2100,6 +2147,9 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
   textEl.addEventListener('blur', () => { textEl.readOnly = true; if (S.videoOn) syncTextBox(); });
 
   let typing;
+  // The text box is one line, so a line break in the text shows there as " / " (type one to start a new row).
+  const toBox = (t) => t.replace(/\s*\n\s*/g, ' / ');
+  const fromBox = (v) => v.replace(/\s+\/\s+/g, '\n');
   // While writing along with a video, this box shows the video's name instead (the line to write
   // is in the line bar), and typing in it renames the video.
   function syncTextBox() {
@@ -2108,9 +2158,9 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
     textEl.placeholder = vid ? 'Name this video' : '';
     textEl.setAttribute('aria-label', vid ? 'Video name (tap to rename)' : 'Text to practice');
     textEl.title = vid ? 'Tap to rename this video' : '';
-    if (document.activeElement !== textEl) textEl.value = vid ? vid.name || '' : S.text;
+    if (document.activeElement !== textEl) textEl.value = vid ? vid.name || '' : toBox(S.text);
   }
-  textEl.value = S.text;
+  textEl.value = toBox(S.text);
   textEl.addEventListener('input', () => {
     clearTimeout(typing);
     if (S.videoOn && curVideo()) {
@@ -2120,7 +2170,15 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
       }, 300);
       return;
     }
-    typing = setTimeout(() => { S.text = textEl.value; relayout(true); }, 300);
+    typing = setTimeout(() => {
+      S.text = fromBox(textEl.value);
+      // Typing your own text while Tutor teaches a letter set: practise that text instead.
+      if (S.mode === 'tutor' && S.tutorSet !== 'text') {
+        recordAttempt(); S.mode = 'trace';
+        if (DEVANAGARI.test(S.text)) S.style = 'devanagari'; else if (S.style === 'devanagari') S.style = 'print';
+      }
+      relayout(true);
+    }, 300);
   });
   textEl.addEventListener('keydown', (e) => { if (e.key === 'Enter') textEl.blur(); });
   preset.addEventListener('change', () => {
@@ -2128,7 +2186,7 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
     const deva = preset.selectedOptions[0].dataset.script === 'devanagari';
     if (deva) S.style = 'devanagari';
     else if (S.style === 'devanagari') S.style = 'cursive';
-    S.text = textEl.value = preset.value; preset.value = '';
+    S.text = preset.value; textEl.value = toBox(S.text); preset.value = '';
     relayout(true);
   });
 
@@ -2306,11 +2364,22 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
     const bar = $('wordBar');
     $('meanBtn').setAttribute('aria-pressed', String(S.meanings !== false));
     const words = W$ && S.meanings !== false ? pageWords() : [];
-    bar.hidden = !words.length;
-    const sig = words.join(' ');
-    if (!words.length || sig === barSig) return;
+    const frs = W$ && S.meanings !== false ? pageFragments() : [];
+    bar.hidden = !words.length && !frs.length;
+    const sig = frs.map((f) => f.t).join('|') + '#' + words.join(' ');
+    if ((!words.length && !frs.length) || sig === barSig) return;
     barSig = sig;
     const box = $('wordChips'); box.innerHTML = '';
+    // Saved sentences on this page come first, with the translation you saved.
+    for (const f of frs) {
+      const chip = document.createElement('div'); chip.className = 'chip frag';
+      const b = document.createElement('button'); b.className = 'wbtn';
+      const deva = DEVANAGARI.test(f.t);
+      b.innerHTML = `${deva ? SPEAKER : ''}<span class="dw"${deva ? ' lang="hi"' : ''}>${esc(f.t)}</span><span class="mn">${esc(f.m)}</span>`;
+      b.title = `${f.t} · ${f.m}`;
+      b.onclick = () => { if (deva) playWord(f.t.replace(/[।॥?!.,]+\s*$/u, ''), f.langs && f.langs.length ? f.langs : null, b); };
+      chip.appendChild(b); box.appendChild(chip);
+    }
     for (const w of words.slice(0, 12)) {
       const chip = document.createElement('div'); chip.className = 'chip';
       const b = document.createElement('button'); b.className = 'wbtn';
@@ -2522,7 +2591,7 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
     if (deva && phrase) html += `<div class="lc-ex"><div class="muted small">Its words: tap one</div>${w.trim().split(/\s+/).map((x, i) => `<button class="ex pw" data-i="${i}"><b lang="hi">${esc(x)}</b> <i>${esc(W$.translit(x))}</i></button>`).join('')}</div>`;
     html += `<div class="lc-letters"><div class="muted small">Its letters: tap one</div><div class="lets"></div></div>`;
     html += strokeBox(parts, deva ? `the letters first, then <b>one headline across the whole word, left to right</b>${letters.some((l) => hasSigns(l.ak)) ? '; vowel signs and marks go on after each letter' : ''}` : 'the whole word, letter by letter');
-    html += `<div class="row lc-go"><button class="primary lc-practice">Practice this word</button><span class="muted small">a row to trace</span></div>`;
+    html += `<div class="row lc-go"><button class="primary lc-practice">Practice this ${phrase ? 'phrase' : 'word'}</button><button class="lc-save" title="Keep it in Saved to practise later">${isSaved(w) ? 'Saved ✓' : 'Save'}</button><span class="muted small">a row to trace</span></div>`;
     html += '<div class="lc-src muted small" aria-live="polite"></div>';
     card.innerHTML = html;
     wireCard(card, parts, deva && parts.length > 1);
@@ -2538,6 +2607,12 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
     card.querySelector('.say:not([disabled])')?.addEventListener('click', say);
     if (deva && W$.canPlay(w, langs)) say();
     card.querySelector('.lc-practice').addEventListener('click', () => { card.hidden = true; if (S.mode === 'tutor') S.mode = 'trace'; practice(w, deva ? 'deva' : S.style); });
+    card.querySelector('.lc-save').addEventListener('click', (ev) => {
+      // Keep the meaning shown on the card (from the lists, the dictionary or machine translation).
+      const mEl = card.querySelector('.lc-meaning'), m = mEl && !mEl.querySelector('.muted') ? mEl.textContent.replace(/\s*\(machine translation\)\s*$/, '').trim() : '';
+      addFragments([{ t: w.trim(), m: (known && W$.meaningText(known)) || m, langs: langs || [] }]);
+      ev.currentTarget.textContent = 'Saved ✓';
+    });
     card.querySelectorAll('.pw').forEach((b) => b.addEventListener('click', () => cardOpen({ type: 'word', w: w.trim().split(/\s+/)[+b.dataset.i], langs })));
     // A phrase not in the lists: machine translation (single words go to the dictionary first).
     if (deva && phrase && !known) translate(w, `${(langs && langs[0]) || S.videoLang || 'hi'}|en`).then((r) => {
@@ -2580,7 +2655,7 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
       recordAttempt();
       S.mode = 'tutor'; S.tutorSet = 'text';
       if (DEVANAGARI.test(ak)) S.style = 'devanagari'; else if (S.style === 'devanagari') S.style = 'print';
-      S.text = textEl.value = ak;
+      S.text = ak; textEl.value = toBox(ak);
       document.querySelectorAll('dialog[open]').forEach((d) => d.close());
       relayout(true);
     } else {
@@ -2737,7 +2812,7 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
     const b = backStack.pop(); if (!b) return;
     recordAttempt();
     Object.assign(S, { text: b.text, mode: b.mode, style: b.style, tutorSet: b.tutorSet });
-    textEl.value = b.text;
+    textEl.value = toBox(b.text);
     await relayout(true);
     S.page = Math.min(b.page || 0, pages.length - 1); render();
     showBack();
@@ -2754,7 +2829,7 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
     }
     if (deva) S.style = 'devanagari';
     else if (S.style === 'devanagari' || (font && font !== 'deva' && S.mode !== 'tutor')) S.style = font === 'cursive' ? 'cursive' : 'print';
-    S.text = textEl.value = text;
+    S.text = text; textEl.value = toBox(text);
     document.querySelectorAll('dialog[open]').forEach((d) => d.close());
     relayout(true);
   }
@@ -2973,6 +3048,135 @@ if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prot
     const list = currentList(); if (!list.custom || !confirm(`Delete the list “${list.name}”? Your scores are kept.`)) return;
     saveLists(customLists().filter((l) => l.id !== list.id)); S.wordLevel = 'l1'; save(); renderWords();
   });
+
+  /* ---------- Saved: sentences and texts to practise again ---------- */
+  // Each item is {t: the text as written, m: its translation, langs, at}. Paste a list (a line in
+  // English after a Devanagari line is its translation), save the text you're on, or save a word
+  // or phrase from its card. Practice all puts each one on its own row.
+  const FRAGS = 'penmanship-pad:fragments';
+  let pasteMeanings = new Map();   // translations from the last paste, until they're saved
+  const readFrags = () => { try { const a = JSON.parse(localStorage.getItem(FRAGS) || '[]'); return Array.isArray(a) ? a : []; } catch (_) { return []; } };
+  const writeFrags = (a) => { try { localStorage.setItem(FRAGS, JSON.stringify(a)); } catch (_) {} };
+  const bareText = (t) => t.replace(/[^\p{L}\p{M}\p{N}]+/gu, '');
+  const isSaved = (t) => readFrags().some((f) => bareText(f.t) === bareText(t));
+  // Lines to items: Devanagari lines, each with the English line after it as its translation.
+  // "word<TAB>meaning" lines work too. A line on its own (no Devanagari before it) is its own item.
+  function parsePairs(text) {
+    const out = [];
+    for (let line of text.split(/\r?\n/)) {
+      line = line.trim(); if (!line) continue;
+      const tab = line.split('\t');
+      if (tab.length > 1 && DEVANAGARI.test(tab[0]) && !DEVANAGARI.test(tab.slice(1).join(' '))) { out.push({ t: tab[0].trim(), m: tab.slice(1).join(' ').trim() }); continue; }
+      const prev = out[out.length - 1];
+      if (!DEVANAGARI.test(line) && prev && DEVANAGARI.test(prev.t) && !prev.m) prev.m = line;
+      else out.push({ t: line, m: '' });
+    }
+    return out;
+  }
+  function addFragments(items) {
+    const all = readFrags(); let n = 0;
+    for (const it of items) {
+      if (!it.t || !bareText(it.t)) continue;
+      const old = all.find((f) => bareText(f.t) === bareText(it.t));
+      if (old) { if (it.m && !old.m) old.m = it.m; continue; }
+      all.push({ t: it.t, m: it.m || '', langs: it.langs || [], at: Date.now() }); n++;
+    }
+    writeFrags(all); barSig = ''; renderWordBar(); renderPresetFrags();
+    return n;
+  }
+  // Saved items whose text is on this page (a sentence can wrap over two rows).
+  function pageFragments() {
+    const fr = [...readFrags().filter((f) => f.m), ...[...pasteMeanings.values()].filter((x) => !isSaved(x.t))]; if (!fr.length) return [];
+    const page = bareText((pages[S.page] || []).map((r) => r.t || r.copy || '').join(' '));
+    return page ? fr.filter((f) => { const b = bareText(f.t); return b.length > 1 && page.includes(b) && /\s/.test(f.t.trim()); }).slice(0, 6) : [];
+  }
+  // The translation for a sentence on the page: from what you pasted, or from Saved.
+  function captionFor(t) {
+    try {
+      const b = bareText(t); if (!b) return '';
+      const p = pasteMeanings.get(b); if (p && p.m) return p.m;
+      const f = readFrags().find((x) => x.m && bareText(x.t) === b); return f ? f.m : '';
+    } catch (_) { return ''; }   // (before this part of the page has loaded)
+  }
+  // Sentences go on rows to trace: Tutor teaches single letters, so a sentence leaves it.
+  function practiceText(t) {
+    if (S.mode === 'tutor' && /\s/.test(t.trim())) S.mode = 'trace';
+    practice(t, DEVANAGARI.test(t) ? 'deva' : S.style === 'devanagari' ? 'print' : S.style);
+  }
+  function renderFrags() {
+    const all = readFrags(), tb = $('fragTable').tBodies[0]; tb.innerHTML = '';
+    $('fragEmpty').hidden = all.length > 0; $('fragTable').hidden = !all.length; $('fragAll').disabled = !all.length;
+    const best = bestScores('W');
+    all.forEach((f, i) => {
+      const deva = DEVANAGARI.test(f.t), ws = f.t.split(/\s+/).map(cleanWord).filter(Boolean), bs = ws.map((w) => best.get(w));
+      const b = bs.length && bs.every((x) => x != null) ? Math.round(avg(bs)) : null;
+      const tr = document.createElement('tr');
+      tr.innerHTML = `<td>${deva ? `<button class="say" aria-label="Hear it">${SPEAKER}</button>` : ''}</td><td class="dw"${deva ? ' lang="hi"' : ''}>${esc(f.t)}${deva ? `<div class="tr small">${esc(W$ ? W$.translit(f.t) : '')}</div>` : ''}</td>`
+        + `<td class="mn"></td><td class="num">${b != null ? b + '%' : '–'}</td><td><button class="go">Practice</button></td><td class="x"><button class="del" aria-label="Delete" title="Delete">×</button></td>`;
+      const mn = tr.querySelector('.mn');
+      mn.textContent = f.m || '';
+      if (!f.m) { const ed = document.createElement('button'); ed.textContent = 'Add translation'; ed.className = 'small';
+        ed.addEventListener('click', () => { const m = prompt(`Translation of “${f.t}”`); if (m && m.trim()) { const a = readFrags(); a[i].m = m.trim(); writeFrags(a); renderFrags(); barSig = ''; renderWordBar(); } });
+        mn.appendChild(ed); }
+      tr.querySelector('.say')?.addEventListener('click', (ev) => playWord(f.t.replace(/[।॥?!.,]+\s*$/u, ''), f.langs && f.langs.length ? f.langs : null, ev.currentTarget));
+      tr.querySelector('.go').addEventListener('click', () => practiceText(f.m ? `${f.t}\n${f.m}` : f.t));
+      tr.querySelector('.del').addEventListener('click', () => { const a = readFrags(); a.splice(i, 1); writeFrags(a); renderFrags(); renderPresetFrags(); barSig = ''; renderWordBar(); });
+      tb.appendChild(tr);
+    });
+  }
+  // Saved items also appear at the top of Examples.
+  function renderPresetFrags() {
+    preset.querySelector('optgroup.frags')?.remove();
+    const all = readFrags(); if (!all.length) return;
+    const g = document.createElement('optgroup'); g.className = 'frags'; g.label = 'Saved';
+    const opt = (label, value) => { const o = document.createElement('option'); o.textContent = label; o.value = value; if (DEVANAGARI.test(value)) o.dataset.script = 'devanagari'; return o; };
+    const val = (f) => (f.m ? `${f.t}\n${f.m}` : f.t);
+    if (all.length > 1) g.appendChild(opt(`All saved (${all.length}), one per row`, all.map(val).join('\n')));
+    for (const f of all.slice(-30).reverse()) g.appendChild(opt(f.t.length > 40 ? f.t.slice(0, 39) + '…' : f.t, val(f)));
+    preset.insertBefore(g, preset.children[1] || null);
+  }
+  renderPresetFrags();
+  $('fragBtn').addEventListener('click', () => { renderFrags(); $('fragMsg').textContent = ''; $('fragDlg').showModal(); });
+  $('fragAll').addEventListener('click', () => { const all = readFrags(); if (all.length) practiceText(all.map((f) => (f.m ? `${f.t}\n${f.m}` : f.t)).join('\n')); });
+  $('fragAdd').addEventListener('click', () => {
+    const items = parsePairs($('fragText').value);
+    if (!items.length) { $('fragMsg').textContent = 'Nothing to save: paste some text first.'; return; }
+    const n = addFragments(items); $('fragText').value = '';
+    $('fragMsg').textContent = n ? `Saved ${n}.` : 'Those are saved already.'; renderFrags();
+  });
+  // Save the text you're on: each of its lines on its own, with any translation already known.
+  function saveCurrent() {
+    if (S.videoOn || !S.text.trim()) return 0;
+    const items = parsePairs(S.text).map((x) => { if (x.m) return x; const k = W$ && W$.local(x.t.replace(/[।॥?!.,]+\s*$/u, '')); return { t: x.t, m: k ? W$.meaningText(k) : '', langs: k ? k.langs : [] }; });
+    return addFragments(items);
+  }
+  $('fragAddCur').addEventListener('click', () => { const n = saveCurrent(); $('fragMsg').textContent = n ? `Saved ${n}.` : 'Already saved.'; renderFrags(); });
+  $('fragSaveBtn').addEventListener('click', () => {
+    const n = saveCurrent(), b = $('fragSaveBtn').querySelector('span');
+    b.textContent = n ? 'Saved ✓' : S.text.trim() ? 'Already saved' : 'Nothing to save';
+    setTimeout(() => { b.textContent = 'Save'; }, 1800);
+  });
+  // Pasting several lines into the text box: each line gets its own row, English lines after
+  // Devanagari ones are kept as their translations, and you're offered to save them all.
+  let pasted = null;
+  textEl.addEventListener('paste', (e) => {
+    const t = e.clipboardData && e.clipboardData.getData('text/plain');
+    if (!t || !/\n/.test(t.trim()) || S.videoOn) return;
+    e.preventDefault();
+    const items = parsePairs(t);
+    if (!items.length) return;
+    clearTimeout(typing);
+    textEl.blur();
+    pasteMeanings = new Map(items.filter((x) => x.m).map((x) => [bareText(x.t), x]));
+    practiceText(items.map((x) => (x.m ? `${x.t}\n${x.m}` : x.t)).join('\n'));
+    pasted = items;
+    const nm = items.filter((x) => x.m).length;
+    $('pasteMsg').textContent = `${items.length} line${items.length > 1 ? 's' : ''}, each on its own row${nm ? ` with its English under it` : ''}.`;
+    $('pasteBar').hidden = false;
+    barSig = ''; renderWordBar();
+  });
+  $('pasteSave').addEventListener('click', () => { if (pasted) { const n = addFragments(pasted); $('pasteMsg').textContent = n ? `Saved ${n} to Saved.` : 'Already saved.'; } pasted = null; setTimeout(() => { $('pasteBar').hidden = true; }, 1400); });
+  $('pasteX').addEventListener('click', () => { $('pasteBar').hidden = true; pasted = null; });
 
   /* ---------- Progress dialog ---------- */
   const PG = { kind: 'L', script: 'all', item: null };
