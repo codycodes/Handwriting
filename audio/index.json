@@ -9,12 +9,22 @@
   }
  ],
  "mr": [],
+ "अंडं": [],
  "अंडा": [
   {
    "f": "hi/0002.mp3",
    "lang": "hi",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%85%E0%A4%82%E0%A4%A1%E0%A4%BE.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "अख़बार": [
+  {
+   "f": "hi/0121.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%85%E0%A4%96%E0%A4%BC%E0%A4%AC%E0%A4%BE%E0%A4%B0.wav",
    "speaker": "AryamanA"
   }
  ],
@@ -71,6 +81,33 @@
    "speaker": "QueerEcofeminist"
   }
  ],
+ "अभ्यास": [
+  {
+   "f": "mr/0136.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%85%E0%A4%AD%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "अस्पताल": [
+  {
+   "f": "hi/0122.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%85%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A4%BE%E0%A4%B2.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
+ "आँख": [
+  {
+   "f": "hi/0123.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%86%E0%A4%81%E0%A4%96.wav",
+   "speaker": "AryamanA"
+  }
+ ],
  "आंबा": [
   {
    "f": "mr/0002.mp3",
@@ -86,6 +123,22 @@
    "lang": "mr",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%86%E0%A4%88.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "आकाश": [
+  {
+   "f": "hi/0124.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%86%E0%A4%95%E0%A4%BE%E0%A4%B6.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0137.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%86%E0%A4%95%E0%A4%BE%E0%A4%B6.wav",
    "speaker": "Manjusha Gore"
   }
  ],
@@ -121,6 +174,25 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "आज़ादी": [
+  {
+   "f": "hi/0125.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%86%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%A6%E0%A5%80.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
+ "आजार": [],
+ "आटा": [
+  {
+   "f": "hi/0126.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%86%E0%A4%9F%E0%A4%BE.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
  "आठ": [
   {
    "f": "hi/0010.mp3",
@@ -137,6 +209,15 @@
    "speaker": "नंदिनी रानडे"
   }
  ],
+ "आठवडा": [
+  {
+   "f": "mr/0138.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%86%E0%A4%A0%E0%A4%B5%E0%A4%A1%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "आता": [
   {
    "f": "mr/0007.mp3",
@@ -147,6 +228,23 @@
   }
  ],
  "आता माझी सटकली": [],
+ "आत्मा": [
+  {
+   "f": "hi/0127.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%86%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%BE.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0139.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Neelima64-%E0%A4%86%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%BE.wav",
+   "speaker": "Neelima64"
+  }
+ ],
+ "आदत": [],
  "आदमी": [
   {
    "f": "hi/0011.mp3",
@@ -154,6 +252,15 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%86%E0%A4%A6%E0%A4%AE%E0%A5%80.wav",
    "speaker": "AryamanA"
+  }
+ ],
+ "आनंद": [
+  {
+   "f": "mr/0140.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%AF%E0%A4%BE_%E0%A4%B2%E0%A5%81%E0%A4%95%E0%A4%A4%E0%A5%81%E0%A4%95%E0%A5%87-%E0%A4%86%E0%A4%A8%E0%A4%82%E0%A4%A6.wav",
+   "speaker": "विनया लुकतुके"
   }
  ],
  "आप": [
@@ -168,6 +275,15 @@
  "आप कैसे हैं": [],
  "आभारी": [],
  "आभारी आहे": [],
+ "आभाळ": [
+  {
+   "f": "mr/0141.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%86%E0%A4%AD%E0%A4%BE%E0%A4%B3.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "आम": [
   {
    "f": "hi/0013.mp3",
@@ -193,6 +309,51 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "आयुष्य": [
+  {
+   "f": "mr/0142.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%B7%E0%A5%8D%E0%A4%AF.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "आलू": [
+  {
+   "f": "hi/0128.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%86%E0%A4%B2%E0%A5%82.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
+ "आवाज": [
+  {
+   "f": "mr/0143.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%86%E0%A4%B5%E0%A4%BE%E0%A4%9C.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "आवाज़": [
+  {
+   "f": "hi/0129.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Medhi_jyoti-%E0%A4%86%E0%A4%B5%E0%A4%BE%E0%A4%9C%E0%A4%BC.wav",
+   "speaker": "Medhi jyoti"
+  }
+ ],
+ "आसमान": [
+  {
+   "f": "hi/0130.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%86%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A8.wav",
+   "speaker": "AryamanA"
+  }
+ ],
  "आहात": [
   {
    "f": "mr/0010.mp3",
@@ -212,6 +373,42 @@
   }
  ],
  "इज़": [],
+ "उँगली": [],
+ "उत्तर": [
+  {
+   "f": "hi/0131.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0144.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "उद्या": [
+  {
+   "f": "mr/0145.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%89%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "उशी": [
+  {
+   "f": "mr/0146.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%89%E0%A4%B6%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "उष्णता": [],
  "ऊन": [
   {
    "f": "hi/0014.mp3",
@@ -255,8 +452,96 @@
    "speaker": "AryamanA"
   }
  ],
+ "औरत": [
+  {
+   "f": "hi/0132.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%94%E0%A4%B0%E0%A4%A4.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "औषध": [
+  {
+   "f": "hi/0133.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-SHUBHAM_KR_SONI-%E0%A4%94%E0%A4%B7%E0%A4%A7.wav",
+   "speaker": "SHUBHAM KR SONI"
+  },
+  {
+   "f": "mr/0147.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%94%E0%A4%B7%E0%A4%A7.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "क": [
+  {
+   "f": "hi/0134.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-SHUBHAM_KR_SONI-%E0%A4%95.wav",
+   "speaker": "SHUBHAM KR SONI"
+  },
+  {
+   "f": "mr/0148.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "क का कि की कु कू के कै को कौ कं कः": [],
+ "कं": [
+  {
+   "f": "mr/0149.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "कंप्यूटर": [
+  {
+   "f": "hi/0135.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%9F%E0%A4%B0.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
+ "कः": [],
+ "कपड़ा": [
+  {
+   "f": "hi/0136.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%95%E0%A4%AA%E0%A4%A1%E0%A4%BC%E0%A4%BE.wav",
+   "speaker": "ATallSteve"
+  }
+ ],
+ "कपडा": [
+  {
+   "f": "mr/0150.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A4%AA%E0%A4%A1%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "कभी": [],
  "कभी कभी कुछ जीतने के लिए कुछ हारना पड़ता है": [],
+ "कमरा": [
+  {
+   "f": "hi/0137.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%95%E0%A4%AE%E0%A4%B0%E0%A4%BE.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
  "कमल": [
   {
    "f": "hi/0017.mp3",
@@ -266,6 +551,16 @@
    "speaker": "ATallSteve"
   }
  ],
+ "कमळ": [
+  {
+   "f": "mr/0151.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Sujataag-%E0%A4%95%E0%A4%AE%E0%A4%B3.wav",
+   "speaker": "Sujataag"
+  }
+ ],
+ "कमीज़": [],
  "कल": [
   {
    "f": "hi/0018.mp3",
@@ -285,6 +580,50 @@
  "कलम": [],
  "कळस": [],
  "कसे": [],
+ "कहानी": [
+  {
+   "f": "hi/0138.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Medhi_jyoti-%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A5%80.wav",
+   "speaker": "Medhi jyoti"
+  }
+ ],
+ "क़लम": [],
+ "क़ानून": [
+  {
+   "f": "hi/0139.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%95%E0%A4%BC%E0%A4%BE%E0%A4%A8%E0%A5%82%E0%A4%A8.wav",
+   "speaker": "ATallSteve"
+  }
+ ],
+ "का": [
+  {
+   "f": "hi/0140.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Medhi_jyoti-%E0%A4%95%E0%A4%BE.wav",
+   "speaker": "Medhi jyoti"
+  },
+  {
+   "f": "mr/0152.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "कांदा": [
+  {
+   "f": "mr/0153.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "काका": [
   {
    "f": "mr/0015.mp3",
@@ -292,6 +631,24 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A4%BE%E0%A4%95%E0%A4%BE.wav",
    "speaker": "Manjusha Gore"
+  }
+ ],
+ "कागद": [
+  {
+   "f": "mr/0154.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-JayashreeVI-%E0%A4%95%E0%A4%BE%E0%A4%97%E0%A4%A6.wav",
+   "speaker": "JayashreeVI"
+  }
+ ],
+ "काग़ज़": [
+  {
+   "f": "hi/0141.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%95%E0%A4%BE%E0%A4%97%E0%A4%BC%E0%A4%9C%E0%A4%BC.wav",
+   "speaker": "QueerEcofeminist"
   }
  ],
  "कान": [
@@ -326,6 +683,67 @@
    "speaker": "विनया लुकतुके"
   }
  ],
+ "कायदा": [
+  {
+   "f": "mr/0155.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Neelima64-%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A6%E0%A4%BE.wav",
+   "speaker": "Neelima64"
+  }
+ ],
+ "कारण": [
+  {
+   "f": "hi/0142.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%A3.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0156.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%A3.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "कार्यालय": [
+  {
+   "f": "hi/0143.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Mauryaar-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF.wav",
+   "speaker": "Mauryaar"
+  }
+ ],
+ "काळा": [
+  {
+   "f": "mr/0157.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A4%BE%E0%A4%B3%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "कि": [
+  {
+   "f": "mr/0158.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "किंमत": [
+  {
+   "f": "mr/0159.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%AE%E0%A4%A4.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "कितने": [],
  "कितने आदमी थे": [],
  "किताब": [
@@ -337,12 +755,31 @@
    "speaker": "QueerEcofeminist"
   }
  ],
+ "किती": [],
+ "किल्ली": [
+  {
+   "f": "mr/0160.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "की": [
   {
    "f": "mr/0018.mp3",
    "lang": "mr",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "कु": [
+  {
+   "f": "mr/0161.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A5%81.wav",
    "speaker": "नंदिनी रानडे"
   }
  ],
@@ -353,6 +790,15 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%95%E0%A5%81%E0%A4%9B.wav",
    "speaker": "AryamanA"
+  }
+ ],
+ "कुटुंब": [
+  {
+   "f": "mr/0162.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A5%81%E0%A4%9F%E0%A5%81%E0%A4%82%E0%A4%AC.wav",
+   "speaker": "Manjusha Gore"
   }
  ],
  "कुटुम्बकम्": [],
@@ -372,6 +818,24 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Anagha62-%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE.wav",
    "speaker": "Anagha62"
+  }
+ ],
+ "कुर्सी": [
+  {
+   "f": "hi/0144.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Dev_Jadiya-%E0%A4%95%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B8%E0%A5%80.wav",
+   "speaker": "Dev Jadiya"
+  }
+ ],
+ "कू": [
+  {
+   "f": "mr/0163.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
   }
  ],
  "कूल": [],
@@ -408,6 +872,7 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "केळं": [],
  "केळे": [
   {
    "f": "mr/0022.mp3",
@@ -417,7 +882,35 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "केस": [
+  {
+   "f": "mr/0164.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A5%87%E0%A4%B8.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "कै": [
+  {
+   "f": "mr/0165.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "कैसे": [],
+ "कॉफ़ी": [
+  {
+   "f": "hi/0145.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Dev_Jadiya-%E0%A4%95%E0%A5%89%E0%A4%AB%E0%A4%BC%E0%A5%80.wav",
+   "speaker": "Dev Jadiya"
+  }
+ ],
+ "कॉफी": [],
  "को": [
   {
    "f": "mr/0023.mp3",
@@ -437,7 +930,80 @@
   }
  ],
  "कोड्स": [],
+ "कोण": [
+  {
+   "f": "mr/0166.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%95%E0%A5%8B%E0%A4%A3.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "कौ": [
+  {
+   "f": "mr/0167.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%95%E0%A5%8C.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "क्षमा": [],
+ "ख": [
+  {
+   "f": "hi/0146.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%96.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0168.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%96.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ख खा खि खी खु खू खे खै खो खौ खं खः": [],
+ "खं": [
+  {
+   "f": "mr/0169.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%96%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "खः": [],
+ "ख़बर": [
+  {
+   "f": "hi/0147.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Bhuvanaalla-%E0%A4%96%E0%A4%BC%E0%A4%AC%E0%A4%B0.wav",
+   "speaker": "Bhuvanaalla"
+  }
+ ],
+ "ख़ुशी": [],
+ "ख़ून": [
+  {
+   "f": "hi/0148.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%96%E0%A4%BC%E0%A5%82%E0%A4%A8.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "खा": [
+  {
+   "f": "mr/0170.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%96%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "खाना": [
   {
    "f": "hi/0026.mp3",
@@ -447,6 +1013,67 @@
    "speaker": "AryamanA"
   }
  ],
+ "खि": [
+  {
+   "f": "mr/0171.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%96%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "खिडकी": [
+  {
+   "f": "mr/0172.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%96%E0%A4%BF%E0%A4%A1%E0%A4%95%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "खिड़की": [
+  {
+   "f": "hi/0149.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%96%E0%A4%BF%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A5%80.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0173.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%96%E0%A4%BF%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "खी": [
+  {
+   "f": "mr/0174.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%96%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "खु": [
+  {
+   "f": "mr/0175.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%96%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "खुर्ची": [
+  {
+   "f": "mr/0176.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%96%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%9A%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "खुश": [
   {
    "f": "mr/0025.mp3",
@@ -454,6 +1081,43 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%96%E0%A5%81%E0%A4%B6.wav",
    "speaker": "Manjusha Gore"
+  }
+ ],
+ "खू": [
+  {
+   "f": "mr/0177.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%96%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "खूप": [
+  {
+   "f": "mr/0178.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%96%E0%A5%82%E0%A4%AA.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "खूप छान": [],
+ "खे": [
+  {
+   "f": "mr/0179.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%96%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "खेत": [
+  {
+   "f": "hi/0150.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%96%E0%A5%87%E0%A4%A4.wav",
+   "speaker": "ATallSteve"
   }
  ],
  "खेल": [
@@ -474,6 +1138,63 @@
    "speaker": "Sanjusao"
   }
  ],
+ "खै": [
+  {
+   "f": "mr/0180.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%96%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "खो": [
+  {
+   "f": "mr/0181.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-JayashreeVI-%E0%A4%96%E0%A5%8B-%E0%A4%96%E0%A5%8B.wav",
+   "speaker": "JayashreeVI-खो"
+  }
+ ],
+ "खोटं": [],
+ "खोली": [
+  {
+   "f": "mr/0182.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%96%E0%A5%8B%E0%A4%B2%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "खौ": [],
+ "ग": [
+  {
+   "f": "hi/0151.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%97.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0183.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%97.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ग गा गि गी गु गू गे गै गो गौ गं गः": [],
+ "गं": [
+  {
+   "f": "mr/0184.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%97%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "गंमत": [],
+ "गः": [],
  "गणपती": [
   {
    "f": "mr/0027.mp3",
@@ -485,8 +1206,63 @@
  ],
  "गणपती बाप्पा मोरया": [],
  "गरीब": [],
+ "गर्दन": [
+  {
+   "f": "hi/0152.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A4%A8.wav",
+   "speaker": "ATallSteve"
+  }
+ ],
+ "गर्मी": [],
+ "ग़ुस्सा": [],
+ "गा": [
+  {
+   "f": "mr/0185.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%97%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "गाँव": [],
+ "गाड़ी": [
+  {
+   "f": "hi/0153.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Sriveenkat-%E0%A4%97%E0%A4%BE%E0%A4%A1%E0%A4%BC%E0%A5%80.wav",
+   "speaker": "Sriveenkat"
+  }
+ ],
  "गाडी": [],
+ "गाणं": [],
+ "गाना": [
+  {
+   "f": "hi/0154.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%97%E0%A4%BE%E0%A4%A8%E0%A4%BE.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "गाय": [
+  {
+   "f": "hi/0155.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%97%E0%A4%BE%E0%A4%AF.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0186.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Anagha62-%E0%A4%97%E0%A4%BE%E0%A4%AF.wav",
+   "speaker": "Anagha62"
+  }
+ ],
  "गाव": [
   {
    "f": "mr/0028.mp3",
@@ -494,6 +1270,34 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Ujjwala_(Ujjwala_Barve)-%E0%A4%97%E0%A4%BE%E0%A4%B5.wav",
    "speaker": "Ujjwala (Ujjwala Barve)"
+  }
+ ],
+ "गि": [
+  {
+   "f": "mr/0187.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%97%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "गिलास": [],
+ "गी": [
+  {
+   "f": "mr/0188.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%97%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "गु": [
+  {
+   "f": "mr/0189.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%97%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
   }
  ],
  "गुरु": [
@@ -528,12 +1332,104 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "गू": [
+  {
+   "f": "mr/0190.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%97%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "गे": [
+  {
+   "f": "mr/0191.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%97%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "गै": [
+  {
+   "f": "mr/0192.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%97%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "गो": [
+  {
+   "f": "mr/0193.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%97%E0%A5%8B.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "गोड": [
   {
    "f": "mr/0031.mp3",
    "lang": "mr",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%97%E0%A5%8B%E0%A4%A1.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "गोष्ट": [
+  {
+   "f": "mr/0194.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%97%E0%A5%8B%E0%A4%B7%E0%A5%8D%E0%A4%9F.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "गौ": [
+  {
+   "f": "mr/0195.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%97%E0%A5%8C.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "घ": [
+  {
+   "f": "mr/0196.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%98.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "घ घा घि घी घु घू घे घै घो घौ घं घः": [],
+ "घं": [
+  {
+   "f": "mr/0197.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%98%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "घः": [],
+ "घड़ी": [
+  {
+   "f": "hi/0156.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Medhi_jyoti-%E0%A4%98%E0%A4%A1%E0%A4%BC%E0%A5%80.wav",
+   "speaker": "Medhi jyoti"
+  }
+ ],
+ "घड्याळ": [
+  {
+   "f": "mr/0198.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%98%E0%A4%A1%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B3.wav",
    "speaker": "Manjusha Gore"
   }
  ],
@@ -551,6 +1447,85 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%98%E0%A4%B0.wav",
    "speaker": "Manjusha Gore"
+  }
+ ],
+ "घा": [
+  {
+   "f": "mr/0199.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%98%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "घि": [
+  {
+   "f": "mr/0200.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%98%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "घी": [
+  {
+   "f": "hi/0157.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%98%E0%A5%80.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0201.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%98%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "घु": [
+  {
+   "f": "mr/0202.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%98%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "घू": [
+  {
+   "f": "mr/0203.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%98%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "घे": [
+  {
+   "f": "mr/0204.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%98%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "घै": [
+  {
+   "f": "mr/0205.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%98%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "घो": [
+  {
+   "f": "mr/0206.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%98%E0%A5%8B.wav",
+   "speaker": "नंदिनी रानडे"
   }
  ],
  "घोड़ा": [
@@ -571,8 +1546,104 @@
    "speaker": "Anagha62"
   }
  ],
+ "घौ": [
+  {
+   "f": "mr/0207.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%98%E0%A5%8C.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "घ्या": [],
+ "च": [
+  {
+   "f": "hi/0158.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%9A.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0208.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore--%E0%A4%9A.wav",
+   "speaker": "Manjusha Gore-"
+  }
+ ],
+ "च चा चि ची चु चू चे चै चो चौ चं चः": [],
+ "चं": [
+  {
+   "f": "mr/0209.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9A%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "चंद्र": [
+  {
+   "f": "hi/0159.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Mauryaar-%E0%A4%9A%E0%A4%82%E0%A4%A6%E0%A5%8D%E0%A4%B0.wav",
+   "speaker": "Mauryaar"
+  },
+  {
+   "f": "mr/0210.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Sanjusao-%E0%A4%9A%E0%A4%82%E0%A4%A6%E0%A5%8D%E0%A4%B0.wav",
+   "speaker": "Sanjusao"
+  }
+ ],
+ "चः": [],
  "चमक": [],
+ "चमचा": [
+  {
+   "f": "hi/0160.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Sriveenkat-%E0%A4%9A%E0%A4%AE%E0%A4%9A%E0%A4%BE.wav",
+   "speaker": "Sriveenkat"
+  },
+  {
+   "f": "mr/0211.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9A%E0%A4%AE%E0%A4%9A%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "चम्मच": [
+  {
+   "f": "hi/0161.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%9A%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A4%9A.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
+ "चल": [],
+ "चहा": [
+  {
+   "f": "mr/0212.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9A%E0%A4%B9%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "चा": [
+  {
+   "f": "mr/0213.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9A%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "चाँद": [
   {
    "f": "hi/0032.mp3",
@@ -582,6 +1653,15 @@
    "speaker": "Mauryaar"
   }
  ],
+ "चाँदी": [
+  {
+   "f": "hi/0162.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%E0%A5%80.wav",
+   "speaker": "ATallSteve"
+  }
+ ],
  "चांगला": [
   {
    "f": "mr/0034.mp3",
@@ -589,6 +1669,56 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%97%E0%A4%B2%E0%A4%BE.wav",
    "speaker": "Manjusha Gore"
+  }
+ ],
+ "चांदी": [
+  {
+   "f": "hi/0163.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A5%80.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0214.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Anagha62-%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A5%80.wav",
+   "speaker": "Anagha62"
+  }
+ ],
+ "चाकू": [
+  {
+   "f": "hi/0164.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%9A%E0%A4%BE%E0%A4%95%E0%A5%82.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0215.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9A%E0%A4%BE%E0%A4%95%E0%A5%82.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "चाबी": [
+  {
+   "f": "hi/0165.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Sriveenkat-%E0%A4%9A%E0%A4%BE%E0%A4%AC%E0%A5%80.wav",
+   "speaker": "Sriveenkat"
+  }
+ ],
+ "चाय": [
+  {
+   "f": "hi/0166.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%9A%E0%A4%BE%E0%A4%AF.wav",
+   "speaker": "QueerEcofeminist"
   }
  ],
  "चार": [
@@ -607,7 +1737,62 @@
    "speaker": "नंदिनी रानडे"
   }
  ],
+ "चावल": [
+  {
+   "f": "hi/0167.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%9A%E0%A4%BE%E0%A4%B5%E0%A4%B2.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
  "चाहिए": [],
+ "चि": [
+  {
+   "f": "mr/0216.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9A%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "चिट्ठी": [],
+ "चिड़िया": [
+  {
+   "f": "hi/0168.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%9A%E0%A4%BF%E0%A4%A1%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "चित्र": [
+  {
+   "f": "mr/0217.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "ची": [
+  {
+   "f": "mr/0218.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9A%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "चीज़": [
+  {
+   "f": "hi/0169.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-SHUBHAM_KR_SONI-%E0%A4%9A%E0%A5%80%E0%A4%9C%E0%A4%BC.wav",
+   "speaker": "SHUBHAM KR SONI"
+  }
+ ],
  "चीनी": [
   {
    "f": "hi/0034.mp3",
@@ -615,6 +1800,24 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%9A%E0%A5%80%E0%A4%A8%E0%A5%80.wav",
    "speaker": "QueerEcofeminist"
+  }
+ ],
+ "चु": [
+  {
+   "f": "mr/0219.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9A%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "चू": [
+  {
+   "f": "mr/0220.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9A%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
   }
  ],
  "चूहा": [
@@ -626,6 +1829,84 @@
    "speaker": "QueerEcofeminist"
   }
  ],
+ "चे": [
+  {
+   "f": "mr/0221.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9A%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "चेहरा": [
+  {
+   "f": "hi/0170.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%9A%E0%A5%87%E0%A4%B9%E0%A4%B0%E0%A4%BE.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0222.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9A%E0%A5%87%E0%A4%B9%E0%A4%B0%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "चै": [
+  {
+   "f": "mr/0223.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9A%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "चो": [
+  {
+   "f": "mr/0224.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9A%E0%A5%8B.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "चौ": [
+  {
+   "f": "mr/0225.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9A%E0%A5%8C.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "छत": [
+  {
+   "f": "hi/0171.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%9B%E0%A4%A4.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0226.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9B%E0%A4%A4.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "छत्री": [
+  {
+   "f": "mr/0227.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "छप्पर": [],
  "छह": [
   {
    "f": "hi/0036.mp3",
@@ -633,6 +1914,86 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%9B%E0%A4%B9.wav",
    "speaker": "QueerEcofeminist"
+  }
+ ],
+ "छाता": [
+  {
+   "f": "hi/0172.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A4%BE.wav",
+   "speaker": "ATallSteve"
+  }
+ ],
+ "छान": [
+  {
+   "f": "mr/0228.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9B%E0%A4%BE%E0%A4%A8.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "छुट्टी": [],
+ "ज": [
+  {
+   "f": "hi/0173.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%9C.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0229.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9C.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ज जा जि जी जु जू जे जै जो जौ जं जः": [],
+ "जं": [
+  {
+   "f": "mr/0230.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9C%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "जंगल": [
+  {
+   "f": "hi/0174.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%9C%E0%A4%82%E0%A4%97%E0%A4%B2.wav",
+   "speaker": "AryamanA"
+  },
+  {
+   "f": "mr/0231.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Anagha62-%E0%A4%9C%E0%A4%82%E0%A4%97%E0%A4%B2.wav",
+   "speaker": "Anagha62"
+  }
+ ],
+ "जः": [],
+ "जग": [
+  {
+   "f": "mr/0232.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9C%E0%A4%97.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "जगह": [
+  {
+   "f": "hi/0175.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Medhi_jyoti-%E0%A4%9C%E0%A4%97%E0%A4%B9.wav",
+   "speaker": "Medhi jyoti"
   }
  ],
  "जब": [],
@@ -656,6 +2017,24 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "जवळ": [
+  {
+   "f": "mr/0233.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9C%E0%A4%B5%E0%A4%B3.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "जवाब": [
+  {
+   "f": "hi/0176.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%9C%E0%A4%B5%E0%A4%BE%E0%A4%AC.wav",
+   "speaker": "ATallSteve"
+  }
+ ],
  "ज़िंदगी": [
   {
    "f": "hi/0038.mp3",
@@ -675,6 +2054,15 @@
   }
  ],
  "जा सिमरन जा, जी ले अपनी ज़िंदगी": [],
+ "जागा": [
+  {
+   "f": "mr/0234.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9C%E0%A4%BE%E0%A4%97%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "जाना": [
   {
    "f": "hi/0039.mp3",
@@ -682,6 +2070,15 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%BE.wav",
    "speaker": "QueerEcofeminist"
+  }
+ ],
+ "जि": [
+  {
+   "f": "mr/0235.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9C%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
   }
  ],
  "जी": [
@@ -701,6 +2098,22 @@
   }
  ],
  "जीतने": [],
+ "जीभ": [
+  {
+   "f": "hi/0177.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%9C%E0%A5%80%E0%A4%AD.wav",
+   "speaker": "AryamanA"
+  },
+  {
+   "f": "mr/0236.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9C%E0%A5%80%E0%A4%AD.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "जीवन": [
   {
    "f": "hi/0041.mp3",
@@ -717,7 +2130,79 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "जु": [
+  {
+   "f": "mr/0237.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9C%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "जू": [
+  {
+   "f": "mr/0238.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9C%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "जूता": [
+  {
+   "f": "hi/0178.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Medhi_jyoti-%E0%A4%9C%E0%A5%82%E0%A4%A4%E0%A4%BE.wav",
+   "speaker": "Medhi jyoti"
+  }
+ ],
+ "जे": [
+  {
+   "f": "mr/0239.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9C%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "जेवण": [
+  {
+   "f": "mr/0240.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9C%E0%A5%87%E0%A4%B5%E0%A4%A3.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "जै": [
+  {
+   "f": "mr/0241.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9C%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "जो": [
+  {
+   "f": "mr/0242.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%9C%E0%A5%8B.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "जोश": [],
+ "जौ": [
+  {
+   "f": "hi/0179.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%9C%E0%A5%8C.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
  "ज्ञान": [
   {
    "f": "hi/0042.mp3",
@@ -743,9 +2228,55 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "झाडू": [
+  {
+   "f": "mr/0243.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9D%E0%A4%BE%E0%A4%A1%E0%A5%82.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "झिंग": [],
  "झिंग झिंग झिंगाट": [],
  "झिंगाट": [],
+ "झील": [
+  {
+   "f": "hi/0180.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%9D%E0%A5%80%E0%A4%B2.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "झूठ": [
+  {
+   "f": "hi/0181.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-SHUBHAM_KR_SONI-%E0%A4%9D%E0%A5%82%E0%A4%A0.wav",
+   "speaker": "SHUBHAM KR SONI"
+  }
+ ],
+ "झोप": [
+  {
+   "f": "mr/0244.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9D%E0%A5%8B%E0%A4%AA.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "टेबल": [
+  {
+   "f": "mr/0245.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%9F%E0%A5%87%E0%A4%AC%E0%A4%B2.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "ठंड": [],
  "ठीक": [
   {
    "f": "hi/0043.mp3",
@@ -762,6 +2293,15 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "डबा": [
+  {
+   "f": "mr/0246.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A1%E0%A4%AC%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "डर": [
   {
    "f": "hi/0044.mp3",
@@ -772,8 +2312,65 @@
   }
  ],
  "डाळ": [],
+ "डिब्बा": [],
  "डॉन": [],
  "डॉन को पकड़ना मुश्किल ही नहीं, नामुमकिन है": [],
+ "डोंगर": [
+  {
+   "f": "mr/0247.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A1%E0%A5%8B%E0%A4%82%E0%A4%97%E0%A4%B0.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "डोकं": [
+  {
+   "f": "mr/0248.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A1%E0%A5%8B%E0%A4%95%E0%A4%82.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "डोळा": [
+  {
+   "f": "mr/0249.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A1%E0%A5%8B%E0%A4%B3%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "ढग": [
+  {
+   "f": "mr/0250.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Ujjwala_(Ujjwala_Barve)-%E0%A4%A2%E0%A4%97.wav",
+   "speaker": "Ujjwala (Ujjwala Barve)"
+  }
+ ],
+ "त": [
+  {
+   "f": "mr/0251.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "त ता ति ती तु तू ते तै तो तौ तं तः": [],
+ "तं": [
+  {
+   "f": "mr/0252.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "तः": [],
  "तब": [
   {
    "f": "hi/0045.mp3",
@@ -783,7 +2380,60 @@
    "speaker": "Medhi jyoti"
   }
  ],
+ "तलाव": [],
+ "तस्वीर": [
+  {
+   "f": "hi/0182.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Dev_Jadiya-%E0%A4%A4%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%B0.wav",
+   "speaker": "Dev Jadiya"
+  }
+ ],
+ "तहान": [
+  {
+   "f": "mr/0253.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A4%E0%A4%B9%E0%A4%BE%E0%A4%A8.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "ता": [
+  {
+   "f": "mr/0254.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "ताई": [],
+ "ताट": [
+  {
+   "f": "mr/0255.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A4%E0%A4%BE%E0%A4%9F.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "तारा": [
+  {
+   "f": "hi/0183.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A4%BE.wav",
+   "speaker": "AryamanA"
+  },
+  {
+   "f": "mr/0256.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "तारीख़": [
   {
    "f": "hi/0046.mp3",
@@ -794,6 +2444,15 @@
   }
  ],
  "तारीख़ पे तारीख़": [],
+ "ति": [
+  {
+   "f": "mr/0257.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "तिळगूळ": [
   {
    "f": "mr/0043.mp3",
@@ -804,6 +2463,15 @@
   }
  ],
  "तिळगूळ घ्या, गोड गोड बोला": [],
+ "ती": [
+  {
+   "f": "mr/0258.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "तीन": [
   {
    "f": "hi/0047.mp3",
@@ -820,6 +2488,15 @@
    "speaker": "नंदिनी रानडे"
   }
  ],
+ "तु": [
+  {
+   "f": "mr/0259.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "तुम्ही": [
   {
    "f": "mr/0045.mp3",
@@ -830,6 +2507,7 @@
   }
  ],
  "तुम्ही कसे आहात": [],
+ "तुम्ही कसे आहात?": [],
  "तू": [
   {
    "f": "hi/0048.mp3",
@@ -843,6 +2521,15 @@
    "lang": "mr",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ते": [
+  {
+   "f": "mr/0260.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A5%87.wav",
    "speaker": "नंदिनी रानडे"
   }
  ],
@@ -862,7 +2549,47 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "तै": [
+  {
+   "f": "mr/0261.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "तो": [
+  {
+   "f": "mr/0262.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A5%8B.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "तोंड": [
+  {
+   "f": "mr/0263.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A4%E0%A5%8B%E0%A4%82%E0%A4%A1.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "तोड़ेंगे": [],
+ "तोहफ़ा": [],
+ "तौ": [
+  {
+   "f": "mr/0264.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A4%E0%A5%8C.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "त्योहार": [],
+ "थंडी": [],
+ "थाली": [],
  "थे": [
   {
    "f": "mr/0048.mp3",
@@ -872,6 +2599,7 @@
    "speaker": "नंदिनी रानडे"
   }
  ],
+ "थैला": [],
  "द": [
   {
    "f": "mr/0049.mp3",
@@ -881,6 +2609,37 @@
    "speaker": "नंदिनी रानडे"
   }
  ],
+ "द दा दि दी दु दू दे दै दो दौ दं दः": [],
+ "दं": [
+  {
+   "f": "mr/0265.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A6%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "दः": [],
+ "दगड": [
+  {
+   "f": "mr/0266.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A6%E0%A4%97%E0%A4%A1.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "दफ़्तर": [],
+ "दरवाज़ा": [
+  {
+   "f": "hi/0184.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%A6%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%9C%E0%A4%BC%E0%A4%BE.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
+ "दवा": [],
  "दस": [],
  "दहा": [
   {
@@ -891,6 +2650,33 @@
    "speaker": "नंदिनी रानडे"
   }
  ],
+ "दा": [
+  {
+   "f": "mr/0267.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A6%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "दाँत": [
+  {
+   "f": "hi/0185.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%A6%E0%A4%BE%E0%A4%81%E0%A4%A4.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "दात": [
+  {
+   "f": "mr/0268.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A6%E0%A4%BE%E0%A4%A4.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "दादा": [
   {
    "f": "hi/0050.mp3",
@@ -898,6 +2684,34 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%A6%E0%A4%BE%E0%A4%A6%E0%A4%BE.wav",
    "speaker": "ATallSteve"
+  }
+ ],
+ "दाम": [
+  {
+   "f": "mr/0269.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A6%E0%A4%BE%E0%A4%AE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "दार": [
+  {
+   "f": "mr/0270.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A6%E0%A4%BE%E0%A4%B0.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "दाल": [],
+ "दि": [
+  {
+   "f": "mr/0271.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A6%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
   }
  ],
  "दिन": [
@@ -931,9 +2745,36 @@
  "दिवाली की शुभकामनाएँ": [],
  "दिवाळीच्या": [],
  "दिवाळीच्या हार्दिक शुभेच्छा": [],
+ "दी": [
+  {
+   "f": "mr/0272.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A6%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "दीजिए": [],
  "दीदी": [],
  "दीपावली": [],
+ "दीवार": [
+  {
+   "f": "hi/0186.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Medhi_jyoti-%E0%A4%A6%E0%A5%80%E0%A4%B5%E0%A4%BE%E0%A4%B0.wav",
+   "speaker": "Medhi jyoti"
+  }
+ ],
+ "दु": [
+  {
+   "f": "mr/0273.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A6%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "दुःख": [
   {
    "f": "mr/0052.mp3",
@@ -959,6 +2800,31 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "दुनिया": [
+  {
+   "f": "hi/0187.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%A6%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0274.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A6%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "दू": [
+  {
+   "f": "mr/0275.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A6%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "दूध": [
   {
    "f": "hi/0054.mp3",
@@ -975,6 +2841,24 @@
    "speaker": "Neelima64"
   }
  ],
+ "दे": [
+  {
+   "f": "mr/0276.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A6%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "देव": [
+  {
+   "f": "mr/0277.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A6%E0%A5%87%E0%A4%B5.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "देवो": [],
  "देश": [
   {
@@ -983,6 +2867,15 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Medhi_jyoti-%E0%A4%A6%E0%A5%87%E0%A4%B6.wav",
    "speaker": "Medhi jyoti"
+  }
+ ],
+ "दै": [
+  {
+   "f": "mr/0278.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A6%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
   }
  ],
  "दो": [
@@ -1028,6 +2921,15 @@
    "speaker": "ATallSteve"
   }
  ],
+ "दौ": [
+  {
+   "f": "mr/0279.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A6%E0%A5%8C.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "द्या": [],
  "धन": [
   {
@@ -1054,6 +2956,33 @@
    "speaker": "Mauryaar"
   }
  ],
+ "धरती": [
+  {
+   "f": "hi/0188.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%A7%E0%A4%B0%E0%A4%A4%E0%A5%80.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "धुआँ": [
+  {
+   "f": "hi/0189.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%A7%E0%A5%81%E0%A4%86%E0%A4%81.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "धूर": [
+  {
+   "f": "mr/0280.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A7%E0%A5%82%E0%A4%B0.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "न": [
   {
    "f": "hi/0061.mp3",
@@ -1070,6 +2999,17 @@
    "speaker": "नंदिनी रानडे"
   }
  ],
+ "न ना नि नी नु नू ने नै नो नौ नं नः": [],
+ "नं": [
+  {
+   "f": "mr/0281.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A8%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "नः": [],
  "नऊ": [
   {
    "f": "mr/0059.mp3",
@@ -1147,6 +3087,16 @@
    "speaker": "QueerEcofeminist"
   }
  ],
+ "नळ": [],
+ "नवरा": [
+  {
+   "f": "mr/0282.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A8%E0%A4%B5%E0%A4%B0%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "नवीन": [
   {
    "f": "mr/0063.mp3",
@@ -1164,6 +3114,15 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82.wav",
    "speaker": "AryamanA"
+  }
+ ],
+ "ना": [
+  {
+   "f": "mr/0283.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A8%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
   }
  ],
  "नाक": [
@@ -1224,6 +3183,79 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "नि": [
+  {
+   "f": "mr/0284.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A8%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "निळा": [
+  {
+   "f": "mr/0285.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%A8%E0%A4%BF%E0%A4%B3%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "नी": [
+  {
+   "f": "mr/0286.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A8%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "नींद": [],
+ "नु": [
+  {
+   "f": "mr/0287.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A8%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "नू": [
+  {
+   "f": "mr/0288.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A8%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ने": [
+  {
+   "f": "mr/0289.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A8%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "नै": [
+  {
+   "f": "mr/0290.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A8%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "नो": [
+  {
+   "f": "mr/0291.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%A8%E0%A5%8B.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "नौ": [
   {
    "f": "hi/0071.mp3",
@@ -1249,7 +3281,34 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "प": [
+  {
+   "f": "hi/0190.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%AA.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0292.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "प पा पि पी पु पू पे पै पो पौ पं पः": [],
+ "पं": [
+  {
+   "f": "mr/0293.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "पंखा": [],
+ "पः": [],
  "पकड़ना": [
   {
    "f": "hi/0072.mp3",
@@ -1259,7 +3318,141 @@
    "speaker": "AryamanA"
   }
  ],
+ "पक्षी": [
+  {
+   "f": "hi/0191.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%AA%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%80.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0294.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Vj18081991-%E0%A4%AA%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%80.wav",
+   "speaker": "Vj18081991"
+  }
+ ],
  "पड़ता": [],
+ "पण": [
+  {
+   "f": "mr/0295.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%A3.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "पति": [
+  {
+   "f": "hi/0192.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AA%E0%A4%A4%E0%A4%BF.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "पत्ता": [
+  {
+   "f": "hi/0193.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "पत्थर": [
+  {
+   "f": "hi/0194.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A5%E0%A4%B0.wav",
+   "speaker": "AryamanA"
+  },
+  {
+   "f": "mr/0296.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A5%E0%A4%B0.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "पत्नी": [
+  {
+   "f": "hi/0195.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A5%80.wav",
+   "speaker": "AryamanA"
+  },
+  {
+   "f": "mr/0297.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "पत्र": [
+  {
+   "f": "hi/0196.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Sriveenkat-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0.wav",
+   "speaker": "Sriveenkat"
+  },
+  {
+   "f": "mr/0298.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "परिवार": [
+  {
+   "f": "hi/0197.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0299.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "पलंग": [
+  {
+   "f": "mr/0300.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%B2%E0%A4%82%E0%A4%97.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "पहाड़": [
+  {
+   "f": "hi/0198.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-EditorFX-%E0%A4%AA%E0%A4%B9%E0%A4%BE%E0%A4%A1%E0%A4%BC.wav",
+   "speaker": "EditorFX"
+  }
+ ],
+ "पा": [
+  {
+   "f": "mr/0301.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "पाँच": [
   {
    "f": "hi/0073.mp3",
@@ -1269,6 +3462,15 @@
    "speaker": "AryamanA"
   }
  ],
+ "पाऊस": [
+  {
+   "f": "mr/0302.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%BE%E0%A4%8A%E0%A4%B8.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "पाच": [
   {
    "f": "mr/0070.mp3",
@@ -1276,6 +3478,22 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA%E0%A4%BE%E0%A4%9A.wav",
    "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "पाठ": [
+  {
+   "f": "hi/0199.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%AA%E0%A4%BE%E0%A4%A0.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0303.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%BE%E0%A4%A0.wav",
+   "speaker": "Manjusha Gore"
   }
  ],
  "पाणी": [
@@ -1288,6 +3506,15 @@
   }
  ],
  "पाणी द्या": [],
+ "पान": [
+  {
+   "f": "mr/0304.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%BE%E0%A4%A8.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "पानी": [
   {
    "f": "hi/0074.mp3",
@@ -1309,6 +3536,15 @@
   }
  ],
  "पास": [],
+ "पि": [
+  {
+   "f": "mr/0305.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "पिता": [
   {
    "f": "hi/0075.mp3",
@@ -1323,6 +3559,58 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%BF%E0%A4%A4%E0%A4%BE.wav",
    "speaker": "Manjusha Gore"
+  }
+ ],
+ "पिवळा": [
+  {
+   "f": "mr/0306.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%BF%E0%A4%B5%E0%A4%B3%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "पिशवी": [
+  {
+   "f": "mr/0307.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A4%BF%E0%A4%B6%E0%A4%B5%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "पी": [
+  {
+   "f": "mr/0308.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "पीठ": [
+  {
+   "f": "hi/0200.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AA%E0%A5%80%E0%A4%A0.wav",
+   "speaker": "AryamanA"
+  },
+  {
+   "f": "mr/0309.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Neelima64-%E0%A4%AA%E0%A5%80%E0%A4%A0.wav",
+   "speaker": "Neelima64"
+  }
+ ],
+ "पु": [
+  {
+   "f": "mr/0310.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
   }
  ],
  "पुढच्या": [],
@@ -1362,6 +3650,15 @@
    "speaker": "भाषाप्रेमी"
   }
  ],
+ "पू": [
+  {
+   "f": "mr/0311.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "पूल": [
   {
    "f": "mr/0076.mp3",
@@ -1369,6 +3666,22 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Ujjwala_(Ujjwala_Barve)-%E0%A4%AA%E0%A5%82%E0%A4%B2.wav",
    "speaker": "Ujjwala (Ujjwala Barve)"
+  }
+ ],
+ "पृथ्वी": [
+  {
+   "f": "hi/0201.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Mauryaar-%E0%A4%AA%E0%A5%83%E0%A4%A5%E0%A5%8D%E0%A4%B5%E0%A5%80.wav",
+   "speaker": "Mauryaar"
+  },
+  {
+   "f": "mr/0312.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A5%83%E0%A4%A5%E0%A5%8D%E0%A4%B5%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
   }
  ],
  "पे": [
@@ -1387,12 +3700,49 @@
    "speaker": "नंदिनी रानडे"
   }
  ],
+ "पेट": [
+  {
+   "f": "hi/0202.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AA%E0%A5%87%E0%A4%9F.wav",
+   "speaker": "AryamanA"
+  }
+ ],
  "पेड़": [
   {
    "f": "hi/0079.mp3",
    "lang": "hi",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "पेन": [
+  {
+   "f": "mr/0313.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A5%87%E0%A4%A8.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "पेला": [],
+ "पै": [
+  {
+   "f": "mr/0314.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "पैर": [
+  {
+   "f": "hi/0203.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AA%E0%A5%88%E0%A4%B0.wav",
    "speaker": "AryamanA"
   }
  ],
@@ -1412,6 +3762,24 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "पो": [
+  {
+   "f": "mr/0315.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA%E0%A5%8B.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "पोट": [
+  {
+   "f": "mr/0316.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A5%8B%E0%A4%9F.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "पोळी": [
   {
    "f": "mr/0079.mp3",
@@ -1421,6 +3789,24 @@
    "speaker": "Meghanee Gambhir"
   }
  ],
+ "पौ": [
+  {
+   "f": "mr/0317.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AA%E0%A5%8C.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "प्याज़": [
+  {
+   "f": "hi/0204.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%9C%E0%A4%BC.wav",
+   "speaker": "ATallSteve"
+  }
+ ],
  "प्यार": [
   {
    "f": "hi/0081.mp3",
@@ -1428,6 +3814,33 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B0.wav",
    "speaker": "QueerEcofeminist"
+  }
+ ],
+ "प्यास": [],
+ "प्रकाश": [
+  {
+   "f": "hi/0205.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-SHUBHAM_KR_SONI-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B6.wav",
+   "speaker": "SHUBHAM KR SONI"
+  },
+  {
+   "f": "mr/0318.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B6.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "प्रवास": [],
+ "प्रश्न": [
+  {
+   "f": "mr/0319.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8.wav",
+   "speaker": "Manjusha Gore"
   }
  ],
  "प्रेम": [
@@ -1443,6 +3856,31 @@
    "lang": "mr",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "फल": [
+  {
+   "f": "hi/0206.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AB%E0%A4%B2.wav",
+   "speaker": "AryamanA"
+  },
+  {
+   "f": "mr/0320.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AB%E0%A4%B2.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "फळ": [
+  {
+   "f": "mr/0321.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AB%E0%A4%B3.wav",
    "speaker": "Manjusha Gore"
   }
  ],
@@ -1472,6 +3910,52 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "ब": [
+  {
+   "f": "mr/0322.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ब बा बि बी बु बू बे बै बो बौ बं बः": [],
+ "बं": [
+  {
+   "f": "mr/0323.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "बः": [],
+ "बग़ीचा": [],
+ "बच्चा": [
+  {
+   "f": "hi/0207.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AC%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A4%BE.wav",
+   "speaker": "AryamanA"
+  },
+  {
+   "f": "mr/0324.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AC%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "बटाटा": [
+  {
+   "f": "mr/0325.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AC%E0%A4%9F%E0%A4%BE%E0%A4%9F%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "बड़ी": [],
  "बदल": [
   {
@@ -1482,6 +3966,25 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "बर्फ": [
+  {
+   "f": "mr/0326.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AC%E0%A4%B0%E0%A5%8D%E0%A4%AB.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "बर्फ़": [
+  {
+   "f": "hi/0208.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AC%E0%A4%B0%E0%A5%8D%E0%A4%AB%E0%A4%BC.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "बळ": [],
  "बस": [
   {
    "f": "mr/0083.mp3",
@@ -1489,6 +3992,15 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-JayashreeVI-%E0%A4%AC%E0%A4%B8.wav",
    "speaker": "JayashreeVI"
+  }
+ ],
+ "बहन": [
+  {
+   "f": "hi/0209.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%AC%E0%A4%B9%E0%A4%A8.wav",
+   "speaker": "QueerEcofeminist"
   }
  ],
  "बहीण": [
@@ -1500,6 +4012,42 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "बा": [
+  {
+   "f": "mr/0327.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "बाई": [
+  {
+   "f": "mr/0328.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-JayashreeVI-%E0%A4%AC%E0%A4%BE%E0%A4%88.wav",
+   "speaker": "JayashreeVI"
+  }
+ ],
+ "बाग": [
+  {
+   "f": "mr/0329.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC%E0%A4%BE%E0%A4%97.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "बाज़ार": [
+  {
+   "f": "hi/0210.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%B0.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
  "बाजार": [
   {
    "f": "mr/0085.mp3",
@@ -1507,6 +4055,24 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BE%E0%A4%B0.wav",
    "speaker": "Manjusha Gore"
+  }
+ ],
+ "बातमी": [
+  {
+   "f": "mr/0330.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AC%E0%A4%BE%E0%A4%A4%E0%A4%AE%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "बादल": [
+  {
+   "f": "hi/0211.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AC%E0%A4%BE%E0%A4%A6%E0%A4%B2.wav",
+   "speaker": "AryamanA"
   }
  ],
  "बाप्पा": [],
@@ -1521,6 +4087,51 @@
  ],
  "बाबूमोशाय": [],
  "बाबूमोशाय, ज़िंदगी बड़ी होनी चाहिए, लंबी नहीं": [],
+ "बायको": [
+  {
+   "f": "mr/0331.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-SangeetaRH-%E0%A4%AC%E0%A4%BE%E0%A4%AF%E0%A4%95%E0%A5%8B.wav",
+   "speaker": "SangeetaRH"
+  }
+ ],
+ "बारिश": [
+  {
+   "f": "hi/0212.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%B6.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "बाल": [
+  {
+   "f": "hi/0213.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AC%E0%A4%BE%E0%A4%B2.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "बाळ": [
+  {
+   "f": "mr/0332.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-JayashreeVI-%E0%A4%AC%E0%A4%BE%E0%A4%B3.wav",
+   "speaker": "JayashreeVI"
+  }
+ ],
+ "बि": [
+  {
+   "f": "mr/0333.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "बिल्ली": [
   {
    "f": "hi/0085.mp3",
@@ -1528,6 +4139,34 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80.wav",
    "speaker": "QueerEcofeminist"
+  }
+ ],
+ "बिस्तर": [
+  {
+   "f": "hi/0214.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%AC%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%B0.wav",
+   "speaker": "ATallSteve"
+  }
+ ],
+ "बी": [
+  {
+   "f": "mr/0334.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "बीमारी": [],
+ "बु": [
+  {
+   "f": "mr/0335.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
   }
  ],
  "बुरा": [
@@ -1540,6 +4179,33 @@
   }
  ],
  "बुरा न मानो, होली है": [],
+ "बू": [
+  {
+   "f": "mr/0336.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "बूट": [
+  {
+   "f": "mr/0337.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AC%E0%A5%82%E0%A4%9F.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "बे": [
+  {
+   "f": "mr/0338.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "बेटा": [
   {
    "f": "hi/0087.mp3",
@@ -1547,6 +4213,33 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A4%BE.wav",
    "speaker": "QueerEcofeminist"
+  }
+ ],
+ "बै": [
+  {
+   "f": "mr/0339.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "बो": [
+  {
+   "f": "mr/0340.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC%E0%A5%8B.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "बोट": [
+  {
+   "f": "mr/0341.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AC%E0%A5%8B%E0%A4%9F.wav",
+   "speaker": "Manjusha Gore"
   }
  ],
  "बोल": [
@@ -1574,6 +4267,31 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "बौ": [
+  {
+   "f": "mr/0342.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AC%E0%A5%8C.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "भगवान": [
+  {
+   "f": "hi/0215.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0343.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Neelima64-%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8.wav",
+   "speaker": "Neelima64"
+  }
+ ],
  "भव": [
   {
    "f": "mr/0089.mp3",
@@ -1581,6 +4299,49 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AD%E0%A4%B5.wav",
    "speaker": "Manjusha Gore"
+  }
+ ],
+ "भाई": [
+  {
+   "f": "hi/0216.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%AD%E0%A4%BE%E0%A4%88.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
+ "भाऊ": [
+  {
+   "f": "mr/0344.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AD%E0%A4%BE%E0%A4%8A.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "भाजी": [
+  {
+   "f": "hi/0217.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Mauryaar-%E0%A4%AD%E0%A4%BE%E0%A4%9C%E0%A5%80.wav",
+   "speaker": "Mauryaar"
+  },
+  {
+   "f": "mr/0345.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Meghanee_Gambhir-%E0%A4%AD%E0%A4%BE%E0%A4%9C%E0%A5%80.wav",
+   "speaker": "Meghanee Gambhir"
+  }
+ ],
+ "भात": [
+  {
+   "f": "mr/0346.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Meghanee_Gambhir-%E0%A4%AD%E0%A4%BE%E0%A4%A4.wav",
+   "speaker": "Meghanee Gambhir"
   }
  ],
  "भाषा": [
@@ -1599,6 +4360,25 @@
    "speaker": "Sanjusao"
   }
  ],
+ "भिंत": [
+  {
+   "f": "mr/0347.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AD%E0%A4%BF%E0%A4%82%E0%A4%A4.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "भीती": [],
+ "भूक": [
+  {
+   "f": "mr/0348.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AD%E0%A5%82%E0%A4%95.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "भूख": [
   {
    "f": "hi/0090.mp3",
@@ -1608,7 +4388,29 @@
    "speaker": "QueerEcofeminist"
   }
  ],
+ "भेट": [
+  {
+   "f": "mr/0349.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AD%E0%A5%87%E0%A4%9F.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "भेटू": [],
+ "म": [
+  {
+   "f": "mr/0350.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "म मा मि मी मु मू मे मै मो मौ मं मः": [],
+ "मं": [],
+ "मंदिर": [],
+ "मः": [],
  "मगर": [
   {
    "f": "hi/0091.mp3",
@@ -1623,6 +4425,34 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Anagha62-%E0%A4%AE%E0%A4%97%E0%A4%B0.wav",
    "speaker": "Anagha62"
+  }
+ ],
+ "मछली": [
+  {
+   "f": "hi/0218.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AE%E0%A4%9B%E0%A4%B2%E0%A5%80.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "मदत": [
+  {
+   "f": "mr/0351.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A4%A6%E0%A4%A4.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "मदद": [],
+ "मध": [
+  {
+   "f": "mr/0352.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Neelima64-%E0%A4%AE%E0%A4%A7.wav",
+   "speaker": "Neelima64"
   }
  ],
  "मन": [
@@ -1650,6 +4480,18 @@
    "speaker": "Aparna Gondhalekar"
   }
  ],
+ "मला": [
+  {
+   "f": "mr/0353.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A4%B2%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "मला भूक लागली आहे": [],
+ "मला मराठी शिकायचे आहे": [],
+ "मला समजले नाही": [],
  "महाराष्ट्र": [
   {
    "f": "hi/0093.mp3",
@@ -1664,6 +4506,33 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Aparna_Gondhalekar-%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0.wav",
    "speaker": "Aparna Gondhalekar"
+  }
+ ],
+ "महिना": [
+  {
+   "f": "mr/0354.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "महीना": [
+  {
+   "f": "hi/0219.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%AE%E0%A4%B9%E0%A5%80%E0%A4%A8%E0%A4%BE.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
+ "मा": [
+  {
+   "f": "mr/0355.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AE%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
   }
  ],
  "माँ": [
@@ -1684,6 +4553,22 @@
    "speaker": "Anagha62"
   }
  ],
+ "मांस": [
+  {
+   "f": "hi/0220.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Mauryaar-%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%B8.wav",
+   "speaker": "Mauryaar"
+  },
+  {
+   "f": "mr/0356.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%B8.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "माझी": [],
  "माझे": [
   {
@@ -1695,6 +4580,16 @@
   }
  ],
  "माझे नाव": [],
+ "माझे नाव कोडी आहे": [],
+ "माणूस": [
+  {
+   "f": "mr/0357.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A4%BE%E0%A4%A3%E0%A5%82%E0%A4%B8.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "माता": [
   {
    "f": "hi/0095.mp3",
@@ -1709,6 +4604,15 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A4%BE%E0%A4%A4%E0%A4%BE.wav",
    "speaker": "Manjusha Gore"
+  }
+ ],
+ "मान": [
+  {
+   "f": "mr/0358.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Vj18081991-%E0%A4%AE%E0%A4%BE%E0%A4%A8.wav",
+   "speaker": "Vj18081991"
   }
  ],
  "मानो": [],
@@ -1726,6 +4630,49 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%BE.wav",
    "speaker": "Manjusha Gore"
+  }
+ ],
+ "मार्ग": [
+  {
+   "f": "hi/0221.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%97.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0359.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%97.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "मासा": [
+  {
+   "f": "mr/0360.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A4%BE%E0%A4%B8%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "मि": [
+  {
+   "f": "mr/0361.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AE%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "मिठाई": [
+  {
+   "f": "mr/0362.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Neelima64-%E0%A4%AE%E0%A4%BF%E0%A4%A0%E0%A4%BE%E0%A4%88.wav",
+   "speaker": "Neelima64"
   }
  ],
  "मित्र": [
@@ -1782,6 +4729,25 @@
    "speaker": "QueerEcofeminist"
   }
  ],
+ "मु": [],
+ "मुँह": [
+  {
+   "f": "hi/0222.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%AE%E0%A5%81%E0%A4%81%E0%A4%B9.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "मुंगी": [
+  {
+   "f": "mr/0363.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A5%81%E0%A4%82%E0%A4%97%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "मुंबई": [
   {
    "f": "mr/0103.mp3",
@@ -1810,6 +4776,34 @@
   }
  ],
  "मुश्किल": [],
+ "मू": [],
+ "मूल": [
+  {
+   "f": "mr/0364.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A5%82%E0%A4%B2.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "मृत्यू": [
+  {
+   "f": "mr/0365.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A5%82.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "मे": [
+  {
+   "f": "hi/0223.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Bhuvanaalla-%E0%A4%AE%E0%A5%87.wav",
+   "speaker": "Bhuvanaalla"
+  }
+ ],
  "मेज": [
   {
    "f": "mr/0106.mp3",
@@ -1819,10 +4813,27 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "मेज़": [
+  {
+   "f": "hi/0224.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%AE%E0%A5%87%E0%A4%9C%E0%A4%BC.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0366.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A5%87%E0%A4%9C%E0%A4%BC.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "मेरा": [],
  "मेरा नाम": [],
  "मेरे": [],
  "मेरे पास माँ है": [],
+ "मै": [],
  "मैं": [
   {
    "f": "hi/0099.mp3",
@@ -1842,8 +4853,10 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "मो": [],
  "मोगैम्बो": [],
  "मोगैम्बो खुश हुआ": [],
+ "मोठा": [],
  "मोर": [
   {
    "f": "hi/0100.mp3",
@@ -1869,6 +4882,23 @@
    "speaker": "SangeetaRH"
   }
  ],
+ "मौ": [],
+ "मौत": [
+  {
+   "f": "hi/0225.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%AE%E0%A5%8C%E0%A4%A4.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0367.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AE%E0%A5%8C%E0%A4%A4.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "या": [
   {
    "f": "hi/0101.mp3",
@@ -1883,6 +4913,31 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%AF%E0%A4%BE.wav",
    "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "यात्रा": [
+  {
+   "f": "mr/0368.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "युद्ध": [
+  {
+   "f": "hi/0226.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%AF%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0369.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%AF%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7.wav",
+   "speaker": "Manjusha Gore"
   }
  ],
  "ये": [
@@ -1902,6 +4957,25 @@
   }
  ],
  "ये दोस्ती हम नहीं तोड़ेंगे": [],
+ "र": [
+  {
+   "f": "mr/0370.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B0.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "र रा रि री रु रू रे रै रो रौ रं रः": [],
+ "रं": [
+  {
+   "f": "mr/0371.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B0%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "रंग": [
   {
    "f": "hi/0103.mp3",
@@ -1918,7 +4992,51 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "रः": [],
+ "रक्त": [
+  {
+   "f": "hi/0227.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-SHUBHAM_KR_SONI-%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%A4.wav",
+   "speaker": "SHUBHAM KR SONI"
+  },
+  {
+   "f": "mr/0372.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%A4.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "रथ": [],
+ "रस्ता": [
+  {
+   "f": "mr/0373.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "रा": [
+  {
+   "f": "mr/0374.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B0%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "राग": [
+  {
+   "f": "mr/0375.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%AF%E0%A4%BE_%E0%A4%B2%E0%A5%81%E0%A4%95%E0%A4%A4%E0%A5%81%E0%A4%95%E0%A5%87-%E0%A4%B0%E0%A4%BE%E0%A4%97.wav",
+   "speaker": "विनया लुकतुके"
+  }
+ ],
  "राजा": [
   {
    "f": "hi/0104.mp3",
@@ -1935,6 +5053,31 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "रात": [
+  {
+   "f": "hi/0228.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%B0%E0%A4%BE%E0%A4%A4.wav",
+   "speaker": "AryamanA"
+  },
+  {
+   "f": "mr/0376.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B0%E0%A4%BE%E0%A4%A4.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "रात्र": [
+  {
+   "f": "mr/0377.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Aynier12-%E0%A4%B0%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0.wav",
+   "speaker": "Aynier12"
+  }
+ ],
  "रात्रि": [
   {
    "f": "hi/0105.mp3",
@@ -1947,6 +5090,103 @@
  "रात्री": [],
  "राम": [],
  "राम राम": [],
+ "रास्ता": [
+  {
+   "f": "hi/0229.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%B0%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE.wav",
+   "speaker": "ATallSteve"
+  }
+ ],
+ "रि": [
+  {
+   "f": "mr/0378.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B0%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "री": [
+  {
+   "f": "mr/0379.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B0%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "रु": [
+  {
+   "f": "mr/0380.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B0%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "रुग्णालय": [
+  {
+   "f": "hi/0230.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Mauryaar-%E0%A4%B0%E0%A5%81%E0%A4%97%E0%A5%8D%E0%A4%A3%E0%A4%BE%E0%A4%B2%E0%A4%AF.wav",
+   "speaker": "Mauryaar"
+  },
+  {
+   "f": "mr/0381.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B0%E0%A5%81%E0%A4%97%E0%A5%8D%E0%A4%A3%E0%A4%BE%E0%A4%B2%E0%A4%AF.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "रू": [
+  {
+   "f": "mr/0382.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B0%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "रे": [
+  {
+   "f": "mr/0383.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B0%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "रेत": [
+  {
+   "f": "hi/0231.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%B0%E0%A5%87%E0%A4%A4.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "रै": [
+  {
+   "f": "mr/0384.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B0%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "रो": [
+  {
+   "f": "mr/0385.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B0%E0%A5%8B.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "रोटी": [
   {
    "f": "hi/0106.mp3",
@@ -1963,7 +5203,64 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "रोशनी": [],
+ "रौ": [
+  {
+   "f": "mr/0386.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B0%E0%A5%8C.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ल": [
+  {
+   "f": "mr/0387.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B2.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ल ला लि ली लु लू ले लै लो लौ लं लः": [],
+ "लं": [
+  {
+   "f": "mr/0388.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B2%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "लंबी": [],
+ "लः": [],
+ "लग्न": [
+  {
+   "f": "mr/0389.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B2%E0%A4%97%E0%A5%8D%E0%A4%A8.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "लड़का": [
+  {
+   "f": "hi/0232.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Blackpeartree_(Daniel_Mietchen)-%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A4%BE.wav",
+   "speaker": "Blackpeartree (Daniel Mietchen)"
+  }
+ ],
+ "लड़की": [
+  {
+   "f": "hi/0233.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A5%80.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
  "लवकर": [
   {
    "f": "mr/0115.mp3",
@@ -1971,6 +5268,25 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B2%E0%A4%B5%E0%A4%95%E0%A4%B0.wav",
    "speaker": "Manjusha Gore"
+  }
+ ],
+ "ला": [
+  {
+   "f": "mr/0390.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B2%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "लागली": [],
+ "लि": [
+  {
+   "f": "mr/0391.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B2%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
   }
  ],
  "लिए": [],
@@ -1983,12 +5299,57 @@
    "speaker": "JayashreeVI"
   }
  ],
+ "ली": [
+  {
+   "f": "mr/0392.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B2%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "लु": [
+  {
+   "f": "mr/0393.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B2%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "लू": [
+  {
+   "f": "mr/0394.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B2%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "ले": [
   {
    "f": "mr/0117.mp3",
    "lang": "mr",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B2%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "लै": [
+  {
+   "f": "mr/0395.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B2%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "लो": [
+  {
+   "f": "mr/0396.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B2%E0%A5%8B.wav",
    "speaker": "नंदिनी रानडे"
   }
  ],
@@ -2001,6 +5362,15 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "लोखंड": [
+  {
+   "f": "mr/0397.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Anagha62-%E0%A4%B2%E0%A5%8B%E0%A4%96%E0%A4%82%E0%A4%A1.wav",
+   "speaker": "Anagha62"
+  }
+ ],
  "लोग": [
   {
    "f": "hi/0107.mp3",
@@ -2008,6 +5378,155 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%B2%E0%A5%8B%E0%A4%97.wav",
    "speaker": "ATallSteve"
+  }
+ ],
+ "लोहा": [
+  {
+   "f": "hi/0234.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%B2%E0%A5%8B%E0%A4%B9%E0%A4%BE.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
+ "लौ": [
+  {
+   "f": "mr/0398.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B2%E0%A5%8C.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ळ": [
+  {
+   "f": "mr/0399.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B3.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ळ ळा ळि ळी ळु ळू ळे ळै ळो ळौ ळं ळः": [],
+ "ळं": [
+  {
+   "f": "mr/0400.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B3%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ळः": [],
+ "ळा": [
+  {
+   "f": "mr/0401.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B3%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ळि": [],
+ "ळी": [
+  {
+   "f": "mr/0402.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B3%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ळु": [
+  {
+   "f": "mr/0403.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B3%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ळू": [
+  {
+   "f": "mr/0404.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B3%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ळे": [
+  {
+   "f": "mr/0405.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B3%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ळै": [],
+ "ळो": [
+  {
+   "f": "mr/0406.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B3%E0%A5%8B.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ळौ": [],
+ "व": [
+  {
+   "f": "hi/0235.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%B5.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0407.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "व वा वि वी वु वू वे वै वो वौ वं वः": [],
+ "वं": [
+  {
+   "f": "mr/0408.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "वः": [],
+ "वजन": [
+  {
+   "f": "mr/0409.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Vaishali_Kotwal-%E0%A4%B5%E0%A4%9C%E0%A4%A8.wav",
+   "speaker": "Vaishali Kotwal"
+  }
+ ],
+ "वड": [
+  {
+   "f": "mr/0410.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Sanjusao-%E0%A4%B5%E0%A4%A1.wav",
+   "speaker": "Sanjusao"
+  }
+ ],
+ "वडील": [
+  {
+   "f": "mr/0411.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Vaishali_Kotwal-%E0%A4%B5%E0%A4%A1%E0%A5%80%E0%A4%B2.wav",
+   "speaker": "Vaishali Kotwal"
   }
  ],
  "वन": [
@@ -2026,12 +5545,187 @@
    "speaker": "Anagha62"
   }
  ],
+ "वर्तमानपत्र": [
+  {
+   "f": "mr/0412.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "वर्ष": [
+  {
+   "f": "hi/0236.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Medhi_jyoti-%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%B7.wav",
+   "speaker": "Medhi jyoti"
+  },
+  {
+   "f": "mr/0413.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%B7.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "वर्षाच्या": [],
  "वर्षी": [],
  "वसुधैव": [],
  "वसुधैव कुटुम्बकम्": [],
+ "वस्तू": [
+  {
+   "f": "mr/0414.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B5%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%82.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "वा": [
+  {
+   "f": "mr/0415.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "वारा": [
+  {
+   "f": "mr/0416.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "वाळू": [
+  {
+   "f": "mr/0417.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B5%E0%A4%BE%E0%A4%B3%E0%A5%82.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "वि": [
+  {
+   "f": "mr/0418.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "विचार": [
+  {
+   "f": "mr/0419.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%AF%E0%A4%BE_%E0%A4%B2%E0%A5%81%E0%A4%95%E0%A4%A4%E0%A5%81%E0%A4%95%E0%A5%87-%E0%A4%B5%E0%A4%BF%E0%A4%9A%E0%A4%BE%E0%A4%B0.wav",
+   "speaker": "विनया लुकतुके"
+  }
+ ],
  "विद्यार्थी": [],
+ "विमान": [
+  {
+   "f": "hi/0237.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%B5%E0%A4%BF%E0%A4%AE%E0%A4%BE%E0%A4%A8.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0420.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Vaishali_Kotwal-%E0%A4%B5%E0%A4%BF%E0%A4%AE%E0%A4%BE%E0%A4%A8.wav",
+   "speaker": "Vaishali Kotwal"
+  }
+ ],
+ "वी": [
+  {
+   "f": "mr/0421.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "वीज": [
+  {
+   "f": "mr/0422.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B5%E0%A5%80%E0%A4%9C.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "वु": [
+  {
+   "f": "mr/0423.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "वू": [
+  {
+   "f": "mr/0424.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "वे": [
+  {
+   "f": "hi/0238.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%B5%E0%A5%87.wav",
+   "speaker": "AryamanA"
+  },
+  {
+   "f": "mr/0425.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "वेल": [],
+ "वेळ": [
+  {
+   "f": "mr/0426.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5%E0%A5%87%E0%A4%B3.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "वै": [
+  {
+   "f": "mr/0427.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "वो": [
+  {
+   "f": "mr/0428.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B5%E0%A5%8B.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "वौ": [],
  "शंभर": [
   {
    "f": "mr/0120.mp3",
@@ -2039,6 +5733,49 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B6%E0%A4%82%E0%A4%AD%E0%A4%B0.wav",
    "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "शक्ति": [
+  {
+   "f": "hi/0239.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Bhuvanaalla-%E0%A4%B6%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF.wav",
+   "speaker": "Bhuvanaalla"
+  }
+ ],
+ "शक्ती": [
+  {
+   "f": "mr/0429.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B6%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "शब्द": [
+  {
+   "f": "hi/0240.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0430.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "शरीर": [
+  {
+   "f": "mr/0431.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Vj18081991-%E0%A4%B6%E0%A4%B0%E0%A5%80%E0%A4%B0.wav",
+   "speaker": "Vj18081991"
   }
  ],
  "शहर": [
@@ -2057,7 +5794,77 @@
    "speaker": "Anagha62"
   }
  ],
+ "शांतता": [
+  {
+   "f": "mr/0432.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B6%E0%A4%BE%E0%A4%82%E0%A4%A4%E0%A4%A4%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "शांति": [
+  {
+   "f": "hi/0241.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%B6%E0%A4%BE%E0%A4%82%E0%A4%A4%E0%A4%BF.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0433.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B6%E0%A4%BE%E0%A4%82%E0%A4%A4%E0%A4%BF.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "शादी": [
+  {
+   "f": "hi/0242.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%B6%E0%A4%BE%E0%A4%A6%E0%A5%80.wav",
+   "speaker": "ATallSteve"
+  }
+ ],
+ "शाम": [],
  "शाळा": [],
+ "शिकायचे": [],
+ "शिक्षक": [
+  {
+   "f": "mr/0434.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%95.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "शिक्षण": [
+  {
+   "f": "mr/0435.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%AF%E0%A4%BE_%E0%A4%B2%E0%A5%81%E0%A4%95%E0%A4%A4%E0%A5%81%E0%A4%95%E0%A5%87-%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3.wav",
+   "speaker": "विनया लुकतुके"
+  }
+ ],
+ "शिक्षा": [
+  {
+   "f": "hi/0243.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0436.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "शुभ": [
   {
    "f": "mr/0122.mp3",
@@ -2070,8 +5877,69 @@
  "शुभ दीपावली": [],
  "शुभ रात्रि": [],
  "शुभ रात्री": [],
+ "शुभ सकाळ": [],
  "शुभकामनाएँ": [],
  "शुभेच्छा": [],
+ "शेत": [
+  {
+   "f": "mr/0437.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B6%E0%A5%87%E0%A4%A4.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "स": [
+  {
+   "f": "mr/0438.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "स सा सि सी सु सू से सै सो सौ सं सः": [],
+ "सं": [
+  {
+   "f": "mr/0439.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "संख्या": [
+  {
+   "f": "hi/0244.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%B8%E0%A4%82%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%BE.wav",
+   "speaker": "QueerEcofeminist"
+  },
+  {
+   "f": "mr/0440.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Ujjwala_(Ujjwala_Barve)-%E0%A4%B8%E0%A4%82%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%BE.wav",
+   "speaker": "Ujjwala (Ujjwala Barve)"
+  }
+ ],
+ "संगणक": [
+  {
+   "f": "hi/0245.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A4%A3%E0%A4%95.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0441.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A4%A3%E0%A4%95.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "संगीत": [
   {
    "f": "hi/0110.mp3",
@@ -2088,7 +5956,36 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "संध्याकाळ": [
+  {
+   "f": "mr/0442.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A4%82%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%95%E0%A4%BE%E0%A4%B3.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "सः": [],
+ "सकाळ": [
+  {
+   "f": "mr/0443.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-SangeetaRH-%E0%A4%B8%E0%A4%95%E0%A4%BE%E0%A4%B3.wav",
+   "speaker": "SangeetaRH"
+  }
+ ],
+ "सच": [],
  "सटकली": [],
+ "सड़क": [
+  {
+   "f": "hi/0246.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%B8%E0%A4%A1%E0%A4%BC%E0%A4%95.wav",
+   "speaker": "AryamanA"
+  }
+ ],
  "सण": [
   {
    "f": "mr/0124.mp3",
@@ -2096,6 +5993,15 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%AF%E0%A4%BE_%E0%A4%B2%E0%A5%81%E0%A4%95%E0%A4%A4%E0%A5%81%E0%A4%95%E0%A5%87-%E0%A4%B8%E0%A4%A3.wav",
    "speaker": "विनया लुकतुके"
+  }
+ ],
+ "सत्य": [
+  {
+   "f": "mr/0444.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A4%A4%E0%A5%8D%E0%A4%AF.wav",
+   "speaker": "Manjusha Gore"
   }
  ],
  "सत्यमेव": [],
@@ -2108,6 +6014,8 @@
    "speaker": "Vj18081991"
   }
  ],
+ "सदरा": [],
+ "सपना": [],
  "सब": [
   {
    "f": "hi/0111.mp3",
@@ -2117,6 +6025,85 @@
    "speaker": "AryamanA"
   }
  ],
+ "सब्ज़ी": [
+  {
+   "f": "hi/0247.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%B8%E0%A4%AC%E0%A5%8D%E0%A4%9C%E0%A4%BC%E0%A5%80.wav",
+   "speaker": "ATallSteve"
+  }
+ ],
+ "समजले": [],
+ "समय": [
+  {
+   "f": "hi/0248.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%B8%E0%A4%AE%E0%A4%AF.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
+ "समस्या": [],
+ "समुद्र": [
+  {
+   "f": "hi/0249.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Mauryaar-%E0%A4%B8%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%B0.wav",
+   "speaker": "Mauryaar"
+  },
+  {
+   "f": "mr/0445.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%B0.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "सरकार": [
+  {
+   "f": "hi/0250.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0446.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "सरळ": [
+  {
+   "f": "mr/0447.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A4%B0%E0%A4%B3.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "सवय": [
+  {
+   "f": "mr/0448.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A4%B5%E0%A4%AF.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "सवाल": [
+  {
+   "f": "mr/0449.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%B2.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "सहा": [
   {
    "f": "mr/0126.mp3",
@@ -2124,6 +6111,33 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8%E0%A4%B9%E0%A4%BE.wav",
    "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "सा": [
+  {
+   "f": "mr/0450.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "साँप": [
+  {
+   "f": "hi/0251.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%B8%E0%A4%BE%E0%A4%81%E0%A4%AA.wav",
+   "speaker": "AryamanA"
+  }
+ ],
+ "साखर": [
+  {
+   "f": "mr/0451.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-SangeetaRH-%E0%A4%B8%E0%A4%BE%E0%A4%96%E0%A4%B0.wav",
+   "speaker": "SangeetaRH"
   }
  ],
  "सात": [
@@ -2142,6 +6156,15 @@
    "speaker": "नंदिनी रानडे"
   }
  ],
+ "साप": [
+  {
+   "f": "mr/0452.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Anagha62-%E0%A4%B8%E0%A4%BE%E0%A4%AA.wav",
+   "speaker": "Anagha62"
+  }
+ ],
  "साल": [
   {
    "f": "hi/0113.mp3",
@@ -2158,7 +6181,43 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "सि": [
+  {
+   "f": "mr/0453.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "सिमरन": [],
+ "सिर": [
+  {
+   "f": "hi/0252.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Mauryaar-%E0%A4%B8%E0%A4%BF%E0%A4%B0.wav",
+   "speaker": "Mauryaar"
+  }
+ ],
+ "सी": [
+  {
+   "f": "mr/0454.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8%E0%A5%80.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "सु": [
+  {
+   "f": "mr/0455.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "सुंदर": [
   {
    "f": "mr/0129.mp3",
@@ -2168,8 +6227,44 @@
    "speaker": "Manjusha Gore"
   }
  ],
+ "सुई": [
+  {
+   "f": "mr/0456.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A5%81%E0%A4%88.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "सुट्टी": [
+  {
+   "f": "mr/0457.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A5%81%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "सुप्रभात": [],
  "सुबह": [],
+ "सुरी": [
+  {
+   "f": "mr/0458.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A5%80.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "सू": [
+  {
+   "f": "mr/0459.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "सून": [
   {
    "f": "mr/0130.mp3",
@@ -2188,6 +6283,65 @@
    "speaker": "AryamanA"
   }
  ],
+ "सूर्य": [
+  {
+   "f": "hi/0253.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Mauryaar-%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%AF.wav",
+   "speaker": "Mauryaar"
+  },
+  {
+   "f": "mr/0460.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%AF.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "से": [
+  {
+   "f": "hi/0254.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%B8%E0%A5%87.wav",
+   "speaker": "ATallSteve"
+  },
+  {
+   "f": "mr/0461.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "सै": [
+  {
+   "f": "mr/0462.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8%E0%A5%88.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "सो": [
+  {
+   "f": "mr/0463.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B8%E0%A5%8B.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "सोनं": [
+  {
+   "f": "mr/0464.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A4%82.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "सोना": [
   {
    "f": "hi/0115.mp3",
@@ -2195,6 +6349,15 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A4%BE.wav",
    "speaker": "AryamanA"
+  }
+ ],
+ "सोने": [
+  {
+   "f": "mr/0465.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Anagha62-%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A5%87.wav",
+   "speaker": "Anagha62"
   }
  ],
  "सौ": [
@@ -2213,7 +6376,65 @@
    "speaker": "नंदिनी रानडे"
   }
  ],
+ "स्कूल": [
+  {
+   "f": "hi/0255.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-ATallSteve-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%82%E0%A4%B2.wav",
+   "speaker": "ATallSteve"
+  }
+ ],
+ "स्वच्छ": [],
+ "स्वप्न": [
+  {
+   "f": "mr/0466.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%A8.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
  "स्वागत": [],
+ "स्वातंत्र्य": [],
+ "ह": [
+  {
+   "f": "mr/0467.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B9.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "ह हा हि ही हु हू हे है हो हौ हं हः": [],
+ "हं": [
+  {
+   "f": "mr/0468.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B9%E0%A4%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "हः": [],
+ "हत्ती": [
+  {
+   "f": "mr/0469.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Anagha62-%E0%A4%B9%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%80.wav",
+   "speaker": "Anagha62"
+  }
+ ],
+ "हफ़्ता": [
+  {
+   "f": "hi/0256.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%B9%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%E0%A4%BE.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
  "हम": [
   {
    "f": "hi/0117.mp3",
@@ -2221,6 +6442,42 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%B9%E0%A4%AE.wav",
    "speaker": "AryamanA"
+  }
+ ],
+ "हळू": [
+  {
+   "f": "mr/0470.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B9%E0%A4%B3%E0%A5%82.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "हळू बोला": [],
+ "हवा": [
+  {
+   "f": "hi/0257.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-AryamanA-%E0%A4%B9%E0%A4%B5%E0%A4%BE.wav",
+   "speaker": "AryamanA"
+  },
+  {
+   "f": "mr/0471.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B9%E0%A4%B5%E0%A4%BE.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "हवाई जहाज़": [],
+ "हा": [
+  {
+   "f": "mr/0472.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B9%E0%A4%BE.wav",
+   "speaker": "नंदिनी रानडे"
   }
  ],
  "हाँ": [
@@ -2252,8 +6509,26 @@
    "speaker": "AryamanA"
   }
  ],
+ "हाथी": [
+  {
+   "f": "hi/0258.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-QueerEcofeminist-%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80.wav",
+   "speaker": "QueerEcofeminist"
+  }
+ ],
  "हारना": [],
  "हार्दिक": [],
+ "हि": [
+  {
+   "f": "mr/0473.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B9%E0%A4%BF.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "हिंद": [],
  "हिंदी": [],
  "ही": [
@@ -2265,8 +6540,52 @@
    "speaker": "नंदिनी रानडे"
   }
  ],
+ "हु": [
+  {
+   "f": "mr/0474.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B9%E0%A5%81.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "हुआ": [],
+ "हू": [
+  {
+   "f": "mr/0475.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B9%E0%A5%82.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
  "हूँ": [],
+ "हृदय": [
+  {
+   "f": "hi/0259.mp3",
+   "lang": "hi",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Aditya_suthar02-%E0%A4%B9%E0%A5%83%E0%A4%A6%E0%A4%AF.wav",
+   "speaker": "Aditya suthar02"
+  },
+  {
+   "f": "mr/0476.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-Manjusha_Gore-%E0%A4%B9%E0%A5%83%E0%A4%A6%E0%A4%AF.wav",
+   "speaker": "Manjusha Gore"
+  }
+ ],
+ "हे": [
+  {
+   "f": "mr/0477.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B9%E0%A5%87.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ],
+ "हे किती आहे?": [],
  "है": [
   {
    "f": "mr/0134.mp3",
@@ -2295,5 +6614,15 @@
   }
  ],
  "होनी": [],
- "होली": []
+ "होय": [],
+ "होली": [],
+ "हौ": [
+  {
+   "f": "mr/0478.mp3",
+   "lang": "mr",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LL-Q1571_(mar)-%E0%A4%A8%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%A1%E0%A5%87-%E0%A4%B9%E0%A5%8C.wav",
+   "speaker": "नंदिनी रानडे"
+  }
+ ]
 }
