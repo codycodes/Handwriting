@@ -59,9 +59,27 @@ section[role="tabpanel"]{display:flex;flex-direction:column;gap:14px;padding-top
 .hud .big{font-family:var(--display);font-size:1.3rem}
 .timer{height:6px;background:var(--sunk);border-radius:3px;overflow:hidden}
 .timer i{display:block;height:100%;background:var(--accent);width:100%;transition:width .2s linear}
-#p-play{flex:1;min-height:0}
+.lobby-top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;position:relative}
+.lobby-top > div{display:flex;flex-direction:column;gap:6px;min-width:0}
+.games{display:flex;flex-direction:column;gap:8px}
+.gamerow{display:flex;align-items:center;gap:12px;border:1.5px solid var(--line);background:var(--surface);border-radius:14px;padding:12px 14px;text-align:left}
+.gamerow:hover{border-color:var(--accent)}
+.gamerow > span:first-child{display:flex;flex-direction:column;flex:1;min-width:0}
+.gamerow b{font-family:var(--display);font-size:1.15rem;line-height:1.2}
+.gamerow small{color:var(--muted);font-size:.85rem;line-height:1.3}
+.gamerow .best{color:var(--accent);font-weight:700;font-size:.78rem}
+.gamerow .go{font-family:var(--display);font-weight:700;color:var(--surface);background:var(--accent);border-radius:999px;padding:5px 14px;white-space:nowrap}
+html.ingame,html.ingame body{overflow:hidden}
+.gscreen{position:fixed;inset:0;z-index:12;background:var(--bg);display:flex;flex-direction:column;padding-top:calc(env(safe-area-inset-top,0px) + 10px);padding-bottom:calc(env(safe-area-inset-bottom,0px) + 12px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.ginner{width:100%;max-width:640px;margin:0 auto;flex:1;min-height:0;display:flex;flex-direction:column;gap:8px}
+.gbar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.exitbtn{justify-self:start;border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;font-weight:700;font-size:1rem;min-height:44px}
+.gtitle{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
+.gtitle b{font-family:var(--display);font-size:1.15rem;line-height:1.15}
+.gtitle small{color:var(--muted);font-size:.8rem}
+.gscreen #arena{overflow-y:auto}
 #arena{flex:1;display:flex;flex-direction:column;min-height:0}
-.stage{position:relative;flex:1;min-height:255px;max-height:520px;touch-action:none;user-select:none;-webkit-user-select:none}
+.stage{position:relative;flex:1;min-height:255px;max-height:620px;touch-action:none;user-select:none;-webkit-user-select:none}
 .card{position:absolute;inset:8px 2px;background:var(--surface);border-radius:22px;box-shadow:var(--shadow);border:2px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:56px 16px 76px;text-align:center;touch-action:none;will-change:transform;cursor:grab;overflow:hidden}
 .card.back{transform:scale(.95) translateY(12px);opacity:.55;box-shadow:none;cursor:default}
 .card .lang{position:absolute;top:14px;left:16px;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
@@ -133,6 +151,8 @@ section[role="tabpanel"]{display:flex;flex-direction:column;gap:14px;padding-top
 .demo .dl.m{left:10px;top:50%;transform:translateY(-50%);color:var(--m)} .demo .dl.f{right:10px;top:50%;transform:translateY(-50%);color:var(--f)} .demo .dl.n{top:6px;left:50%;transform:translateX(-50%);color:var(--n)}
 @keyframes demo{0%,8%{transform:none}18%{transform:translateX(-62px) rotate(-12deg)}28%,36%{transform:none}46%{transform:translateX(62px) rotate(12deg)}56%,64%{transform:none}74%{transform:translateY(-34px)}84%,100%{transform:none}}
 .tut-rows{display:flex;flex-direction:column;gap:8px}
+.tut-games{display:flex;flex-direction:column;gap:4px;font-size:.92rem}
+.tut-games b{font-family:var(--display)}
 .tut-rows div{display:flex;align-items:center;gap:10px;font-weight:600}
 .tut-rows .pill{min-width:118px;justify-content:center;font-size:.9rem;padding:4px 10px}
 .flash{position:fixed;inset:0;pointer-events:none;z-index:15;border:12px solid var(--bad);opacity:0}
@@ -196,26 +216,24 @@ details summary{cursor:pointer;font-weight:700}
   </header>
 
   <section role="tabpanel" id="p-play">
-    <div class="ctrl" id="ctrl">
-      <div class="ctrl-top">
-        <button class="modebtn" id="modeBtn" aria-haspopup="true" aria-expanded="false"><span class="mtext"><small>Game</small><b id="modeName">Learn</b></span><span class="caret">▾</span></button>
-        <button class="iconbtn" id="setBtn" aria-haspopup="true" aria-expanded="false" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/></svg></button>
+    <div class="lobby-top">
+      <div>
+        <div class="label">Languages</div>
+        <div class="row" id="langs" role="group" aria-label="Languages"></div>
       </div>
-      <div id="langRow"></div>
-      <div class="menu" id="modeMenu" role="menu" hidden></div>
+      <button class="iconbtn" id="setBtn" aria-haspopup="true" aria-expanded="false" aria-label="Settings" style="height:44px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/></svg></button>
       <div class="menu" id="setMenu" hidden>
         <label class="setrow"><input type="checkbox" id="oSpeak"> Speak words aloud</label>
         <label class="setrow"><input type="checkbox" id="oMean"> Show English meaning</label>
+        <label class="setrow"><input type="checkbox" id="oDiff"> Hindi vs Marathi: only words where they differ</label>
         <hr>
-        <button class="mitem" id="restartBtn"><span><b>Restart round</b></span></button>
         <button class="mitem" id="tutBtn"><span><b>How to play</b></span></button>
         <hr>
         <div class="syncnote"><span aria-hidden="true">☁</span><span class="syncText">Saved in this browser only.</span></div>
       </div>
     </div>
-    <div class="hud" id="hud"></div>
-    <div class="timer" id="timerBar" hidden><i id="timerFill"></i></div>
-    <div id="arena"></div>
+    <div class="label">Choose a game</div>
+    <div class="games" id="games"></div>
   </section>
 
   <section role="tabpanel" id="p-words" hidden>
@@ -289,6 +307,14 @@ details summary{cursor:pointer;font-weight:700}
     </div>
   </section>
 </div>
+<div class="gscreen" id="gscreen" hidden role="dialog" aria-modal="true" aria-labelledby="gTitle">
+  <div class="ginner">
+    <div class="gbar"><button class="exitbtn" id="exitBtn">✕ Exit</button><div class="gtitle"><b id="gTitle">Learn</b><small id="gLangs"></small></div><span></span></div>
+    <div class="hud" id="hud"></div>
+    <div class="timer" id="timerBar" hidden><i id="timerFill"></i></div>
+    <div id="arena"></div>
+  </div>
+</div>
 <div id="toastHost"></div>
 <div class="overlay" id="tut" hidden>
   <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="tutT">
@@ -301,7 +327,10 @@ details summary{cursor:pointer;font-weight:700}
       <div><span class="pill n">↑ Swipe up</span> Neuter (Marathi only)</div>
     </div>
     <p class="kbd" style="margin:0">You can also tap the labels on the card or use the arrow keys. Tap 🔊 to hear the word. After you answer, the card stays so you can read it; tap it to go on.</p>
-    <button class="btn primary" id="tutGo">Start playing</button>
+    <div class="label">Games you can pick</div>
+    <div class="tut-games" id="tutGames"></div>
+    <p class="kbd" style="margin:0">Pick a game and it opens full screen. Tap ✕ Exit (or press Esc) to come back.</p>
+    <button class="btn primary" id="tutGo">Got it</button>
   </div>
 </div>
 
@@ -524,7 +553,8 @@ const BASE = RAW.trim().split('\n').map((l,i)=>parseLine(l.split('|'),'b'+i));
 const ls = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
 let progress = ls.get('ls.progress') || {stats:{}, best:{}, updatedAt:0};
 let wordsDoc = ls.get('ls.words') || {custom:[], updatedAt:0};
-let prefs = ls.get('ls.prefs') || {mode:'learn', langs:['hi','mr'], autoSpeak:true, diffOnly:false, showMeaning:true};
+let prefs = ls.get('ls.prefs') || {mode:'learn', langs:['hi'], autoSpeak:true, diffOnly:false, showMeaning:true, v:2};
+if(prefs.v !== 2){ prefs.langs = ['hi']; prefs.v = 2; ls.set('ls.prefs', prefs); }
 progress.stats ||= {}; progress.best ||= {};
 const savePrefs = () => ls.set('ls.prefs', prefs);
 let all = [];
@@ -815,10 +845,10 @@ function endGame(){
     <h2>${isBest?'New best!':(m==='sudden'?'Streak over':'Round over')}</h2>
     <div class="grid3"><div class="stat"><span class="label">Score</span><b>${score}</b></div><div class="stat"><span class="label">Best</span><b>${progress.best[m]||score}</b></div><div class="stat"><span class="label">Accuracy</span><b>${G.total?Math.round(G.right/G.total*100):0}%</b></div></div>
     ${missed?`<div><div class="label">Missed this round</div><div class="list">${missed}</div></div>`:'<p>No misses. Clean run.</p>'}
-    <div class="row"><button class="btn primary" id="again">Play again</button><button class="btn" id="close">Close</button></div></div>`;
+    <div class="row"><button class="btn primary" id="again">Play again</button><button class="btn" id="close">Back to games</button></div></div>`;
   document.body.append(ov);
   ov.querySelector('#again').onclick=()=>{ov.remove();startGame();};
-  ov.querySelector('#close').onclick=()=>{ov.remove(); $('#arena').innerHTML=`<div class="row"><button class="btn primary" id="startBtn">Start ${esc(MODES[prefs.mode].name)}</button></div>`; $('#startBtn').onclick=startGame; $('#timerBar').hidden=true;};
+  ov.querySelector('#close').onclick=()=>{ ov.remove(); exitGame(); };
   ov.querySelector('#again').focus();
   renderStats();
 }
@@ -850,31 +880,45 @@ function renderSort(){
 function startSortRound(){ const keep={right:G.right,total:G.total,missed:G.missed,score:G.score}; startSort(); Object.assign(G,keep); updateSortHud(); }
 
 // ---------- play setup UI ----------
+const MODE_LANGS = () => prefs.mode==='compare' ? 'Hindi + Marathi' : prefs.langs.map(l=>LANG[l].name).join(' + ');
 function renderSetup(){
-  $('#modeName').textContent = MODES[prefs.mode].name;
-  $('#modeMenu').innerHTML = Object.entries(MODES).map(([k,m])=>`<button class="mitem" role="menuitemradio" aria-checked="${prefs.mode===k}" data-mode="${k}"><span><b>${m.name}</b><small>${m.desc}</small></span><span class="tick">${prefs.mode===k?'✓':''}</span></button>`).join('');
-  $('#modeMenu').querySelectorAll('.mitem').forEach(b=>b.onclick=()=>{ prefs.mode=b.dataset.mode; savePrefs(); closeMenus(); renderSetup(); startGame(); });
-  const lr=$('#langRow');
-  if(prefs.mode==='compare'){
-    lr.innerHTML = `<div class="seg"><span class="segnote">Hindi ↔ Marathi</span><button class="segbtn" id="diffBtn" aria-pressed="${prefs.diffOnly}">Only where they differ</button></div>`;
-    $('#diffBtn').onclick=()=>{ prefs.diffOnly=!prefs.diffOnly; savePrefs(); renderSetup(); startGame(); };
-  } else {
-    lr.innerHTML = `<div class="seg" role="group" aria-label="Languages">${Object.entries(LANG).map(([k,l])=>`<button class="segbtn" data-lang="${k}" aria-pressed="${prefs.langs.includes(k)}">${l.name}</button>`).join('')}</div>`;
-    lr.querySelectorAll('.segbtn').forEach(b=>b.onclick=()=>{ const l=b.dataset.lang; const next = prefs.langs.includes(l)?prefs.langs.filter(x=>x!==l):[...prefs.langs,l]; if(!next.length){ toast('Keep at least one language on.'); return; } prefs.langs=next; savePrefs(); renderSetup(); startGame(); });
-  }
-  $('#oSpeak').checked = prefs.autoSpeak; $('#oMean').checked = prefs.showMeaning;
+  $('#langs').innerHTML = Object.entries(LANG).map(([k,l])=>`<button class="chip" data-lang="${k}" aria-pressed="${prefs.langs.includes(k)}">${l.name}</button>`).join('');
+  $('#langs').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{ const l=b.dataset.lang; const next = prefs.langs.includes(l)?prefs.langs.filter(x=>x!==l):[...prefs.langs,l]; if(!next.length){ toast('Keep at least one language on.'); return; } prefs.langs=next; savePrefs(); renderSetup(); });
+  const best = {clock:v=>`Best: ${v} in 60s`, sudden:v=>`Best streak: ${v}`, sort:v=>`Best round: ${v}/8`};
+  $('#games').innerHTML = Object.entries(MODES).map(([k,m])=>{ const b = best[k] && progress.best[k] ? `<span class="best">${best[k](progress.best[k])}</span>` : '';
+    const note = k==='compare' ? ' Always uses Hindi and Marathi.' : '';
+    return `<button class="gamerow" data-mode="${k}"><span><b>${m.name}</b><small>${m.desc}${note}</small>${b}</span><span class="go">Play</span></button>`; }).join('');
+  $('#games').querySelectorAll('.gamerow').forEach(b=>b.onclick=()=>enterGame(b.dataset.mode));
+  $('#tutGames').innerHTML = Object.values(MODES).map(m=>`<div><b>${m.name}</b>: ${m.desc}</div>`).join('');
+  $('#oSpeak').checked = prefs.autoSpeak; $('#oMean').checked = prefs.showMeaning; $('#oDiff').checked = prefs.diffOnly;
 }
-function closeMenus(){ ['modeMenu','setMenu'].forEach(id=>$('#'+id).hidden=true); ['modeBtn','setBtn'].forEach(id=>$('#'+id).setAttribute('aria-expanded','false')); }
+function enterGame(mode){
+  prefs.mode = mode; savePrefs();
+  $('#gTitle').textContent = MODES[mode].name; $('#gLangs').textContent = MODE_LANGS();
+  $('#gscreen').hidden = false; document.documentElement.classList.add('ingame');
+  try{ const fs = document.documentElement.requestFullscreen?.(); fs?.catch?.(()=>{}); }catch(e){}
+  startGame();
+  $('#card')?.focus();
+}
+function exitGame(){
+  if(G){ G.over = true; clearInterval(G.tick); clearTimeout(G.advance); }
+  document.querySelector('.overlay:not(#tut)')?.remove();
+  $('#gscreen').hidden = true; document.documentElement.classList.remove('ingame');
+  try{ if(document.fullscreenElement) document.exitFullscreen().catch(()=>{}); }catch(e){}
+  try{ window.speechSynthesis?.cancel(); }catch(e){}
+  renderSetup(); renderStats();
+}
+$('#exitBtn').onclick = exitGame;
+function closeMenus(){ $('#setMenu').hidden=true; $('#setBtn').setAttribute('aria-expanded','false'); }
 function toggleMenu(btn, menu){ const open = menu.hidden; closeMenus(); if(open){ menu.hidden=false; btn.setAttribute('aria-expanded','true'); menu.querySelector('button,input')?.focus(); } }
-$('#modeBtn').onclick = () => toggleMenu($('#modeBtn'), $('#modeMenu'));
 $('#setBtn').onclick = () => toggleMenu($('#setBtn'), $('#setMenu'));
-document.addEventListener('click', e => { if(!e.target.closest('.menu,#modeBtn,#setBtn')) closeMenus(); });
+document.addEventListener('click', e => { if(!e.target.closest('.menu,#setBtn')) closeMenus(); });
 $('#oSpeak').onchange = e => { prefs.autoSpeak=e.target.checked; savePrefs(); };
-$('#oMean').onchange = e => { prefs.showMeaning=e.target.checked; savePrefs(); if(G&&G.cur&&!G.locked&&G.mode!=='sort') renderArena(); };
-$('#restartBtn').onclick = () => { closeMenus(); startGame(); };
+$('#oMean').onchange = e => { prefs.showMeaning=e.target.checked; savePrefs(); };
+$('#oDiff').onchange = e => { prefs.diffOnly=e.target.checked; savePrefs(); };
 document.addEventListener('keydown', e=>{
-  if(e.key==='Escape') closeMenus();
-  if($('#p-play').hidden || e.target.matches('input,textarea,select') || document.querySelector('.overlay:not([hidden]),.menu:not([hidden])')) return;
+  if(e.key==='Escape'){ if(!$('#setMenu').hidden){ closeMenus(); return; } if(!$('#gscreen').hidden && !document.querySelector('.overlay:not([hidden])')){ exitGame(); return; } }
+  if($('#gscreen').hidden || e.target.matches('input,textarea,select') || document.querySelector('.overlay:not([hidden]),.menu:not([hidden])')) return;
   if(e.key==='Enter' && G?.locked){ e.preventDefault(); skip(); return; }
   const map={ArrowLeft:'m',ArrowRight:'f',ArrowUp:'n'};
   if(map[e.key] && G && G.mode!=='sort'){ e.preventDefault(); answer(map[e.key]); }
@@ -979,12 +1023,12 @@ document.querySelectorAll('nav [role=tab]').forEach(t=>t.onclick=()=>{
   if(t.dataset.tab==='words') renderWords(); if(t.dataset.tab==='stats') renderStats();
 });
 
-function showTut(){ $('#tut').hidden=false; $('#tutGo').focus(); }
+function showTut(){ $('#tut').hidden=false; $('#tutGo').focus({preventScroll:true}); $('#tut .dialog').scrollTop=0; }
 $('#helpBtn').onclick = showTut;
 $('#tutBtn').onclick = () => { closeMenus(); showTut(); };
 setSync('local');
 $('#tutGo').onclick = () => { $('#tut').hidden=true; prefs.tutorialDone=true; savePrefs(); $('#card')?.focus(); };
-renderSetup(); startGame(); renderWords(); renderStats(); initCloud();
+renderSetup(); renderWords(); renderStats(); initCloud();
 if(!prefs.tutorialDone) showTut();
 </script>
 
