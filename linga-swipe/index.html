@@ -608,28 +608,68 @@ function toast(msg){ const t=document.createElement('div'); t.className='toast';
 const SPK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
 
 // ---------- pronunciation ----------
+// Order: a native-speaker recording (Lingua Libre, CC BY-SA 4.0, when hosted beside the Penmanship Pad
+// audio folder) -> a device voice for the language -> Claude's voice (inside Claude) -> any device voice.
 let voices = [];
-function loadVoices(){ try{ voices = speechSynthesis.getVoices(); }catch(e){} }
-try{ loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }catch(e){}
+function loadVoices(){ try{ voices = speechSynthesis.getVoices() || []; }catch(e){} }
+try{ loadVoices(); speechSynthesis.addEventListener?.('voiceschanged', loadVoices); }catch(e){}
 const pickVoice = lang => {
-  const want = {hi:['hi'], mr:['mr','hi'], es:['es']}[lang];
-  for(const w of want){ const v = voices.find(v=>v.lang.toLowerCase().startsWith(w)); if(v) return v; }
+  if(!voices.length) loadVoices();
+  const want = {hi:['hi'], mr:['mr','hi'], es:['es']}[lang];   // iPhones have no Marathi voice; Hindi reads Devanagari well
+  for(const w of want){ const v = voices.find(v=>v.lang.toLowerCase().replace('_','-').startsWith(w)); if(v) return v; }
   return null;
 };
 const warned={}; let claudeTts; const ttsReady = (window.claude?.use ? claude.use('tts') : Promise.resolve(null)).then(t=>claudeTts=t).catch(()=>null);
-// Native-speaker recordings (Lingua Libre, CC BY-SA 4.0) when hosted beside the Penmanship Pad audio folder
 let rec = null;
 fetch('../audio/index.json').then(r=>r.ok?r.json():null).then(j=>{ if(j&&typeof j==='object') rec=j; }).catch(()=>{});
-let player = null;
+// iPhone Safari only plays sound that starts from a tap. Unlocking an audio context and the speech engine
+// on the first tap lets later cards speak on their own.
+let actx = null, curSrc = null; const bufCache = {};
+function unlockAudio(){
+  try{ actx ||= new (window.AudioContext||window.webkitAudioContext)(); if(actx.state!=='running') actx.resume(); }catch(e){}
+  if(!unlockAudio.done && window.speechSynthesis){ unlockAudio.done = true; try{ const u = new SpeechSynthesisUtterance(' '); u.volume = 0; speechSynthesis.speak(u); }catch(e){} }
+}
+document.addEventListener('pointerdown', unlockAudio, true);
+document.addEventListener('keydown', unlockAudio, true);
+async function playRecording(path){
+  if(!actx) throw new Error('no audio context');
+  if(actx.state!=='running') await actx.resume();
+  let buf = bufCache[path];
+  if(!buf){ const ab = await (await fetch(path)).arrayBuffer(); buf = bufCache[path] = await new Promise((ok,bad)=>{ const pr = actx.decodeAudioData(ab, ok, bad); pr?.then?.(ok,bad); }); }
+  try{ curSrc?.stop(); }catch(e){}
+  const src = actx.createBufferSource(); src.buffer = buf; src.connect(actx.destination); src.start(); curSrc = src;
+}
+function stopSound(){ try{ curSrc?.stop(); }catch(e){} try{ if(speechSynthesis.speaking||speechSynthesis.pending) speechSynthesis.cancel(); }catch(e){} }
+function findRecording(text, lang){
+  if(!rec || lang==='es') return null;
+  const list = rec[text.normalize('NFC')] || rec[text] || [];
+  return list.find(x=>x.lang===lang) || (lang==='mr' ? list.find(x=>x.lang==='hi') : null);
+}
 function speak(text, lang){
-  const hit = rec && lang!=='es' && (rec[text]||[]).find(x=>x.lang===lang);
-  if(hit){ try{ window.speechSynthesis?.cancel(); player?.pause(); player = new Audio('../audio/'+hit.f); player.play().catch(()=>{}); return; }catch(e){} }
-  const v = pickVoice(lang);
-  if(v && window.speechSynthesis){
-    try{ speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.voice=v; u.lang=v.lang; u.rate=.85; speechSynthesis.speak(u); return; }catch(e){}
+  const hit = findRecording(text, lang);
+  if(hit){
+    stopSound();
+    const path = '../audio/'+hit.f;
+    playRecording(path).catch(()=>{ const a = new Audio(path); a.play().catch(()=>deviceSpeak(text, lang)); });
+    return;
   }
-  if(claudeTts){ claudeTts.speak(text,{language:LANG[lang].tts, rate:.85}).catch(()=>{}); return; }
-  if(!warned[lang]){ warned[lang]=1; toast(`No ${LANG[lang].name} voice on this device. Add one in your system's speech settings.`); }
+  deviceSpeak(text, lang);
+}
+function deviceSpeak(text, lang){
+  const v = pickVoice(lang);
+  if(!v && claudeTts){ claudeTts.speak(text,{language:LANG[lang].tts, rate:.85}).catch(()=>{}); return; }
+  const ss = window.speechSynthesis;
+  if(!ss){ if(!warned[lang]){ warned[lang]=1; toast('This browser can’t speak words aloud.'); } return; }
+  try{
+    const u = new SpeechSynthesisUtterance(text);
+    if(v){ u.voice = v; u.lang = v.lang; } else u.lang = {hi:'hi-IN', mr:'hi-IN', es:'es-ES'}[lang];
+    u.rate = .85;
+    const busy = ss.speaking || ss.pending;
+    try{ curSrc?.stop(); }catch(e){}
+    if(busy){ ss.cancel(); setTimeout(()=>ss.speak(u), 80); }   // Safari drops a speak() that comes right after cancel()
+    else ss.speak(u);
+    if(!v && !warned[lang]){ warned[lang]=1; toast(`No ${LANG[lang].name} voice found on this device, so it may sound off. Add one in your phone's speech settings.`); }
+  }catch(e){}
 }
 const spokenForm = (c,lang,revealed) => lang==='es' && revealed ? esArticle(c.es.w,c.es.g)+' '+c.es.w : c[lang].w;
 

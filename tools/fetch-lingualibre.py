@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download native-speaker recordings from Lingua Libre for every word in words.js.
+"""Download native-speaker recordings from Lingua Libre for every word in words.js and Linga Swipe.
 
 Lingua Libre (https://lingualibre.org) recordings live on Wikimedia Commons, free to use
 under CC BY-SA. This finds one Hindi and one Marathi recording per word (where they exist),
@@ -102,6 +102,16 @@ def main():
         # Phrases: the whole phrase, and each word in it on its own.
         for part in [w] + (re.sub(r"[^\w\sऀ-ॿ]", " ", w).split() if " " in w else []):
             words.setdefault(part, set()).update(langs)
+    # Linga Swipe (linga-swipe/index.html): its Hindi and Marathi nouns, from the RAW word table.
+    game = ROOT / "linga-swipe" / "index.html"
+    if game.exists():
+        m = re.search(r"const RAW = `(.*?)`;", game.read_text(encoding="utf-8"), re.S)
+        for line in (m.group(1).strip().splitlines() if m else []):
+            p = line.split("|")
+            if len(p) >= 7:
+                for w, lang in ((p[1], "hi"), (p[4], "mr")):
+                    if w.strip():
+                        words.setdefault(unicodedata.normalize("NFC", w.strip()), set()).add(lang)
     index_path = AUDIO / "index.json"
     index = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else {}
     if not isinstance(index, dict):
